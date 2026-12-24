@@ -2,6 +2,7 @@
 
 import json
 import pickle
+import shutil
 
 import numpy as np
 import pytest
@@ -138,20 +139,22 @@ def test_refusals(packed):
     next(p.model.vlm_with_expert.get_vlm_model().text_model.parameters()).requires_grad = True
     with pytest.raises(ValueError, match="being trained"):
         run(p, b)
-    f = root / "mrob/keys/keys.bin"
+    bad = packed / "bad"  # a copy: Windows does not let a file change that `p` still reads
+    shutil.copytree(root / "mrob/keys", bad / "mrob/keys")
+    f = bad / "mrob/keys/keys.bin"
     raw = bytearray(f.read_bytes())
     raw[100] ^= 1
     f.write_bytes(raw)
     with pytest.raises(ValueError, match="damaged"):
-        Keys(root).verify()
+        Keys(bad).verify()
     f.write_bytes(raw[:-2])
     with pytest.raises(ValueError, match="wrong size"):
-        Keys(root)
+        Keys(bad)
     with pytest.raises(ValueError, match="rename_map"):
         write_keys(root, policy(), 2, {k: k + "x" for k in CAMS}, device="cpu", overwrite=True)
-    j = root / "mrob/keys/keys.json"
+    j = bad / "mrob/keys/keys.json"
     j.write_text(json.dumps({**json.loads(j.read_text()), "format": 1}))
     with pytest.raises(ValueError, match="another version"):
-        Keys(root)
+        Keys(bad)
     unpack(root, packed / "u")
     assert not (packed / "u/mrob").exists()

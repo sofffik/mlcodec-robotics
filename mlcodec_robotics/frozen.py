@@ -455,9 +455,8 @@ def write_features(
             at += len(b[cams[0]])
         if at != n:
             raise ValueError("the loader gave another number of rows")
-        for x in maps.values():
-            x.flush()
-        maps.clear()
+        for c in cams:
+            maps.pop(c).flush()  # no name may keep a map: Windows does not rename a folder with an open file
         info = {
             "format": 1,
             "rows": n,

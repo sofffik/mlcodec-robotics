@@ -22,3 +22,4 @@ First public version.
 ### Fixed
 - Datasets that store the state before the action, as most LeRobot sets do, gave larger files than the published sizes: up to 9 % on ALOHA, 51 % on cmu_stretch, 4.6 times on PushT.
 - The commands did not start on Python 3.10 and 3.11.
+- `features` failed on Windows at its last step, because a finished file was still open.

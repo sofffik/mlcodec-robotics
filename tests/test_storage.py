@@ -63,6 +63,8 @@ def test_same_samples(folders, episodes, delta):
 
 @pytest.mark.parametrize("start", ["fork", "spawn"])
 def test_workers(folders, start):
+    if start not in torch.multiprocessing.get_all_start_methods():
+        pytest.skip(f"this system has no {start}")
     d = LeRobotDataset("a/b", root=folders / "packed")
     one = [b["action"] for b in torch.utils.data.DataLoader(d, batch_size=5)]
     two = [
