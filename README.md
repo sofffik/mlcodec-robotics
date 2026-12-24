@@ -58,7 +58,7 @@ A first look without any dataset:
 
 simulates a robot arm and prints
 
-    raw 2,187,456 bytes -> 121,327 bytes (5.5 %)
+    raw 2,187,456 bytes -> 100,889 bytes (4.6 %)
     one window: {'observation.state': (16, 6), 'action': (16, 6)}
     every value came back bit for bit
 
