@@ -10,7 +10,7 @@
 [Guide](docs/guide.md) · [Examples](examples/README.md) · [Use cases](docs/use-cases.md) · [Questions](docs/faq.md) · [Theory](docs/theory.md) · [Reference](docs/reference.md) · [Benchmarks](benchmarks/README.md) · [Changelog](CHANGELOG.md)
 
 mlcodec-robotics is a Python package for people who train robot policies with [LeRobot](https://github.com/huggingface/lerobot). It makes
-SmolVLA fine-tuning about 5.5 times faster by computing the frozen vision model once, or 7.8 times with the frozen language model stored as well (rounded; the quality of the trained policy is not tested yet). It also compresses LeRobot datasets without
+SmolVLA fine-tuning about 5.5 times faster by computing the frozen vision model once, or 8.3 times with the frozen language model stored as well (rounded; the quality of the trained policy is not tested yet). It also compresses LeRobot datasets without
 loss: every number and every pixel comes back bit for bit, and training reads the compressed folder directly.
 
 <picture>
