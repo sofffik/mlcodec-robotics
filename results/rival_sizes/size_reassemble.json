@@ -1,0 +1,96 @@
+{
+ "info": {
+  "shipped_bytes": 35639140,
+  "shipped_how": [
+   "SNAPPY:PLAIN/RLE/RLE_DICTIONARY"
+  ],
+  "file_bytes": 46848105,
+  "name": "reassemble",
+  "fields": [
+   "action",
+   "observation.state",
+   "observation.force",
+   "observation.torque",
+   "observation.force.base",
+   "observation.torque.base"
+  ],
+  "shapes": [
+   [
+    148444,
+    9
+   ],
+   [
+    148444,
+    36
+   ],
+   [
+    148444,
+    3
+   ],
+   [
+    148444,
+    3
+   ],
+   [
+    148444,
+    3
+   ],
+   [
+    148444,
+    3
+   ]
+  ],
+  "dtypes": [
+   "float32",
+   "float32",
+   "float32",
+   "float32",
+   "float32",
+   "float32"
+  ],
+  "raw_bytes": 33845232,
+  "rows": 148444,
+  "rows_in_files": 148444,
+  "episodes": 15,
+  "files": 1,
+  "sha256_of_file_digests": "c23cbd7f7504cf0ba2061a587eb5fd12b96e1af3f9c5b89365f252f10e349ae5"
+ },
+ "size": {
+  "recording": {
+   "raw": 33845232,
+   "mlcodec.rules": 18282801,
+   "mlcodec.rules ranks only": 18282051,
+   "pcodec 8": 19136033,
+   "pcodec 12": 18738623,
+   "fpzip": 21483602,
+   "blosc2 shuffle+zstd9": 20939258,
+   "blosc2 bitshuffle+zstd9": 21871583,
+   "zstd 3": 26172158,
+   "zstd 19": 25336821,
+   "split+zstd 19": 20768350,
+   "delta+split+zstd 19": 20300694,
+   "parquet dict+zstd 19": 39375569,
+   "parquet split+zstd 19": 21622066
+  },
+  "episode": {
+   "raw": 33845232,
+   "mlcodec.rules": 18681749,
+   "mlcodec.rules ranks only": 18656516,
+   "pcodec 8": 19325163,
+   "pcodec 12": 19113267,
+   "fpzip": 21554256,
+   "blosc2 shuffle+zstd9": 20735665,
+   "blosc2 bitshuffle+zstd9": 22066626,
+   "zstd 3": 24179570,
+   "zstd 19": 22010991,
+   "split+zstd 19": 18675750,
+   "delta+split+zstd 19": 18234526,
+   "parquet dict+zstd 19": 37563140,
+   "parquet split+zstd 19": 21907086
+  }
+ },
+ "payloads": {
+  "recording": 6,
+  "episode": 15
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "widowx_ai_orange_block_transfer",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "TrossenRoboticsCommunity/widowx_ai_orange_block_transfer",
+ "revision": "b155da7ac509889e0d860f80fc880e103dc5da77",
+ "channels": 28,
+ "rows": 13180,
+ "episodes": 20,
+ "raw": 1476160,
+ "prototype": {
+  "fast": {
+   "bytes": 157113,
+   "profile": "grid",
+   "encode_s": 28.6,
+   "decode_MBps": 7.2
+  },
+  "compact": {
+   "bytes": 143852,
+   "profile": "grid",
+   "encode_s": 19.5,
+   "decode_MBps": 4.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 385806,
+  "encode_MBps": 9.3,
+  "decode_MBps": 212.1
+ },
+ "ours": {
+  "bytes": 135063,
+  "model": 19953,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 29.5
+ }
+}

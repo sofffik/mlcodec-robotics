@@ -1,0 +1,38 @@
+{
+ "name": "dlr_edan_shared_control",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/dlr_edan_shared_control",
+ "revision": "2e7a7879c3f467e468132ab719835bd432a0aeb2",
+ "channels": 14,
+ "rows": 8928,
+ "episodes": 104,
+ "raw": 499968,
+ "prototype": {
+  "fast": {
+   "bytes": 356790,
+   "profile": "general",
+   "encode_s": 6.7,
+   "decode_MBps": 19.6
+  },
+  "compact": {
+   "bytes": 356790,
+   "profile": "general",
+   "encode_s": 3.7,
+   "decode_MBps": 38.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 325540,
+  "encode_MBps": 3.8,
+  "decode_MBps": 96.2
+ },
+ "ours": {
+  "bytes": 307747,
+  "model": 4485,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 6.3
+ }
+}

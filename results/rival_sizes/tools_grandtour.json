@@ -1,0 +1,33 @@
+{
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "alp": {
+  "recording": {
+   "bytes": 15297929,
+   "encode_MBps": 255.9,
+   "decode_MBps": 2295.5,
+   "rd_share": 0.16
+  },
+  "episode": {
+   "bytes": 15755289,
+   "encode_MBps": 89.1,
+   "decode_MBps": 898.6,
+   "rd_share": 0.307
+  }
+ },
+ "openzl": {
+  "recording": {
+   "default": 8346400,
+   "level 9": 5745577,
+   "trained": 5754718,
+   "train_seconds": 270,
+   "compressor_bytes": 1267
+  },
+  "episode": {
+   "default": 8485395,
+   "level 9": 8016135,
+   "trained": 7930812,
+   "train_seconds": 352,
+   "compressor_bytes": 1269
+  }
+ }
+}

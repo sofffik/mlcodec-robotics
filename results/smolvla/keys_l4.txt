@@ -1,0 +1,49 @@
+Colab, NVIDIA L4, 24 Dec 2026, LeRobot 0.7.1, batch 64, 200 steps, 2 cameras, lerobot/svla_so101_pickplace, package as in commit cbb3925 (stored keys, format 2).
+First benchmarks/step_smolvla/keys_error.py (in its form before it was tidied up; 4 batches of 32, against LeRobot's own step on the same card), then benchmarks/train_smolvla.sh.
+`keys1` and `keys` were both printed as `keys`: keys in 1 bit and in 2 bits, the default. LeRobot unchanged was not run here; `features` is the way that both this file and training_l4.txt hold.
+
+NVIDIA L4, 23034 MiB
+12
+install 53 s
+in all 86,126,357 -> 85,807,149 bytes; everything was read back and compared
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+11939 rows x 2 cameras x 64 tokens x 960: 2.93 GB
+features 245 s
+Reducing the number of VLM layers to 16 ...
+11939 rows x 138 places x 10240 numbers in 1 bits on average: 2.11 GB
+rounded: off by 8.1 % of what changes from frame to frame
+keys 1: 100 s, 2161 MB
+Reducing the number of VLM layers to 16 ...
+11939 rows x 138 places x 10240 numbers in 2 bits on average: 4.22 GB
+rounded: off by 2.8 % of what changes from frame to frame
+keys 2: 109 s, 4221 MB
+Reducing the number of VLM layers to 16 ...
+11939 rows x 138 places x 10240 numbers in 3 bits on average: 6.33 GB
+rounded: off by 1.8 % of what changes from frame to frame
+keys 3: 132 s, 6282 MB
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+exact, faster pass     gradient off by  0.51  0.61  0.59  0.74 %   loss +0.017 +0.056 +0.044 -0.020 %
+keys-1                 gradient off by  1.01  1.27  1.36  2.15 %   loss -0.134 +0.321 -0.185 +0.120 %
+   0.177 MB a frame, tables 156 MB, written error 0.0813, unpacking 64 rows 26.5 ms
+keys-2                 gradient off by  0.68  0.84  0.87  1.07 %   loss +0.056 +0.147 -0.032 +0.079 %
+   0.353 MB a frame, tables 207 MB, written error 0.0277, unpacking 64 rows 27.6 ms
+keys-3                 gradient off by  0.62  0.84  0.87  1.00 %   loss +0.002 +0.081 -0.124 +0.137 %
+   0.530 MB a frame, tables 259 MB, written error 0.0176, unpacking 64 rows 41.2 ms
+KGDONE
+== keys1, 142 s with start
+step:50 loss:0.410 data_s:1.374 updt_s:0.252 mem_gb:5.78 
+step:100 loss:0.257 data_s:0.002 updt_s:0.226 mem_gb:5.79 
+step:150 loss:0.217 data_s:0.002 updt_s:0.227 mem_gb:5.79 
+step:200 loss:0.209 data_s:0.007 updt_s:0.229 mem_gb:5.75
+== keys, 143 s with start
+step:50 loss:0.410 data_s:1.379 updt_s:0.259 mem_gb:5.93 
+step:100 loss:0.257 data_s:0.003 updt_s:0.229 mem_gb:5.94 
+step:150 loss:0.217 data_s:0.003 updt_s:0.228 mem_gb:5.94 
+step:200 loss:0.209 data_s:0.009 updt_s:0.233 mem_gb:5.90
+== features, 163 s with start
+step:50 loss:0.410 data_s:1.371 updt_s:0.361 mem_gb:5.35 
+step:100 loss:0.257 data_s:0.003 updt_s:0.343 mem_gb:5.36 
+step:150 loss:0.217 data_s:0.002 updt_s:0.344 mem_gb:5.36 
+step:200 loss:0.209 data_s:0.005 updt_s:0.343 mem_gb:5.32

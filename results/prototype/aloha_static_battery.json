@@ -1,0 +1,38 @@
+{
+ "name": "aloha_static_battery",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/aloha_static_battery",
+ "revision": "06dc3da83c4fd3d1889b00f1dfd3780da8421f64",
+ "channels": 28,
+ "rows": 29400,
+ "episodes": 49,
+ "raw": 3292800,
+ "prototype": {
+  "fast": {
+   "bytes": 139512,
+   "profile": "aloha",
+   "encode_s": 16.3,
+   "decode_MBps": 34.3
+  },
+  "compact": {
+   "bytes": 133227,
+   "profile": "aloha",
+   "encode_s": 20.1,
+   "decode_MBps": 13.2
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 284175,
+  "encode_MBps": 75.5,
+  "decode_MBps": 529.8
+ },
+ "ours": {
+  "bytes": 139033,
+  "model": 13664,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 43.3
+ }
+}

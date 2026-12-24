@@ -1,0 +1,40 @@
+Colab, Tesla T4, 23 Dec 2026, package as in commit 8e37892; single training steps on one batch, two rounds in turn.
+The connection was lost before the part with batch 8 and the training runs.
+Tesla T4, 15360 MiB
+2
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+install 268 s
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+torch 2.15.0
+transformers 5.22.2
+in all 86,126,357 -> 85,807,155 bytes; everything was read back and compared
+AB batch 32
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+tokens of text 10 10 of 48 {'action': ((32, 50, 6), 'torch.float32'), 'action_is_pad': ((32, 50), 'torch.bool'), 'index': ((32,), 'torch.int64'), 'task_index': ((32,), 'torch.int64'), 'episode_index': ((32,), 'torch.int64'), 'frame_index': 
+trained numbers 99880992 {'torch.bfloat16', 'torch.float32'}
+== same weights, noise and times: loss, gradient norm
+plain                                      0.845800 (+0.000 %)  8.1750 (+0.000 %)
+pass                                       0.845973 (+0.020 %)  8.1730 (-0.024 %)
+features                                   0.845973 (+0.020 %)  8.1729 (-0.026 %)
+features+compile                           0.845973 (+0.020 %)  8.1729 (-0.025 %)
+plain+short                                0.845695 (-0.012 %)  8.1745 (-0.006 %)
+plain+amp                                  0.846419 (+0.073 %)  8.1812 (+0.076 %)
+features+fused                             0.845973 (+0.020 %)  8.1730 (-0.024 %)
+features+fused+compile                     0.845973 (+0.020 %)  8.1728 (-0.026 %)
+features+fused+compile+kv                  0.845973 (+0.020 %)  8.1728 (-0.026 %)
+features+amp                               0.845262 (-0.064 %)  8.1749 (-0.001 %)
+features+amp+fused+compile                 0.845262 (-0.064 %)  8.1749 (-0.001 %)
+== ms a step: whole, forward, backward, optimizer; GB; times faster than plain
+plain                                       8526.0  7338.4  1159.2    24.7   8.82   1.00x   rounds 8526 9415
+pass                                        7705.1  7355.5   326.8    24.4   6.59   1.11x   rounds 7705 8225
+features                                    1113.4   756.2   331.5    25.1   4.21   7.66x   rounds 1113 1162
+features+compile                            1114.6   758.7   330.8    24.5   4.21   7.65x   rounds 1115 1160
+plain+short                                 8952.5  7884.5  1042.5    25.0   7.37   0.95x   rounds 9107 8953
+plain+amp                                   9548.8  8241.1  1279.2    25.1   8.24   0.89x   rounds 9564 9549
+features+fused                              1151.3   793.9   343.4    14.3   4.21   7.41x   rounds 1152 1151
+features+fused+compile                      1148.1   792.5   341.9    13.7   4.21   7.43x   rounds 1151 1148
+features+fused+compile+kv                    539.7   181.2   343.2    14.9   4.21  15.80x   rounds 540 541
+features+amp                                1245.7   864.0   357.2    24.1   4.36   6.84x   rounds 1246 1251
+features+amp+fused+compile                  1231.7   861.1   358.5    13.4   4.36   6.92x   rounds 1232 1237

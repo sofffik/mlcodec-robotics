@@ -1,0 +1,55 @@
+Colab, NVIDIA L4, 23 Dec 2026, LeRobot 0.7.1, benchmarks/train_smolvla.sh, batch 64, 200 steps, 2 cameras, lerobot/svla_so101_pickplace, package as in commit 3452d96.
+`keys4` was printed as `keys`: the same script with keys in 4 bits. mem_gb and updt_s are LeRobot's own reports.
+NVIDIA L4, 23034 MiB
+12
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+install 210 s
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+torch 2.15.0
+transformers 5.22.2
+in all 86,126,357 -> 85,807,149 bytes; everything was read back and compared
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+11939 rows x 2 cameras x 64 tokens x 960: 2.93 GB
+README features: exit 0, 220 s
+2799	packed/mrob/features
+python -m mlcodec_robotics train --dataset.root=packed --dataset.repo_id=me/my_dataset --policy.path=lerobot/smolvla_bas
+README train: exit 0
+step:10 loss:1.064 updt_s:0.279 mem_gb:1.77 step:20 loss:0.733 updt_s:0.201 mem_gb:1.79
+overlay         236G   17G  220G   8% /
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+11939 rows x 138 places x 10240 numbers in 8 bits: 16.87 GB
+keys 8 bits: exit 0, 139 s
+16096	packed/mrob/keys
+== keys, 153 s with start
+step:50 loss:0.410 data_s:1.434 updt_s:0.303 mem_gb:5.42
+step:100 loss:0.257 data_s:0.010 updt_s:0.258 mem_gb:5.43
+step:150 loss:0.217 data_s:0.009 updt_s:0.243 mem_gb:5.43
+step:200 loss:0.209 data_s:0.041 updt_s:0.237 mem_gb:5.39
+== features, 164 s with start
+step:50 loss:0.410 data_s:1.412 updt_s:0.369 mem_gb:5.35
+step:100 loss:0.257 data_s:0.003 updt_s:0.352 mem_gb:5.36
+step:150 loss:0.217 data_s:0.002 updt_s:0.347 mem_gb:5.36
+step:200 loss:0.209 data_s:0.006 updt_s:0.344 mem_gb:5.32
+== plain, 487 s with start
+step:50 loss:0.410 data_s:1.467 updt_s:1.993 mem_gb:14.38
+step:100 loss:0.257 data_s:0.011 updt_s:1.916 mem_gb:14.39
+step:150 loss:0.217 data_s:0.011 updt_s:1.916 mem_gb:14.39
+step:200 loss:0.209 data_s:0.042 updt_s:1.905 mem_gb:14.26
+== pass, 371 s with start
+step:50 loss:0.410 data_s:1.482 updt_s:1.412 mem_gb:6.14
+step:100 loss:0.257 data_s:0.011 updt_s:1.326 mem_gb:6.15
+step:150 loss:0.217 data_s:0.011 updt_s:1.322 mem_gb:6.15
+step:200 loss:0.209 data_s:0.043 updt_s:1.326 mem_gb:6.10
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+11939 rows x 138 places x 10240 numbers in 4 bits: 9.05 GB
+keys 4 bits: exit 0, 107 s
+8634	packed/mrob/keys
+== keys4, 145 s with start
+step:50 loss:0.410 data_s:1.427 updt_s:0.261 mem_gb:5.38
+step:100 loss:0.257 data_s:0.005 updt_s:0.228 mem_gb:5.39
+step:150 loss:0.217 data_s:0.005 updt_s:0.228 mem_gb:5.39
+step:200 loss:0.209 data_s:0.009 updt_s:0.244 mem_gb:5.35

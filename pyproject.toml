@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=77", "ziglang"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlcodec-robotics"
+dynamic = ["version"]
+description = "Faster SmolVLA training in LeRobot and lossless compression of LeRobot datasets, bit for bit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE.md", "COMMERCIAL.md"]
+authors = [{ name = "Sofia Budman" }]
+keywords = ["robotics", "lerobot", "smolvla", "vla", "robot-learning", "imitation-learning", "dataset", "lossless-compression", "trajectory", "time-series", "pytorch"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: System :: Archiving :: Compression",
+]
+# One command installs everything that any part of the package uses. LeRobot 0.7 itself needs Python 3.12;
+# on 3.10 and 3.11 all but `train`, `features` and mlcodec_robotics.storage works.
+dependencies = [
+    "numpy>=2.0",
+    "pyarrow>=21",
+    "pillow>=10",
+    "av>=15",
+    "torch>=2.7",
+    "huggingface-hub>=0.34",
+    "lerobot[training,smolvla]>=0.7.1,<0.8; python_version >= '3.12'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy", "build"]
+
+[project.urls]
+Repository = "https://github.com/sofffik/mlcodec-robotics"
+Issues = "https://github.com/sofffik/mlcodec-robotics/issues"
+Changelog = "https://github.com/sofffik/mlcodec-robotics/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["mlcodec_robotics", "mlcodec_robotics._dcx", "mlcodec_robotics._mlcodec"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+mlcodec_robotics = ["py.typed"]
+
+[tool.setuptools.dynamic]
+version = { attr = "mlcodec_robotics.__version__" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["research", "mlcodec_robotics/_mlcodec"]  # the second is an unchanged copy
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+# long comments and messages; short names and one-line helpers of numeric code; zip over lists of known equal length
+ignore = ["E501", "E731", "E741", "B905", "B023", "B028"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+"benchmarks/*" = ["E402", "F821"]
+
+[tool.mypy]
+packages = ["mlcodec_robotics"]
+exclude = ["mlcodec_robotics/_mlcodec/"]
+ignore_missing_imports = true
+follow_imports = "silent"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

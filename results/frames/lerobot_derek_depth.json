@@ -1,0 +1,36 @@
+[
+ {
+  "set": "DerekLX/lerobot_derek_depth",
+  "origin": "real robot with depth",
+  "revision": "7de8053ab5d9331b0505f20a025fd19d6ff25f4b",
+  "column": "observation.images.global_depth",
+  "stored": "PNG",
+  "mode": "I;16",
+  "size": [
+   480,
+   640
+  ],
+  "frames": [
+   97,
+   97
+  ],
+  "raw": 119193600,
+  "max": 6553,
+  "codecs": {
+   "shipped": {
+    "bytes": 25549591,
+    "decode_s": 5.35
+   },
+   "ffv1": {
+    "bytes": 17912598,
+    "encode_s": 6.58,
+    "decode_s": 7.24
+   },
+   "dcx": {
+    "bytes": 20629321,
+    "encode_s": 18.8,
+    "decode_s": 20.7
+   }
+  }
+ }
+]

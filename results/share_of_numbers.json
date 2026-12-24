@@ -1,0 +1,578 @@
+[
+ {
+  "set": "HubLabs/HubEgo-100K",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "IPEC-COMMUNITY/droid_lerobot",
+  "data": 2563544490,
+  "video": 11421408373,
+  "all": 13994932924,
+  "pictures_in_data": false
+ },
+ {
+  "set": "lerobot/FineART",
+  "data": 25139509900,
+  "video": 1008462916154,
+  "all": 1033639537605,
+  "pictures_in_data": false
+ },
+ {
+  "set": "groundedsi/RoboCap-10k",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "LehongWu/language_table_sim-lerobot",
+  "data": 543498041,
+  "video": 0,
+  "all": 543503765,
+  "pictures_in_data": false
+ },
+ {
+  "set": "behavior-1k/2025-challenge-demos",
+  "data": 164533534213,
+  "video": 1389188860900,
+  "all": 1573221015636,
+  "pictures_in_data": false
+ },
+ {
+  "set": "cadene/droid",
+  "data": 2765748231,
+  "video": 11613592676,
+  "all": 14639473005,
+  "pictures_in_data": false
+ },
+ {
+  "set": "LingYu-Robotics/lingyu-realworld-robotics-dataset",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "IPEC-COMMUNITY/language_table_lerobot",
+  "data": 428006751,
+  "video": 0,
+  "all": 428012542,
+  "pictures_in_data": false
+ },
+ {
+  "set": "IPEC-COMMUNITY/bridge_orig_lerobot",
+  "data": 345845776,
+  "video": 4773373054,
+  "all": 5125229058,
+  "pictures_in_data": false
+ },
+ {
+  "set": "cadene/droid_1.0.1",
+  "data": 11682420341,
+  "video": 6505560834,
+  "all": 19166933154,
+  "pictures_in_data": false
+ },
+ {
+  "set": "EgoSteer/EgoSteer-RealWorld",
+  "data": 16728476656,
+  "video": 3157264837993,
+  "all": 3174532670349,
+  "pictures_in_data": false
+ },
+ {
+  "set": "albertwilcox/mesa-all-train-lerobot",
+  "data": 6844914125,
+  "video": 123950401400,
+  "all": 131584770458,
+  "pictures_in_data": false
+ },
+ {
+  "set": "TacVerse/TacVerse",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "yaak-ai/L2D",
+  "data": 1163833247,
+  "video": 4758333416497,
+  "all": 4759595516711,
+  "pictures_in_data": false
+ },
+ {
+  "set": "lerobot/droid_1.0.1",
+  "data": 14345122263,
+  "video": 399662023064,
+  "all": 414709277264,
+  "pictures_in_data": false
+ },
+ {
+  "set": "allenai/MolmoAct2-BimanualYAM-Dataset",
+  "data": 3284795948,
+  "video": 2342926854880,
+  "all": 2346286879808,
+  "pictures_in_data": false
+ },
+ {
+  "set": "BitRobot/HIW-500-LeRobot",
+  "data": 13217915443,
+  "video": 2136819052767,
+  "all": 2150165807187,
+  "pictures_in_data": false
+ },
+ {
+  "set": "adityx23/Pi-Atlas-Full",
+  "data": 760358791,
+  "video": 628715150505,
+  "all": 635546611746,
+  "pictures_in_data": false
+ },
+ {
+  "set": "jesbu1/bridge_v2_lerobot",
+  "data": 380558075,
+  "video": 5061424941,
+  "all": 5447993955,
+  "pictures_in_data": false
+ },
+ {
+  "set": "cadene/agibot_alpha_v30",
+  "data": 21180809239,
+  "video": 1855251499846,
+  "all": 1876447275089,
+  "pictures_in_data": false
+ },
+ {
+  "set": "lerobot/abc_130k_v3_train",
+  "data": 49756360884,
+  "video": 3378199512864,
+  "all": 3428250202570,
+  "pictures_in_data": false
+ },
+ {
+  "set": "physical-intelligence/libero",
+  "data": 34938730091,
+  "video": 0,
+  "all": 34938927454,
+  "pictures_in_data": true
+ },
+ {
+  "set": "zekaiwang/trex_dataset",
+  "data": 3663807714,
+  "video": 1525536772406,
+  "all": 1529272197225,
+  "pictures_in_data": false
+ },
+ {
+  "set": "EgoSteer/EgoSteer-Egocentric",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "adityx23/icl-dataset",
+  "data": 303830958,
+  "video": 15721536108,
+  "all": 16039907112,
+  "pictures_in_data": false
+ },
+ {
+  "set": "periphanes/droid_filter_lerobot",
+  "data": 4408225810,
+  "video": 2695677048,
+  "all": 7203141432,
+  "pictures_in_data": false
+ },
+ {
+  "set": "Crobotia/iUMI",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "RoboColosseum/RoboColosseum-25K",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "SpaceVision-AI/ARCADE-Checkout-FFW-SH5",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "yuanxuewei/lerobot_robocasa",
+  "data": 1310020254,
+  "video": 9320522455,
+  "all": 10735688984,
+  "pictures_in_data": false
+ },
+ {
+  "set": "Dario-Shit4/behavior-1k_2025-challenge-demos",
+  "data": 164533534213,
+  "video": 1389188860900,
+  "all": 1573221015636,
+  "pictures_in_data": false
+ },
+ {
+  "set": "qure-science/open-surgery-suturing-egocentric-multi-view-human-demonstrations-lerobot",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "SpaceVision-AI/ARCADE-Checkout-G1",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "mliu48/telearms-yam-cube-v5-realistic",
+  "data": 389728617596,
+  "video": 2401118121251,
+  "all": 2790986848991,
+  "pictures_in_data": false
+ },
+ {
+  "set": "balatubs123/kumagong",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "EngineAI-Embodied/Awaken-Human-800h",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "sii-rhos-ai/vifailback-dataset-lerobot",
+  "data": 214063565,
+  "video": 28947332146,
+  "all": 29215133223,
+  "pictures_in_data": false
+ },
+ {
+  "set": "allenai/toyblocks-data",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "configinc/HABIT",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "HuggingFaceVLA/libero",
+  "data": 34925150020,
+  "video": 0,
+  "all": 34926157548,
+  "pictures_in_data": true
+ },
+ {
+  "set": "ember-lab-berkeley/robocasa365-pretrain-mg",
+  "data": 17905751808,
+  "video": 297454742119,
+  "all": 315391414259,
+  "pictures_in_data": false
+ },
+ {
+  "set": "origin-data-lab/produce-packing-egocentric-stereo-imu-lerobot",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "RoboCOIN/Cobot_Magic_make_hamburger",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "LeCAR-Lab/Wanda",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "groundedsi/RoboWrist-1k",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "declare-lab/RoboQuest",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "mliu48/telearms-yam-cube-v4-dr",
+  "data": 29861496795,
+  "video": 60168461606,
+  "all": 90054644190,
+  "pictures_in_data": false
+ },
+ {
+  "set": "k1000dai/behavior1k-only-rgb",
+  "data": 141992687251,
+  "video": 372410426965,
+  "all": 514403129121,
+  "pictures_in_data": false
+ },
+ {
+  "set": "ShuaKang/my_roboTwin2.0_training",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Qu3tzal/bridgev2",
+  "data": 556295437,
+  "video": 5008144226,
+  "all": 5774434536,
+  "pictures_in_data": false
+ },
+ {
+  "set": "mliu48/telearms-yam-cube-v4",
+  "data": 8627970723,
+  "video": 120289005474,
+  "all": 128925148325,
+  "pictures_in_data": false
+ },
+ {
+  "set": "Biscue5/egoscaler-v2",
+  "data": 334880103,
+  "video": 7258300381,
+  "all": 7599867526,
+  "pictures_in_data": false
+ },
+ {
+  "set": "allenai/MolmoAct2-DROID-Dataset",
+  "data": 4734543264,
+  "video": 253564034966,
+  "all": 258712592431,
+  "pictures_in_data": false
+ },
+ {
+  "set": "RoboCOIN/Agilex_Cobot_Magic_heat_burger",
+  "data": 337987571,
+  "video": 140694837994,
+  "all": 141041458689,
+  "pictures_in_data": false
+ },
+ {
+  "set": "simscale-agentic/simscale-datasets",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "RoboCOIN/Cobot_Magic_desktop_organization",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "brandonyang/artem-pour-water",
+  "data": 317945753,
+  "video": 31106764312,
+  "all": 664275641813,
+  "pictures_in_data": false
+ },
+ {
+  "set": "brandonyang/umi-live-dataset",
+  "data": 728512200,
+  "video": 65624693850,
+  "all": 66529286611,
+  "pictures_in_data": false
+ },
+ {
+  "set": "arete-robotics/egocentric-10k-robot-so101",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "arete-robotics/egocentric-10k-robot-ur5e",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Jay-Ye/EgoVerse-Mecka-LeRobot-V3.0",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "ZZJAsher/wuji_ego_mint",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "USC-PSI-Lab/SIMPLE-decoupled-wbc-Teleop",
+  "data": 326073617,
+  "video": 1269299121,
+  "all": 1620484724,
+  "pictures_in_data": false
+ },
+ {
+  "set": "revanth-senthil/single_block_stack_yam_r1lite",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "huzheyuan/abc130k_v3_train",
+  "data": 135989519514,
+  "video": 5250028183465,
+  "all": 5386299581409,
+  "pictures_in_data": false
+ },
+ {
+  "set": "se3labs/real-robodojo-teleop-500",
+  "data": 163627974,
+  "video": 104155278196,
+  "all": 105795298960,
+  "pictures_in_data": false
+ },
+ {
+  "set": "SpaceVision-AI/ARCADE-Checkout-UR10e",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "brandonyang/robot-umi-lidar3d-e2e",
+  "data": 4064156,
+  "video": 2954580586,
+  "all": 38413057990,
+  "pictures_in_data": false
+ },
+ {
+  "set": "BitRobot/berkeley-frodobots-lerobot-7k",
+  "data": 15342378082,
+  "video": 526255904236,
+  "all": 542009184802,
+  "pictures_in_data": false
+ },
+ {
+  "set": "nurtayev-d/seasondish-shake-ag-1000ep",
+  "data": 70503008,
+  "video": 10672025939,
+  "all": 22019981356,
+  "pictures_in_data": false
+ },
+ {
+  "set": "saaduddinM/rbo_oxe_base_droid_lerobot",
+  "data": 935891028,
+  "video": 56229913077,
+  "all": 57183606006,
+  "pictures_in_data": false
+ },
+ {
+  "set": "zhiyundeng/AirLock-WACV2026",
+  "data": 5272991,
+  "video": 50145487989,
+  "all": 54125801003,
+  "pictures_in_data": false
+ },
+ {
+  "set": "ember-lab-berkeley/robocasa365-pretrain-composite",
+  "data": 3061313824,
+  "video": 77158643715,
+  "all": 80221770109,
+  "pictures_in_data": false
+ },
+ {
+  "set": "unitreerobotics/G1_Dex1_Assemble_Stool",
+  "data": 657876671,
+  "video": 108298458590,
+  "all": 108962326698,
+  "pictures_in_data": false
+ },
+ {
+  "set": "LuteCorp/soft-yubi-100h",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "csjihwanh/demogen-rgbd-fr3-cube-stacking",
+  "data": 93647149,
+  "video": 42428401078,
+  "all": 42522171850,
+  "pictures_in_data": false
+ },
+ {
+  "set": "QiweiLi/CrossWAM-RoboTwin2.0",
+  "data": 2350379676,
+  "video": 36229900150,
+  "all": 39185956372,
+  "pictures_in_data": false
+ },
+ {
+  "set": "unitreerobotics/G1_Dex1_Pink_Tool_Storage_Hard",
+  "data": 798997157,
+  "video": 89729062561,
+  "all": 90534176403,
+  "pictures_in_data": false
+ },
+ {
+  "set": "unitreerobotics/G1_Dex1_Fold_Clothes",
+  "data": 153186386,
+  "video": 65469637716,
+  "all": 65626736159,
+  "pictures_in_data": false
+ },
+ {
+  "set": "sitthaveet/duolingo_to_nest_20261101_154145",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Tommoro-AI/open-5f",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Pantheon-inc/DiverseUMI-sample100",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Damin3927/SWEEP-Bench",
+  "data": 145284936016,
+  "video": 0,
+  "all": 145361866607,
+  "pictures_in_data": true
+ },
+ {
+  "set": "LabyrinthAl/household_tasks_demo",
+  "data": 644270359,
+  "video": 4821808409,
+  "all": 5552508258,
+  "pictures_in_data": false
+ },
+ {
+  "set": "OriginFlow-AI/origindata-preview-sample",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Jay-Ye/EgoVerse-Scale-LeRobot-V3.0",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "Geoffrey19/xsyn",
+  "data": 9091439719,
+  "video": 0,
+  "all": 9091443291,
+  "pictures_in_data": false
+ },
+ {
+  "set": "OpenDriveLab-org/Kai0",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "starpilot-ai/starpilot-mobile-umi-samples",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "wake-inc/egocentric-100h",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "noidai-official/noid-one-arm-emg-object-transfer-sample",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "robot-lev/reassemble",
+  "data": 454159784,
+  "video": 39964565002,
+  "all": 86334690716,
+  "pictures_in_data": false
+ },
+ {
+  "set": "EngineAI-Embodied/Awaken-Human",
+  "error": "JSONDecodeError"
+ },
+ {
+  "set": "pepijn223/robocasa_pretrain_human300_v4",
+  "data": 2076303556,
+  "video": 361485939679,
+  "all": 363630442223,
+  "pictures_in_data": false
+ },
+ {
+  "set": "jnogga/droid_success",
+  "data": 5788940026,
+  "video": 1137124317513,
+  "all": 1142924116677,
+  "pictures_in_data": false
+ },
+ {
+  "set": "acleary/vega_pick_and_place_grippers",
+  "data": 11154508,
+  "video": 14021909294,
+  "all": 14033662400,
+  "pictures_in_data": false
+ },
+ {
+  "set": "saaduddinM/rbo_oxe_base_language_table_lerobot",
+  "data": 377059269,
+  "video": 0,
+  "all": 377065972,
+  "pictures_in_data": false
+ },
+ {
+  "set": "StrandsAgents/so101_arm2_fill_wrist",
+  "data": 580333,
+  "video": 102457965,
+  "all": 103368717,
+  "pictures_in_data": false
+ }
+]

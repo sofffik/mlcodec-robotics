@@ -1,0 +1,38 @@
+{
+ "name": "utokyo_pr2_opening_fridge",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/utokyo_pr2_opening_fridge",
+ "revision": "47504c67033d34b1b7f3ae522f35d0e0e5e1eead",
+ "channels": 15,
+ "rows": 11522,
+ "episodes": 80,
+ "raw": 691320,
+ "prototype": {
+  "fast": {
+   "bytes": 421620,
+   "profile": "general",
+   "encode_s": 7.2,
+   "decode_MBps": 14.9
+  },
+  "compact": {
+   "bytes": 421620,
+   "profile": "general",
+   "encode_s": 7.3,
+   "decode_MBps": 26.2
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 391504,
+  "encode_MBps": 1.8,
+  "decode_MBps": 76.5
+ },
+ "ours": {
+  "bytes": 371182,
+  "model": 4314,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 8.0
+ }
+}

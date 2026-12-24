@@ -1,0 +1,38 @@
+{
+ "name": "aloha_static_coffee",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/aloha_static_coffee",
+ "revision": "b144896feb1f37398a862927b22cd3abdf005a6b",
+ "channels": 28,
+ "rows": 55000,
+ "episodes": 50,
+ "raw": 6160000,
+ "prototype": {
+  "fast": {
+   "bytes": 248219,
+   "profile": "aloha",
+   "encode_s": 106.4,
+   "decode_MBps": 18.9
+  },
+  "compact": {
+   "bytes": 237832,
+   "profile": "aloha",
+   "encode_s": 143.7,
+   "decode_MBps": 2.3
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 490208,
+  "encode_MBps": 16.5,
+  "decode_MBps": 119.6
+ },
+ "ours": {
+  "bytes": 247988,
+  "model": 15069,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 51.2
+ }
+}

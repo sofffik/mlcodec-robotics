@@ -1,0 +1,19 @@
+=== speed pusht_image
+ACTConfig        everything       {'LeRobot': [518.8, 357.6, 486.5, 464.9, 361.0], 'packed': [717.9, 1038.7, 783.1, 890.2, 1060.9]} medians 1.92x
+ACTConfig        without video    {'LeRobot': 546.9, 'packed': 1246.2} 2.28x
+DiffusionConfig  everything       {'LeRobot': [291.7, 247.9, 333.9, 221.1, 275.6], 'packed': [489.7, 543.2, 319.7, 488.4, 522.6]} medians 1.78x
+DiffusionConfig  without video    {'LeRobot': 303.7, 'packed': 589.2} 1.94x
+=== memory pusht_image
+LeRobot  disk     31.6 MB  open 0.72 s, memory after opening 75 MB, with 2 workers 146 MB (25650 rows)
+packed   disk     12.7 MB  open 0.67 s, memory after opening 62 MB, with 2 workers 110 MB (25650 rows)
+=== speed svla_so101_pickplace
+ACTConfig        everything       {'LeRobot': [31.0, 42.8, 40.9, 43.8, 48.0], 'packed': [46.8, 45.9, 37.0, 37.1, 41.1]} medians 0.96x
+ACTConfig        without video    {'LeRobot': 609.5, 'packed': 7230.5} 11.86x
+DiffusionConfig  everything       {'LeRobot': [19.1, 22.5, 25.9, 27.7, 20.9], 'packed': [24.6, 23.2, 25.5, 22.9, 24.4]} medians 1.08x
+DiffusionConfig  without video    {'LeRobot': 528.9, 'packed': 4194.4} 7.93x
+=== memory svla_so101_pickplace
+LeRobot  disk     86.1 MB  open 0.55 s, memory after opening 52 MB, with 2 workers 95 MB (11939 rows)
+packed   disk     85.8 MB  open 0.89 s, memory after opening 54 MB, with 2 workers 81 MB (11939 rows)
+EXIT 0
+
+

@@ -1,0 +1,38 @@
+{
+ "name": "svla_so101_pickplace",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/svla_so101_pickplace",
+ "revision": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+ "channels": 12,
+ "rows": 11939,
+ "episodes": 50,
+ "raw": 573072,
+ "prototype": {
+  "fast": {
+   "bytes": 53296,
+   "profile": "grid",
+   "encode_s": 27.9,
+   "decode_MBps": 5.0
+  },
+  "compact": {
+   "bytes": 50107,
+   "profile": "grid",
+   "encode_s": 31.0,
+   "decode_MBps": 1.3
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 118296,
+  "encode_MBps": 5.0,
+  "decode_MBps": 25.5
+ },
+ "ours": {
+  "bytes": 44992,
+  "model": 4753,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 11.3
+ }
+}

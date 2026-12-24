@@ -1,0 +1,62 @@
+[
+ {
+  "set": "aloha_static_coffee",
+  "raw": 11275000,
+  "parquet_bytes": 3328560,
+  "mrob_bytes": 672812,
+  "read_MBps": {
+   "parquet": 255.9,
+   "mrob": 33.2,
+   "mrob, 2 threads": 46.5
+  },
+  "batch_ms": {
+   "preloaded": 0.246,
+   "decoded": 182.581
+  }
+ },
+ {
+  "set": "droid_100",
+  "raw": 3124564,
+  "parquet_bytes": 2696695,
+  "mrob_bytes": 973547,
+  "read_MBps": {
+   "parquet": 281.3,
+   "mrob": 44.3,
+   "mrob, 2 threads": 41.0
+  },
+  "batch_ms": {
+   "preloaded": 0.318,
+   "decoded": 29.151
+  }
+ },
+ {
+  "set": "pusht",
+  "raw": 1487700,
+  "parquet_bytes": 674393,
+  "mrob_bytes": 180007,
+  "read_MBps": {
+   "parquet": 102.1,
+   "mrob": 25.5,
+   "mrob, 2 threads": 15.0
+  },
+  "batch_ms": {
+   "preloaded": 0.254,
+   "decoded": 13.603
+  }
+ },
+ {
+  "set": "svla_so101_pickplace",
+  "raw": 1002876,
+  "parquet_bytes": 369943,
+  "mrob_bytes": 47351,
+  "read_MBps": {
+   "parquet": 138.6,
+   "mrob": 24.0,
+   "mrob, 2 threads": 21.4
+  },
+  "batch_ms": {
+   "preloaded": 0.27,
+   "decoded": 24.257
+  }
+ }
+]

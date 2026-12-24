@@ -1,0 +1,38 @@
+{
+ "name": "aloha_static_candy",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "extra",
+ "repo": "lerobot/aloha_static_candy",
+ "revision": "6728831ef9674b74f3ce20bf517890e9ee20b0d9",
+ "channels": 28,
+ "rows": 35000,
+ "episodes": 50,
+ "raw": 3920000,
+ "prototype": {
+  "fast": {
+   "bytes": 178392,
+   "profile": "aloha",
+   "encode_s": 19.4,
+   "decode_MBps": 18.8
+  },
+  "compact": {
+   "bytes": 171431,
+   "profile": "aloha",
+   "encode_s": 29.2,
+   "decode_MBps": 5.7
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 380123,
+  "encode_MBps": 37.1,
+  "decode_MBps": 283.2
+ },
+ "ours": {
+  "bytes": 175159,
+  "model": 15719,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 49.2
+ }
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "set": "kelvinzhaozg/digit3a_hardware_box_pickup_dataset_rgbd",
+  "origin": "real robot with depth",
+  "revision": "928839e9fce89bc8fb276fc035fe8450e50e0ec1",
+  "column": "observation.images.rgb",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   240,
+   424,
+   3
+  ],
+  "frames": [
+   100,
+   100
+  ],
+  "raw": 61056000,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 28368557,
+    "decode_s": 1.86
+   },
+   "webp": {
+    "bytes": 20286452,
+    "encode_s": 35.68
+   },
+   "ffv1": {
+    "bytes": 19819436,
+    "encode_s": 4.45,
+    "decode_s": 3.25
+   },
+   "x264": {
+    "bytes": 7743186,
+    "encode_s": 13.13,
+    "decode_s": 2.04
+   },
+   "x265": {
+    "bytes": 8048150,
+    "encode_s": 17.74,
+    "decode_s": 2.69
+   },
+   "dcxv2 ep": {
+    "bytes": 5480762,
+    "encode_s": 7.08,
+    "decode_s": 3.49
+   },
+   "dcxv3 ep": {
+    "bytes": 5289735,
+    "encode_s": 7.69,
+    "decode_s": 1.72
+   },
+   "dcxv3 10": {
+    "bytes": 7033745,
+    "encode_s": 8.75,
+    "decode_s": 1.66
+   },
+   "dcxv3 1": {
+    "bytes": 20281520,
+    "encode_s": 28.82,
+    "decode_s": 1.36
+   }
+  }
+ },
+ {
+  "set": "kelvinzhaozg/digit3a_hardware_box_pickup_dataset_rgbd",
+  "origin": "real robot with depth",
+  "revision": "928839e9fce89bc8fb276fc035fe8450e50e0ec1",
+  "column": "observation.images.depth",
+  "stored": "PNG",
+  "mode": "I;16",
+  "size": [
+   240,
+   424
+  ],
+  "frames": [
+   100,
+   100
+  ],
+  "raw": 40704000,
+  "max": 8989,
+  "codecs": {
+   "shipped": {
+    "bytes": 10980414,
+    "decode_s": 0.45
+   },
+   "ffv1": {
+    "bytes": 8768004,
+    "encode_s": 1.28,
+    "decode_s": 1.27
+   },
+   "dcx": {
+    "bytes": 9464632,
+    "encode_s": 2.43,
+    "decode_s": 2.39
+   }
+  }
+ }
+]

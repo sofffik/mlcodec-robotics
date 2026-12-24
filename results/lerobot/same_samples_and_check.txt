@@ -1,0 +1,65 @@
+depth
+depth_packed
+g1.mrof
+g2.mrof.part
+pusht_image
+pusht_image_packed
+rival_src
+rival_src0
+rival_src1
+rival_x
+rival_x0
+rival_x1
+svla_so101_pickplace
+svla_so101_pickplace_packed
+...................                                                      [100%]
+19 passed in 100.11s (0:01:40)
+........................                                                 [100%]
+24 passed in 108.65s (0:01:48)
+=== svla_so101_pickplace
+Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+packed 86,126,357 -> 85,807,155 in 16 s
+one row          episodes all: 34 samples, 10 fields IDENTICAL
+one row          episodes [1, 3]: 11 samples, 10 fields IDENTICAL
+ACTConfig        episodes all: 34 samples, 11 fields IDENTICAL
+ACTConfig        episodes [1, 3]: 11 samples, 11 fields IDENTICAL
+DiffusionConfig  episodes all: 34 samples, 14 fields IDENTICAL
+DiffusionConfig  episodes [1, 3]: 11 samples, 14 fields IDENTICAL
+PI05Config       episodes all: 34 samples, 11 fields IDENTICAL
+PI05Config       episodes [1, 3]: 11 samples, 11 fields IDENTICAL
+=== pusht_image
+Disabling torchao because diffusers requires `torchao>=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao>=0.15.0'`.
+packed 31,621,889 -> 12,698,738 in 83 s
+one row          episodes all: 34 samples, 12 fields IDENTICAL
+one row          episodes [1, 3]: 11 samples, 12 fields IDENTICAL
+ACTConfig        episodes all: 34 samples, 13 fields IDENTICAL
+ACTConfig        episodes [1, 3]: 11 samples, 13 fields IDENTICAL
+DiffusionConfig  episodes all: 34 samples, 15 fields IDENTICAL
+DiffusionConfig  episodes [1, 3]: 11 samples, 15 fields IDENTICAL
+PI05Config       episodes all: 34 samples, 13 fields IDENTICAL
+PI05Config       episodes [1, 3]: 11 samples, 13 fields IDENTICAL
+=== check nyu_franka_play_dataset
+Counter({'surprise': 13, 'short': 2, 'spike': 1, 'turn': 1})
+episode 401: short, all sensors: only 4 rows
+episode 435: short, all sensors: only 5 rows
+whole dataset: turn, observation.state[10]: the angle leaps by a full turn in 36 of 454 episodes, 65 times, first in episode 5; use sine and cosine or unwrap it before training
+=== check berkeley_mvp
+Counter({'surprise': 32, 'frozen': 12, 'spike': 5, 'jump': 2})
+
+=== check aloha_mobile_chair
+Counter({'frozen': 3})
+
+=== check svla_so101_pickplace
+Counter()
+
+EXIT 0
+=== depth video (HEVC, 16 bit)
+packed 5,104,337 -> 4,769,832 in 18 s
+one row          episodes all: 24 samples, 10 fields IDENTICAL
+one row          episodes [1, 3]: 9 samples, 10 fields IDENTICAL
+ACTConfig        episodes all: 24 samples, 11 fields IDENTICAL
+ACTConfig        episodes [1, 3]: 9 samples, 11 fields IDENTICAL
+DiffusionConfig  episodes all: 24 samples, 14 fields IDENTICAL
+DiffusionConfig  episodes [1, 3]: 9 samples, 14 fields IDENTICAL
+PI05Config       episodes all: 24 samples, 11 fields IDENTICAL
+PI05Config       episodes [1, 3]: 9 samples, 11 fields IDENTICAL

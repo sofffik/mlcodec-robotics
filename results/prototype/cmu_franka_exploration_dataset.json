@@ -1,0 +1,38 @@
+{
+ "name": "cmu_franka_exploration_dataset",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/cmu_franka_exploration_dataset",
+ "revision": "d8105d004a7bde73e3d0c579e9bada9ef04c5c71",
+ "channels": 15,
+ "rows": 1990,
+ "episodes": 199,
+ "raw": 119400,
+ "prototype": {
+  "fast": {
+   "bytes": 53578,
+   "profile": "zstd",
+   "encode_s": 15.2,
+   "decode_MBps": 21.0
+  },
+  "compact": {
+   "bytes": 53576,
+   "profile": "zstd",
+   "encode_s": 15.3,
+   "decode_MBps": 8.3
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 49243,
+  "encode_MBps": 4.9,
+  "decode_MBps": 14.3
+ },
+ "ours": {
+  "bytes": 42519,
+  "model": 1822,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 1.2
+ }
+}

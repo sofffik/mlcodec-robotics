@@ -1,0 +1,194 @@
+[
+ {
+  "set": "NatashaYang/roboeval_lerobot_dataset",
+  "origin": "simulator",
+  "revision": "52a3f5926e8699765f6eb44caaaebbcc74f094b3",
+  "column": "rgb_head",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   256,
+   256,
+   3
+  ],
+  "frames": [
+   42,
+   46
+  ],
+  "raw": 17301504,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 3824391,
+    "decode_s": 0.19
+   },
+   "webp": {
+    "bytes": 2581212,
+    "encode_s": 10.94
+   },
+   "ffv1": {
+    "bytes": 2762190,
+    "encode_s": 0.72,
+    "decode_s": 0.77
+   },
+   "x264": {
+    "bytes": 2087605,
+    "encode_s": 2.07,
+    "decode_s": 0.53
+   },
+   "x265": {
+    "bytes": 2478868,
+    "encode_s": 4.01,
+    "decode_s": 0.58
+   },
+   "dcxv2 ep": {
+    "bytes": 1364355,
+    "encode_s": 2.05,
+    "decode_s": 1.32
+   },
+   "dcxv3 ep": {
+    "bytes": 1582624,
+    "encode_s": 1.74,
+    "decode_s": 0.4
+   },
+   "dcxv3 10": {
+    "bytes": 1821380,
+    "encode_s": 2.32,
+    "decode_s": 0.36
+   },
+   "dcxv3 1": {
+    "bytes": 3167833,
+    "encode_s": 6.76,
+    "decode_s": 0.37
+   }
+  }
+ },
+ {
+  "set": "NatashaYang/roboeval_lerobot_dataset",
+  "origin": "simulator",
+  "revision": "52a3f5926e8699765f6eb44caaaebbcc74f094b3",
+  "column": "rgb_left_wrist",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   256,
+   256,
+   3
+  ],
+  "frames": [
+   42,
+   46
+  ],
+  "raw": 17301504,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 4728206,
+    "decode_s": 0.29
+   },
+   "webp": {
+    "bytes": 3200118,
+    "encode_s": 11.86
+   },
+   "ffv1": {
+    "bytes": 3510334,
+    "encode_s": 1.26,
+    "decode_s": 1.45
+   },
+   "x264": {
+    "bytes": 3639380,
+    "encode_s": 3.72,
+    "decode_s": 0.69
+   },
+   "x265": {
+    "bytes": 4250256,
+    "encode_s": 6.95,
+    "decode_s": 0.95
+   },
+   "dcxv2 ep": {
+    "bytes": 2858998,
+    "encode_s": 2.4,
+    "decode_s": 1.27
+   },
+   "dcxv3 ep": {
+    "bytes": 3171482,
+    "encode_s": 2.67,
+    "decode_s": 0.37
+   },
+   "dcxv3 10": {
+    "bytes": 3346736,
+    "encode_s": 3.1,
+    "decode_s": 0.35
+   },
+   "dcxv3 1": {
+    "bytes": 3674789,
+    "encode_s": 8.09,
+    "decode_s": 0.34
+   }
+  }
+ },
+ {
+  "set": "NatashaYang/roboeval_lerobot_dataset",
+  "origin": "simulator",
+  "revision": "52a3f5926e8699765f6eb44caaaebbcc74f094b3",
+  "column": "rgb_right_wrist",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   256,
+   256,
+   3
+  ],
+  "frames": [
+   42,
+   46
+  ],
+  "raw": 17301504,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 4742293,
+    "decode_s": 0.2
+   },
+   "webp": {
+    "bytes": 3269320,
+    "encode_s": 11.98
+   },
+   "ffv1": {
+    "bytes": 3761108,
+    "encode_s": 0.8,
+    "decode_s": 0.89
+   },
+   "x264": {
+    "bytes": 2995964,
+    "encode_s": 3.27,
+    "decode_s": 0.64
+   },
+   "x265": {
+    "bytes": 3528985,
+    "encode_s": 6.78,
+    "decode_s": 0.86
+   },
+   "dcxv2 ep": {
+    "bytes": 2796489,
+    "encode_s": 1.95,
+    "decode_s": 1.2
+   },
+   "dcxv3 ep": {
+    "bytes": 3050561,
+    "encode_s": 2.43,
+    "decode_s": 0.38
+   },
+   "dcxv3 10": {
+    "bytes": 3215599,
+    "encode_s": 3.95,
+    "decode_s": 0.52
+   },
+   "dcxv3 1": {
+    "bytes": 3648354,
+    "encode_s": 6.18,
+    "decode_s": 0.32
+   }
+  }
+ }
+]

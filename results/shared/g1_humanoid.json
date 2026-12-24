@@ -1,0 +1,68 @@
+{
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "raw": 39973696,
+ "blocks": 214,
+ "groups": [
+  {
+   "channels": 56,
+   "rows": 178454,
+   "blocks": 214,
+   "ours": {
+    "bytes": 18010201,
+    "model": 212661,
+    "train_s": 59.4,
+    "encode_MBps": 26.8,
+    "decode_MBps": 29.9,
+    "modes": {
+     "bits+move": 10,
+     "bits+move+cross": 16,
+     "bits+cross": 5,
+     "bits": 14,
+     "table+move": 3,
+     "grid": 3,
+     "table+move+cross": 5
+    }
+   },
+   "packed": {
+    "bytes": 18010201,
+    "model": 212661,
+    "repeats": 0,
+    "order": [
+     0,
+     1
+    ],
+    "repeats_channels": 0,
+    "all_s": 111.1,
+    "decode_MBps": 24.4
+   },
+   "pcodec_shared": {
+    "bytes": 18116398,
+    "encode_MBps": 1.2,
+    "decode_MBps": 204.2
+   },
+   "zstd_dict": 27889716,
+   "half": {
+    "bytes": 19410839,
+    "model": 83418,
+    "train_s": 88.0,
+    "encode_MBps": 26.2,
+    "decode_MBps": 25.7,
+    "modes": {
+     "bits+move": 7,
+     "bits+move+cross": 18,
+     "bits+cross": 1,
+     "bits": 23,
+     "table+move": 2,
+     "grid": 3,
+     "table+move+cross": 2
+    },
+    "new_blocks_bytes": 10162480,
+    "refused_blocks": 0
+   }
+  }
+ ],
+ "without_repeats": 18010201,
+ "ours": 18010201,
+ "pcodec_shared": 18116398,
+ "zstd_dict": 27889716
+}

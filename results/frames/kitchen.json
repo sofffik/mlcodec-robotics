@@ -1,0 +1,65 @@
+[
+ {
+  "set": "lerobot/kitchen",
+  "origin": "real camera",
+  "revision": "75bfbd04ad2fe132593c39a73f235df5c923065e",
+  "column": "observation.image",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   1080,
+   1920,
+   3
+  ],
+  "frames": [
+   14
+  ],
+  "raw": 87091200,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 31362844,
+    "decode_s": 1.96
+   },
+   "webp": {
+    "bytes": 17701132,
+    "encode_s": 34.59
+   },
+   "ffv1": {
+    "bytes": 15543238,
+    "encode_s": 2.75,
+    "decode_s": 3.04
+   },
+   "x264": {
+    "bytes": 25413927,
+    "encode_s": 22.19,
+    "decode_s": 3.05
+   },
+   "x265": {
+    "bytes": 28481011,
+    "encode_s": 44.98,
+    "decode_s": 4.01
+   },
+   "dcxv2 ep": {
+    "bytes": 14795307,
+    "encode_s": 9.43,
+    "decode_s": 6.67
+   },
+   "dcxv3 ep": {
+    "bytes": 15354096,
+    "encode_s": 7.9,
+    "decode_s": 1.69
+   },
+   "dcxv3 10": {
+    "bytes": 15384794,
+    "encode_s": 9.13,
+    "decode_s": 1.57
+   },
+   "dcxv3 1": {
+    "bytes": 15766112,
+    "encode_s": 6.91,
+    "decode_s": 1.46
+   }
+  }
+ }
+]

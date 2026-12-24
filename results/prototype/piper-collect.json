@@ -1,0 +1,38 @@
+{
+ "name": "piper-collect",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/piper-collect",
+ "revision": "4d0152e57001cf676c75baaa35cc7ea119406e69",
+ "channels": 13,
+ "rows": 121789,
+ "episodes": 212,
+ "raw": 6333028,
+ "prototype": {
+  "fast": {
+   "bytes": 1280407,
+   "profile": "general",
+   "encode_s": 37.0,
+   "decode_MBps": 73.5
+  },
+  "compact": {
+   "bytes": 1280415,
+   "profile": "general",
+   "encode_s": 68.7,
+   "decode_MBps": 29.1
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 2132069,
+  "encode_MBps": 4.2,
+  "decode_MBps": 247.9
+ },
+ "ours": {
+  "bytes": 609602,
+  "model": 4499,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 10.1
+ }
+}

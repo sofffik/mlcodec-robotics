@@ -1,0 +1,65 @@
+[
+ {
+  "set": "lerobot/paris_street",
+  "origin": "real camera",
+  "revision": "1de484da74031e047a96ab02b5822480e96c885d",
+  "column": "observation.image",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   720,
+   1280,
+   3
+  ],
+  "frames": [
+   32
+  ],
+  "raw": 88473600,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 39892223,
+    "decode_s": 2.78
+   },
+   "webp": {
+    "bytes": 21895992,
+    "encode_s": 67.64
+   },
+   "ffv1": {
+    "bytes": 18993270,
+    "encode_s": 4.95,
+    "decode_s": 5.64
+   },
+   "x264": {
+    "bytes": 31494830,
+    "encode_s": 42.7,
+    "decode_s": 3.82
+   },
+   "x265": {
+    "bytes": 38582098,
+    "encode_s": 50.42,
+    "decode_s": 5.93
+   },
+   "dcxv2 ep": {
+    "bytes": 18316765,
+    "encode_s": 15.08,
+    "decode_s": 6.66
+   },
+   "dcxv3 ep": {
+    "bytes": 19065221,
+    "encode_s": 18.15,
+    "decode_s": 5.25
+   },
+   "dcxv3 10": {
+    "bytes": 19105379,
+    "encode_s": 29.01,
+    "decode_s": 1.68
+   },
+   "dcxv3 1": {
+    "bytes": 19159076,
+    "encode_s": 8.9,
+    "decode_s": 1.93
+   }
+  }
+ }
+]

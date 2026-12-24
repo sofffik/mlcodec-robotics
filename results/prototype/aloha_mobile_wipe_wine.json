@@ -1,0 +1,38 @@
+{
+ "name": "aloha_mobile_wipe_wine",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "extra",
+ "repo": "lerobot/aloha_mobile_wipe_wine",
+ "revision": "b57bde2a10c343cbc2be9a0052f126854c4bb091",
+ "channels": 28,
+ "rows": 65000,
+ "episodes": 50,
+ "raw": 7280000,
+ "prototype": {
+  "fast": {
+   "bytes": 302750,
+   "profile": "aloha",
+   "encode_s": 54.9,
+   "decode_MBps": 39.5
+  },
+  "compact": {
+   "bytes": 287848,
+   "profile": "aloha",
+   "encode_s": 67.6,
+   "decode_MBps": 9.1
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 727857,
+  "encode_MBps": 45.4,
+  "decode_MBps": 428.2
+ },
+ "ours": {
+  "bytes": 297807,
+  "model": 16123,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 53.4
+ }
+}

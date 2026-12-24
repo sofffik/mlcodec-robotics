@@ -1,0 +1,63 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "3.12"}
+      - run: pip install ruff mypy numpy
+      - run: ruff check . && ruff format --check . && mypy
+      - name: Pictures and tables come from the raw results
+        run: |
+          python docs/images/make_images.py && git diff --exit-code -- docs/images
+          python benchmarks/tables.py > /dev/null
+          python docs/check_links.py
+
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, python: "3.12"}
+          - {os: ubuntu-latest, python: "3.10"}
+          - {os: windows-latest, python: "3.12"}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "${{ matrix.python }}"}
+      - name: Install with one command (PyTorch for the processor, to save time)
+        run: pip install . pytest --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Use the installed package, not the sources
+        shell: bash
+        run: mkdir ../away && cp -r tests examples ../away/
+      - run: python -m pytest -q tests
+        working-directory: ../away
+      - run: python examples/01_numbers.py
+        working-directory: ../away
+      - run: python examples/02_dataset.py
+        working-directory: ../away
+      - run: python examples/03_lerobot.py
+        if: matrix.python == '3.12'
+        working-directory: ../away

@@ -1,0 +1,26 @@
+lerobot/aloha_static_pro_pencil 25 episodes, 28 channels; untouched: 2 named [0, 6] 17s
+tried 2201 [('GatedRepoError 401 Client Error. (Request ID: Root=1-6b2aac88-004d3ddf1abf4', 1), ('GatedRepoError 401 Client Error. (Request ID: Root=1-6b2aac89-23ef916f013cc', 1), ('RemoteEntryNotFoundError 404 Client Error. (Request ID: Root=1-6b2aac89-6c0ab42910340', 1)] 106s
+  frozen   found   4 of 10, others named 0.0 of 23 | rules   1, isolation forest   1   108s
+  dropped  found   7 of 10, others named 0.0 of 23 | rules   2, isolation forest   5   188s
+  shifted  found  10 of 10, others named 0.0 of 23 | rules   0, isolation forest   0   265s
+  swapped  found   7 of 10, others named 0.2 of 23 | rules   1, isolation forest   6   336s
+  sticky   found   4 of 10, others named 0.0 of 23 | rules   2, isolation forest   2   408s
+  clipped  found   0 of 10, others named 0.0 of 23 | rules   2, isolation forest   3   478s
+  noisy    found   9 of 10, others named 0.0 of 23 | rules   1, isolation forest   2   552s
+lerobot/aloha_mobile_chair 55 episodes, 28 channels; untouched: 3 named [1, 16, 19] 38s
+  frozen   found   8 of 10, others named 0.0 of 53 | rules   1, isolation forest   1   215s
+  dropped  found   5 of 10, others named 0.0 of 53 | rules   0, isolation forest   4   383s
+  shifted  found  10 of 10, others named 0.0 of 53 | rules   0, isolation forest   0   561s
+  swapped  found   1 of 10, others named 0.0 of 53 | rules   2, isolation forest   1   726s
+  sticky   found   7 of 10, others named 0.0 of 53 | rules   1, isolation forest   0   900s
+  clipped  found   1 of 10, others named 0.0 of 53 | rules   0, isolation forest   0   1077s
+  noisy    found  10 of 10, others named 0.2 of 53 | rules   1, isolation forest   0   1250s
+lerobot/berkeley_mvp 80 episodes, 23 channels; untouched: 7 named [11, 12, 25, 43, 50, 54, 62] 16s
+  frozen   found   4 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   92s
+  dropped  found   4 of 10, others named 0.0 of 78 | rules   0, isolation forest   1   171s
+  shifted  found   7 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   253s
+  swapped  found   1 of 10, others named 0.2 of 78 | rules   1, isolation forest   1   334s
+  sticky   found   3 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   412s
+  clipped  found   0 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   489s
+  noisy    found   7 of 10, others named 0.2 of 78 | rules   1, isolation forest   1   567s
+EXIT 0

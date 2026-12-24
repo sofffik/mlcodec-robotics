@@ -1,0 +1,61 @@
+[
+ {
+  "set": "lerobot/xarm_lift_medium_image",
+  "origin": "simulator, 84 px",
+  "revision": "e09bcd486afc459a55b2e3e8a2248a3c4fad56ba",
+  "column": "observation.image",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   84,
+   84,
+   3
+  ],
+  "frames": [
+   25,
+   25
+  ],
+  "raw": 1058400,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 184502,
+    "decode_s": 0.02
+   },
+   "webp": {
+    "bytes": 97518,
+    "encode_s": 0.59
+   },
+   "ffv1": {
+    "bytes": 101011,
+    "encode_s": 0.48,
+    "decode_s": 0.61
+   },
+   "x264": {
+    "bytes": 152007,
+    "encode_s": 1.03,
+    "decode_s": 0.69
+   },
+   "x265": {
+    "bytes": 172564,
+    "encode_s": 1.24,
+    "decode_s": 0.74
+   },
+   "dcxv2 ep": {
+    "bytes": 60053,
+    "encode_s": 0.13,
+    "decode_s": 0.09
+   },
+   "dcxv3 ep": {
+    "bytes": 88055,
+    "encode_s": 0.28,
+    "decode_s": 0.04
+   },
+   "dcxv3 10": {
+    "bytes": 101048,
+    "encode_s": 0.35,
+    "decode_s": 0.05
+   }
+  }
+ }
+]

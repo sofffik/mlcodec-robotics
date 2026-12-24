@@ -1,0 +1,38 @@
+{
+ "name": "imperialcollege_sawyer_wrist_cam",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/imperialcollege_sawyer_wrist_cam",
+ "revision": "fa2512d0965ce44ec2c4abb9f67f5780197b0586",
+ "channels": 9,
+ "rows": 7148,
+ "episodes": 170,
+ "raw": 257328,
+ "prototype": {
+  "fast": {
+   "bytes": 160647,
+   "profile": "general",
+   "encode_s": 3.3,
+   "decode_MBps": 21.0
+  },
+  "compact": {
+   "bytes": 160647,
+   "profile": "general",
+   "encode_s": 2.6,
+   "decode_MBps": 34.9
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 147570,
+  "encode_MBps": 5.0,
+  "decode_MBps": 55.5
+ },
+ "ours": {
+  "bytes": 138900,
+  "model": 1570,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 1.8
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "name": "asu_table_top",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/asu_table_top",
+ "revision": "8067c85183c2c118b660e5dc3c6f92aaca32fb6a",
+ "channels": 14,
+ "rows": 26113,
+ "episodes": 110,
+ "raw": 1462328,
+ "prototype": {
+  "fast": {
+   "bytes": 688542,
+   "profile": "general",
+   "encode_s": 7.9,
+   "decode_MBps": 35.7
+  },
+  "compact": {
+   "bytes": 688542,
+   "profile": "general",
+   "encode_s": 11.4,
+   "decode_MBps": 37.9
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 573447,
+  "encode_MBps": 3.6,
+  "decode_MBps": 169.5
+ },
+ "ours": {
+  "bytes": 457013,
+  "model": 7406,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 22.1
+ }
+}

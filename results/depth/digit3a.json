@@ -1,0 +1,88 @@
+{
+ "set": "kelvinzhaozg/digit3a_hardware_box_pickup_dataset_rgbd",
+ "revision": "928839e9fce89bc8fb276fc035fe8450e50e0ec1",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "cameras": {
+  "observation.images.depth": {
+   "shapes": [
+    [
+     100,
+     240,
+     424
+    ],
+    [
+     100,
+     240,
+     424
+    ]
+   ],
+   "raw": 40704000,
+   "shipped": 10980414,
+   "zeros": 0.3084,
+   "max": 8989,
+   "low_bits_unused": 0,
+   "lossless": {
+    "jpeg xl effort 7": {
+     "bytes": 6825602,
+     "percent_of_raw": 16.77,
+     "encode_MBps": 2.6,
+     "decode_MBps": 15.7
+    },
+    "ffv1 gray16": {
+     "bytes": 8768004,
+     "percent_of_raw": 21.54,
+     "encode_MBps": 45.8,
+     "decode_MBps": 37.6
+    },
+    "dcx": {
+     "bytes": 9463832,
+     "percent_of_raw": 23.25,
+     "encode_MBps": 17.1,
+     "decode_MBps": 21.2
+    },
+    "jpeg xl effort 1": {
+     "bytes": 9854181,
+     "percent_of_raw": 24.21,
+     "encode_MBps": 277.7,
+     "decode_MBps": 93.9
+    },
+    "split+zstd 19": {
+     "bytes": 10728995,
+     "percent_of_raw": 26.36,
+     "encode_MBps": 1.8,
+     "decode_MBps": 162.5
+    },
+    "png16": {
+     "bytes": 11084612,
+     "percent_of_raw": 27.23,
+     "encode_MBps": 21.2,
+     "decode_MBps": 128.8
+    },
+    "rvl": {
+     "bytes": 11255328,
+     "percent_of_raw": 27.65,
+     "encode_MBps": 316.9,
+     "decode_MBps": 382.1
+    },
+    "zstd 19": {
+     "bytes": 11469787,
+     "percent_of_raw": 28.18,
+     "encode_MBps": 2.0,
+     "decode_MBps": 393.5
+    }
+   },
+   "LOSSY: 12 bits + x265": {
+    "bytes": 5466344,
+    "percent_of_raw": 13.43,
+    "encode_MBps": 4.3,
+    "error_mm": {
+     "mean": 0.322,
+     "p99": 1.0,
+     "max": 2
+    },
+    "changed_percent": 32.2,
+    "pixels_without_depth_that_became_10_mm": 6276724
+   }
+  }
+ }
+}

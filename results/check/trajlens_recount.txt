@@ -1,0 +1,21 @@
+=== after
+UNTOUCHED trajlens 2 lines | FAIL  STATISTICAL.STATS_MATCH_DATA24 issue || WARN  STATISTICAL.PER_EPISODE_STATS_MATCH24 issue
+frozen               {'trajlens': '0 of 4'} {}
+dropped              {'trajlens': '4 of 4'} {'trajlens': 'FAIL  STATISTICAL.STATS_MATCH_DATA30 issue'}
+shifted              {'trajlens': '0 of 4'} {}
+swapped              {'trajlens': '0 of 4'} {}
+sticky               {'trajlens': '0 of 4'} {}
+clipped              {'trajlens': '0 of 4'} {}
+noisy                {'trajlens': '0 of 4'} {}
+dropped, renumbered  {'trajlens': '4 of 4'} {'trajlens': 'FAIL  STATISTICAL.STATS_MATCH_DATA29 issue'}
+=== while recording
+UNTOUCHED trajlens 2 lines | FAIL  STATISTICAL.STATS_MATCH_DATA24 issue || WARN  STATISTICAL.PER_EPISODE_STATS_MATCH24 issue
+statistics rewritten for the untouched data; trajlens then: ['FAIL  STATISTICAL.STATS_MATCH_DATA24 issue', 'WARN  STATISTICAL.PER_EPISODE_STATS_MATCH24 issue']
+frozen               {'trajlens': '0 of 3'} {}
+shifted              {'trajlens': '0 of 3'} {}
+swapped              {'trajlens': '0 of 3'} {}
+sticky               {'trajlens': '0 of 3'} {}
+clipped              {'trajlens': '0 of 3'} {}
+noisy                {'trajlens': '0 of 3'} {}
+dropped, renumbered  {'trajlens': '3 of 3'} {'trajlens': 'FAIL  STATISTICAL.STATS_MATCH_DATA26 issue'}
+EXIT 0

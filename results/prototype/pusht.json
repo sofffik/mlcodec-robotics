@@ -1,0 +1,38 @@
+{
+ "name": "pusht",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/pusht",
+ "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+ "channels": 4,
+ "rows": 25650,
+ "episodes": 206,
+ "raw": 410400,
+ "prototype": {
+  "fast": {
+   "bytes": 32121,
+   "profile": "plane",
+   "encode_s": 7.5,
+   "decode_MBps": 5.2
+  },
+  "compact": {
+   "bytes": 32121,
+   "profile": "plane",
+   "encode_s": 8.2,
+   "decode_MBps": 5.3
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 160666,
+  "encode_MBps": 1.6,
+  "decode_MBps": 36.1
+ },
+ "ours": {
+  "bytes": 31611,
+  "model": 1499,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 4.1
+ }
+}

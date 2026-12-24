@@ -1,0 +1,38 @@
+{
+ "name": "koch_pick_place_1_lego",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/koch_pick_place_1_lego",
+ "revision": "afc0b3e54679cb8a94283fbab5a4ccf0d405f10b",
+ "channels": 12,
+ "rows": 39693,
+ "episodes": 102,
+ "raw": 1905264,
+ "prototype": {
+  "fast": {
+   "bytes": 161954,
+   "profile": "grid",
+   "encode_s": 79.0,
+   "decode_MBps": 5.0
+  },
+  "compact": {
+   "bytes": 144830,
+   "profile": "grid",
+   "encode_s": 48.3,
+   "decode_MBps": 2.0
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 175619,
+  "encode_MBps": 13.0,
+  "decode_MBps": 99.4
+ },
+ "ours": {
+  "bytes": 128699,
+  "model": 6169,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 15.3
+ }
+}

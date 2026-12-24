@@ -1,0 +1,38 @@
+{
+ "name": "aloha_mobile_cabinet",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/aloha_mobile_cabinet",
+ "revision": "7a752b39f7e69de7e38aee485a6bab07528a061a",
+ "channels": 28,
+ "rows": 127500,
+ "episodes": 85,
+ "raw": 14280000,
+ "prototype": {
+  "fast": {
+   "bytes": 822738,
+   "profile": "aloha",
+   "encode_s": 121.0,
+   "decode_MBps": 14.1
+  },
+  "compact": {
+   "bytes": 779951,
+   "profile": "aloha",
+   "encode_s": 144.8,
+   "decode_MBps": 12.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 1975793,
+  "encode_MBps": 52.4,
+  "decode_MBps": 711.7
+ },
+ "ours": {
+  "bytes": 773651,
+  "model": 17247,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 61.8
+ }
+}

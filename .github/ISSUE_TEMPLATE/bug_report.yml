@@ -1,0 +1,9 @@
+name: Bug report
+description: Something fails, is slow, or does not come back exactly
+body:
+  - type: textarea
+    attributes: {label: What happened, description: The smallest example that shows it and the whole error message}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Versions, description: "mlcodec-robotics, LeRobot, Python, operating system"}
+    validations: {required: true}

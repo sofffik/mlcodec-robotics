@@ -1,0 +1,6 @@
+videos/observation.images.side/chunk-000/file-000.mp4: libdav1d 640x480, 11937 frames, a keyframe every 2.0 frames, 3.8 kB a frame
+  PyAV, one random frame: decode 4.96 ms, with conversion to RGB 4.41 ms
+  torchcodec, as LeRobot reads: 5.14 ms
+  store full 640x480: raw 922 kB 0.27 ms, WEBP 59 kB 10.43 ms, JPEG 35 kB 4.08 ms
+  store 224: raw 113 kB 0.04 ms, WEBP 18 kB 1.86 ms, JPEG 8 kB 0.56 ms
+EXIT 0

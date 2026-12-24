@@ -1,0 +1,38 @@
+{
+ "name": "aloha_sim_transfer_cube_scripted",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "extra",
+ "repo": "lerobot/aloha_sim_transfer_cube_scripted",
+ "revision": "c5467ba9059e4c65f27775ced212076980a173fb",
+ "channels": 28,
+ "rows": 20000,
+ "episodes": 50,
+ "raw": 2240000,
+ "prototype": {
+  "fast": {
+   "bytes": 660156,
+   "profile": "reference",
+   "encode_s": 12.7,
+   "decode_MBps": 45.8
+  },
+  "compact": {
+   "bytes": 660156,
+   "profile": "reference",
+   "encode_s": 14.4,
+   "decode_MBps": 74.5
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 948213,
+  "encode_MBps": 3.9,
+  "decode_MBps": 133.3
+ },
+ "ours": {
+  "bytes": 625041,
+  "model": 19666,
+  "repeats": 8559,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 81.2
+ }
+}

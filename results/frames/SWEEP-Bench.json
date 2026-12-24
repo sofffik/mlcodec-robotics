@@ -1,0 +1,130 @@
+[
+ {
+  "set": "Damin3927/SWEEP-Bench",
+  "origin": "origin not checked",
+  "revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+  "column": "exterior_image_1_left",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   224,
+   224,
+   3
+  ],
+  "frames": [
+   75,
+   87
+  ],
+  "raw": 24385536,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 12738633,
+    "decode_s": 0.94
+   },
+   "webp": {
+    "bytes": 9334768,
+    "encode_s": 66.6
+   },
+   "ffv1": {
+    "bytes": 9916647,
+    "encode_s": 4.91,
+    "decode_s": 4.97
+   },
+   "x264": {
+    "bytes": 2302253,
+    "encode_s": 5.22,
+    "decode_s": 1.65
+   },
+   "x265": {
+    "bytes": 2732311,
+    "encode_s": 11.26,
+    "decode_s": 1.13
+   },
+   "dcxv2 ep": {
+    "bytes": 2477830,
+    "encode_s": 4.35,
+    "decode_s": 3.04
+   },
+   "dcxv3 ep": {
+    "bytes": 2834212,
+    "encode_s": 5.69,
+    "decode_s": 0.92
+   },
+   "dcxv3 10": {
+    "bytes": 3884844,
+    "encode_s": 13.36,
+    "decode_s": 1.35
+   },
+   "dcxv3 1": {
+    "bytes": 10893707,
+    "encode_s": 52.85,
+    "decode_s": 0.9
+   }
+  }
+ },
+ {
+  "set": "Damin3927/SWEEP-Bench",
+  "origin": "origin not checked",
+  "revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+  "column": "wrist_image_left",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   224,
+   224,
+   3
+  ],
+  "frames": [
+   75,
+   87
+  ],
+  "raw": 24385536,
+  "max": 247,
+  "codecs": {
+   "shipped": {
+    "bytes": 9836497,
+    "decode_s": 0.67
+   },
+   "webp": {
+    "bytes": 6971942,
+    "encode_s": 21.32
+   },
+   "ffv1": {
+    "bytes": 7163539,
+    "encode_s": 2.93,
+    "decode_s": 3.35
+   },
+   "x264": {
+    "bytes": 6234062,
+    "encode_s": 9.83,
+    "decode_s": 1.95
+   },
+   "x265": {
+    "bytes": 6742208,
+    "encode_s": 21.26,
+    "decode_s": 1.85
+   },
+   "dcxv2 ep": {
+    "bytes": 5852205,
+    "encode_s": 6.46,
+    "decode_s": 4.45
+   },
+   "dcxv3 ep": {
+    "bytes": 6255012,
+    "encode_s": 8.75,
+    "decode_s": 1.41
+   },
+   "dcxv3 10": {
+    "bytes": 6600250,
+    "encode_s": 9.45,
+    "decode_s": 1.08
+   },
+   "dcxv3 1": {
+    "bytes": 8138738,
+    "encode_s": 25.13,
+    "decode_s": 0.81
+   }
+  }
+ }
+]

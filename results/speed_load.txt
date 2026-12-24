@@ -1,0 +1,6 @@
+Colab CPU machine, Intel Xeon 2.20 GHz (AVX2, no AVX-512), 8 logical CPUs, 23 Dec 2026, benchmarks/bench_load.py, best of 5 in turn; files with the columns in the best order
+SPEED {"set": "lerobot/pusht", "raw": 1487700, "episodes": 206, "parquet_bytes": 674393, "mrob_bytes": 66681, "MBps": {"parquet 1": 233.3, "parquet all": 258.6, "before": 29.3, "now 1": 145.1, "now all": 234.4}, "open_ms": 2.5}
+SPEED {"set": "lerobot/svla_so101_pickplace", "raw": 1002876, "episodes": 50, "parquet_bytes": 369943, "mrob_bytes": 47349, "MBps": {"parquet 1": 223.7, "parquet all": 337.7, "before": 44.8, "now 1": 99.7, "now all": 126.9}, "open_ms": 3.3}
+SPEED {"set": "lerobot/aloha_static_coffee", "raw": 11275000, "episodes": 50, "parquet_bytes": 3328560, "mrob_bytes": 653622, "MBps": {"parquet 1": 373.7, "parquet all": 846.4, "before": 55.5, "now 1": 110.9, "now all": 330.4}, "open_ms": 10.5}
+SPEED {"set": "lerobot/droid_100", "raw": 3124564, "episodes": 100, "parquet_bytes": 2696695, "mrob_bytes": 968086, "MBps": {"parquet 1": 388.5, "parquet all": 575.2, "before": 53.9, "now 1": 101.9, "now all": 213.0}, "open_ms": 3.6}
+SPEED {"set": "lerobot/berkeley_autolab_ur5", "raw": 9891839, "episodes": 1000, "parquet_bytes": 4863218, "mrob_bytes": 1781496, "MBps": {"parquet 1": 408.7, "parquet all": 831.5, "before": 30.4, "now 1": 126.7, "now all": 395.5}, "open_ms": 6.9}

@@ -1,0 +1,108 @@
+{
+ "set": "lerobot/outdoor-depth",
+ "revision": "7c63dc16226035cdd79fffc95404e82723bda5ad",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "cameras": {
+  "observation.images.depth": {
+   "shapes": [
+    [
+     40,
+     720,
+     1280
+    ]
+   ],
+   "raw": 73728000,
+   "shipped": 73732880,
+   "repeated_frames": 0,
+   "zeros": 0.1247,
+   "max": 32767,
+   "low_bits_unused": 0,
+   "lossless": {
+    "d16 warm": {
+     "bytes": 4110507,
+     "percent_of_raw": 5.58,
+     "encode_MBps": 14.6,
+     "decode_MBps": 13.0
+    },
+    "d16 clip": {
+     "bytes": 4110507,
+     "percent_of_raw": 5.58,
+     "encode_MBps": 14.7,
+     "decode_MBps": 13.2
+    },
+    "d16": {
+     "bytes": 4152351,
+     "percent_of_raw": 5.63,
+     "encode_MBps": 14.2,
+     "decode_MBps": 12.9
+    },
+    "jpeg xl effort 7": {
+     "bytes": 4821631,
+     "percent_of_raw": 6.54,
+     "encode_MBps": 4.8,
+     "decode_MBps": 14.0
+    },
+    "zstd 19": {
+     "bytes": 8691252,
+     "percent_of_raw": 11.79,
+     "encode_MBps": 1.1,
+     "decode_MBps": 249.4
+    },
+    "dcx integers": {
+     "bytes": 9028693,
+     "percent_of_raw": 12.25,
+     "encode_MBps": 34.4,
+     "decode_MBps": 33.7
+    },
+    "ffv1 gray16": {
+     "bytes": 9081263,
+     "percent_of_raw": 12.32,
+     "encode_MBps": 57.6,
+     "decode_MBps": 47.8
+    },
+    "split+zstd 19": {
+     "bytes": 9756079,
+     "percent_of_raw": 13.23,
+     "encode_MBps": 1.3,
+     "decode_MBps": 135.3
+    },
+    "dcx": {
+     "bytes": 10133081,
+     "percent_of_raw": 13.74,
+     "encode_MBps": 21.4,
+     "decode_MBps": 25.0
+    },
+    "png16": {
+     "bytes": 12752358,
+     "percent_of_raw": 17.3,
+     "encode_MBps": 20.1,
+     "decode_MBps": 99.5
+    },
+    "jpeg xl effort 1": {
+     "bytes": 13168205,
+     "percent_of_raw": 17.86,
+     "encode_MBps": 417.2,
+     "decode_MBps": 95.6
+    },
+    "rvl": {
+     "bytes": 23130924,
+     "percent_of_raw": 31.37,
+     "encode_MBps": 246.4,
+     "decode_MBps": 241.0
+    }
+   },
+   "LOSSY: 12 bits + x265": {
+    "bytes": 15359676,
+    "percent_of_raw": 20.83,
+    "encode_MBps": 2.4,
+    "error_mm": {
+     "mean": 134.903,
+     "p99": 3955.0,
+     "max": 22767
+    },
+    "changed_percent": 44.0,
+    "pixels_without_depth_that_became_10_mm": 4595189
+   }
+  }
+ }
+}

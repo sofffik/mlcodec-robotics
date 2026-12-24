@@ -1,0 +1,43 @@
+The same machine and package as training_l4.txt; benchmarks/step_smolvla/variants.py: single training steps on one batch, three rounds in turn
+AB batch 64
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+tokens of text 10 10 of 48 {'action': ((64, 50, 6), 'torch.float32'), 'action_is_pad': ((64, 50), 'torch.bool'), 'index': ((64,), 'torch.int64'), 'task_index': ((64,), 'torch.int64'), 'episode_index': ((64,), 'torch.int64'), 'frame_index': ((64,), 'torch.int64'), 'timestamp': ((64,), 'torch.float32'), 'observation.state': ((64, 6), 'torch.float32'), 'observation.images.camera1': ((64, 3, 480, 640), 'torch.float32'), 'observation.images.camera2': ((64, 3, 480, 640), 'torch.float32'), 'observation.language.tokens': ((64, 48), 'torch.int64'), 'observation.language.attention_mask': ((64, 48), 'torch.bool')}
+trained numbers 99880992 {'torch.bfloat16', 'torch.float32'}
+== same weights, noise and times: loss, gradient norm
+plain                                      0.858359 (+0.000 %)  7.1266 (+0.000 %)
+pass                                       0.858246 (-0.013 %)  7.1215 (-0.072 %)
+features                                   0.858246 (-0.013 %)  7.1216 (-0.071 %)
+plain+amp                                  0.858119 (-0.028 %)  7.1249 (-0.025 %)
+plain+amp+fused                            0.858119 (-0.028 %)  7.1249 (-0.025 %)
+features+fused                             0.858246 (-0.013 %)  7.1217 (-0.069 %)
+features+kv                                0.858246 (-0.013 %)  7.1216 (-0.071 %)
+== ms a step: whole, forward, backward, optimizer; GB; times faster than plain
+plain                                       1919.5  1345.0   551.5    23.0  16.08   1.00x   rounds 1928 1920 1928
+pass                                        1338.7  1200.8   115.2    22.3   7.23   1.43x   rounds 1347 1339 1339
+features                                     346.8   208.3   115.8    22.2   6.83   5.54x   rounds 351 347 348
+plain+amp                                   2057.9  1491.6   543.1    22.9  14.89   0.93x   rounds 2070 2066 2058
+plain+amp+fused                             2040.7  1486.2   542.5    12.2  14.89   0.94x   rounds 2041 2058 2049
+features+fused                               336.9   208.3   115.7    11.9   6.83   5.70x   rounds 337 339 338
+features+kv                                  205.7    70.5   112.7    22.2   6.84   9.33x   rounds 208 208 206
+AB batch 8
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+tokens of text 10 10 of 48 {'action': ((8, 50, 6), 'torch.float32'), 'action_is_pad': ((8, 50), 'torch.bool'), 'index': ((8,), 'torch.int64'), 'task_index': ((8,), 'torch.int64'), 'episode_index': ((8,), 'torch.int64'), 'frame_index': ((8,), 'torch.int64'), 'timestamp': ((8,), 'torch.float32'), 'observation.state': ((8, 6), 'torch.float32'), 'observation.images.camera1': ((8, 3, 480, 640), 'torch.float32'), 'observation.images.camera2': ((8, 3, 480, 640), 'torch.float32'), 'observation.language.tokens': ((8, 48), 'torch.int64'), 'observation.language.attention_mask': ((8, 48), 'torch.bool')}
+trained numbers 99880992 {'torch.bfloat16', 'torch.float32'}
+== same weights, noise and times: loss, gradient norm
+plain                                      0.907170 (+0.000 %)  11.1424 (+0.000 %)
+pass                                       0.909239 (+0.228 %)  11.1651 (+0.204 %)
+features                                   0.909239 (+0.228 %)  11.1650 (+0.203 %)
+plain+amp                                  0.907326 (+0.017 %)  11.1688 (+0.237 %)
+plain+amp+fused                            0.907326 (+0.017 %)  11.1688 (+0.237 %)
+features+fused                             0.909239 (+0.228 %)  11.1651 (+0.204 %)
+features+kv                                0.909239 (+0.228 %)  11.1648 (+0.201 %)
+== ms a step: whole, forward, backward, optimizer; GB; times faster than plain
+plain                                        271.2   170.2    78.6    22.0   3.42   1.00x   rounds 271 272 278
+pass                                         282.8   192.8    68.0    21.8   2.29   0.96x   rounds 283 285 286
+features                                     183.2    93.7    67.7    22.1   2.24   1.48x   rounds 184 190 183
+plain+amp                                    286.4   183.6    81.1    22.0   3.27   0.95x   rounds 287 290 286
+plain+amp+fused                              276.0   182.9    81.1    11.3   3.27   0.98x   rounds 276 280 278
+features+fused                               177.0    95.6    69.3    11.3   2.24   1.53x   rounds 179 181 177
+features+kv                                  154.7    65.8    67.1    21.8   2.24   1.75x   rounds 155 163 156

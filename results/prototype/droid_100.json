@@ -1,0 +1,38 @@
+{
+ "name": "droid_100",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/droid_100",
+ "revision": "87301a2d2e99340e2010c9ef0f1d8e780b08aaf9",
+ "channels": 14,
+ "rows": 32212,
+ "episodes": 100,
+ "raw": 1803872,
+ "prototype": {
+  "fast": {
+   "bytes": 1090110,
+   "profile": "general",
+   "encode_s": 11.4,
+   "decode_MBps": 16.1
+  },
+  "compact": {
+   "bytes": 1090048,
+   "profile": "general",
+   "encode_s": 10.8,
+   "decode_MBps": 28.2
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 1027883,
+  "encode_MBps": 4.6,
+  "decode_MBps": 338.6
+ },
+ "ours": {
+  "bytes": 964318,
+  "model": 5287,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 12.5
+ }
+}

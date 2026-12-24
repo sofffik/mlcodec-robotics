@@ -1,0 +1,38 @@
+{
+ "name": "ucsd_pick_and_place_dataset",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/ucsd_pick_and_place_dataset",
+ "revision": "5af7ee806291f5b95eafafe29eaf1d31012fcc03",
+ "channels": 11,
+ "rows": 67750,
+ "episodes": 1355,
+ "raw": 2981000,
+ "prototype": {
+  "fast": {
+   "bytes": 2072590,
+   "profile": "general",
+   "encode_s": 11.7,
+   "decode_MBps": 33.7
+  },
+  "compact": {
+   "bytes": 2071885,
+   "profile": "general",
+   "encode_s": 12.7,
+   "decode_MBps": 36.7
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 1544487,
+  "encode_MBps": 4.5,
+  "decode_MBps": 95.7
+ },
+ "ours": {
+  "bytes": 1542506,
+  "model": 7602,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 16.4
+ }
+}

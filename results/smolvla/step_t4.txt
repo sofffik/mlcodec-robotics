@@ -1,0 +1,10 @@
+Tesla T4, 15360 MiB
+      2 avx2       2 avx512bw       2 avx512dq       2 avx512f       2 avx512vl Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+level 5
+22 passed, 10 warnings in 21.35s
+features per picture (64, 960) torch.bfloat16 bytes 122880 trained tensors 155
+SAME loss and gradient norm, same weights and noise: {"original": [1.556537, 2.4075], "original+": [1.557063, 2.4138], "split": [1.556537, 2.4075], "split+": [1.557078, 2.4134], "features": [1.556537, 2.4075], "features+": [1.557078, 2.4133]}
+STEP {"gpu": "Tesla T4", "batch": 8, "cameras": 2, "original": [1995.7, 2157.0], "original GB": 2.87, "original+": [2062.0, 2172.4], "original+ GB": 2.65, "split": [1983.0, 2025.5], "split GB": 2.6, "split+": [2037.4, 2004.3], "split+ GB": 2.6, "features": [336.1, 332.2], "features GB": 2.03, "features+": [329.5, 327.9], "features+ GB": 2.0, "kv+": [172.3, 172.0], "kv+ GB": 1.98, "times faster": {"original+": 0.97, "split": 1.01, "split+": 1.0, "features": 6.01, "features+": 6.09, "kv+": 11.6}}
+features per picture (64, 960) torch.bfloat16 bytes 122880 trained tensors 155
+SAME loss and gradient norm, same weights and noise: {"original": [1.72385, 1.8763], "original+": [1.72397, 1.8729], "split": [1.723828, 1.8765], "split+": [1.72397, 1.8728], "features": [1.723828, 1.8765], "features+": [1.72397, 1.8729]}
+STEP {"gpu": "Tesla T4", "batch": 32, "cameras": 2, "original": [8673.6, 8669.9], "original GB": 7.25, "original+": [8684.5, 8657.4], "original+ GB": 6.41, "split": [7933.1, 7918.9], "split GB": 6.31, "split+": [7892.2, 7894.9], "split+ GB": 6.31, "features": [1172.9, 1172.3], "features GB": 3.96, "features+": [1142.3, 1145.8], "features+ GB": 3.87, "kv+": [530.1, 530.4], "kv+ GB": 3.78, "times faster": {"original+": 1.0, "split": 1.09, "split+": 1.1, "features": 7.4, "features+": 7.59, "kv+": 16.36}}

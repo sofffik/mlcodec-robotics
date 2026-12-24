@@ -1,0 +1,38 @@
+{
+ "name": "aloha_sim_insertion_human",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/aloha_sim_insertion_human",
+ "revision": "cc571a3c661df81b566dbfde3d5c1e85fcdf7884",
+ "channels": 28,
+ "rows": 25000,
+ "episodes": 50,
+ "raw": 2800000,
+ "prototype": {
+  "fast": {
+   "bytes": 737812,
+   "profile": "multi",
+   "encode_s": 13.3,
+   "decode_MBps": 24.4
+  },
+  "compact": {
+   "bytes": 735733,
+   "profile": "multi",
+   "encode_s": 16.0,
+   "decode_MBps": 7.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 940262,
+  "encode_MBps": 4.2,
+  "decode_MBps": 240.6
+ },
+ "ours": {
+  "bytes": 737259,
+  "model": 11968,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 47.2
+ }
+}

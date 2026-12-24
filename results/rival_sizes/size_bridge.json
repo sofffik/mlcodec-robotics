@@ -1,0 +1,72 @@
+{
+ "info": {
+  "shipped_bytes": 2550406,
+  "shipped_how": [
+   "SNAPPY:PLAIN/RLE/RLE_DICTIONARY"
+  ],
+  "file_bytes": 6538520,
+  "name": "bridge",
+  "fields": [
+   "action",
+   "observation.state"
+  ],
+  "shapes": [
+   [
+    36027,
+    7
+   ],
+   [
+    36027,
+    8
+   ]
+  ],
+  "dtypes": [
+   "float32",
+   "float32"
+  ],
+  "raw_bytes": 2161620,
+  "rows": 36027,
+  "rows_in_files": 36027,
+  "episodes": 1000,
+  "files": 1000,
+  "sha256_of_file_digests": "7caae883d794d05bed59e911c663abddcb95a766bbe03086d0eb2c915abeb1ae"
+ },
+ "size": {
+  "recording": {
+   "raw": 2161620,
+   "mlcodec.rules": 1381882,
+   "mlcodec.rules ranks only": 1407956,
+   "pcodec 8": 1383434,
+   "pcodec 12": 1377201,
+   "fpzip": 1459392,
+   "blosc2 shuffle+zstd9": 1391690,
+   "blosc2 bitshuffle+zstd9": 1454957,
+   "zstd 3": 1603734,
+   "zstd 19": 1595984,
+   "split+zstd 19": 1390872,
+   "delta+split+zstd 19": 1408243,
+   "parquet dict+zstd 19": 2396207,
+   "parquet split+zstd 19": 1422714
+  },
+  "episode": {
+   "raw": 2161620,
+   "mlcodec.rules": 2518046,
+   "mlcodec.rules ranks only": 2491809,
+   "pcodec 8": 1916430,
+   "pcodec 12": 1894611,
+   "fpzip": 1862274,
+   "blosc2 shuffle+zstd9": 1639256,
+   "blosc2 bitshuffle+zstd9": 1690947,
+   "zstd 3": 1747738,
+   "zstd 19": 1735517,
+   "split+zstd 19": 1599273,
+   "delta+split+zstd 19": 1625902,
+   "parquet dict+zstd 19": 4848654,
+   "parquet split+zstd 19": 3860315
+  }
+ },
+ "payloads": {
+  "recording": 2,
+  "episode": 1000
+ }
+}

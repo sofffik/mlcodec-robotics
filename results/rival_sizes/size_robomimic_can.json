@@ -1,0 +1,102 @@
+{
+ "info": {
+  "shipped_bytes": 20979128,
+  "shipped_how": [
+   "HDF5 None"
+  ],
+  "file_bytes": 46889752,
+  "name": "robomimic_can",
+  "fields": [
+   "actions",
+   "states",
+   "obs/robot0_joint_pos",
+   "obs/robot0_joint_vel",
+   "obs/robot0_eef_pos",
+   "obs/robot0_eef_quat",
+   "obs/object"
+  ],
+  "shapes": [
+   [
+    23207,
+    7
+   ],
+   [
+    23207,
+    71
+   ],
+   [
+    23207,
+    7
+   ],
+   [
+    23207,
+    7
+   ],
+   [
+    23207,
+    3
+   ],
+   [
+    23207,
+    4
+   ],
+   [
+    23207,
+    14
+   ]
+  ],
+  "dtypes": [
+   "float64",
+   "float64",
+   "float64",
+   "float64",
+   "float64",
+   "float64",
+   "float64"
+  ],
+  "raw_bytes": 20979128,
+  "rows": 23207,
+  "rows_in_files": 23207,
+  "episodes": 200,
+  "files": 1,
+  "sha256_of_file_digests": "5cc14ffd5faa464b01b803a0b944acace6a8f572687ae1586a652f82389d64a8"
+ },
+ "size": {
+  "recording": {
+   "raw": 20979128,
+   "mlcodec.rules": 13277317,
+   "mlcodec.rules ranks only": 13277388,
+   "pcodec 8": 11804905,
+   "pcodec 12": 11508714,
+   "fpzip": 16301040,
+   "blosc2 shuffle+zstd9": 11448649,
+   "blosc2 bitshuffle+zstd9": 12760504,
+   "zstd 3": 13317425,
+   "zstd 19": 12957271,
+   "split+zstd 19": 11424279,
+   "delta+split+zstd 19": 11230411,
+   "parquet dict+zstd 19": 16835810,
+   "parquet split+zstd 19": 11635915
+  },
+  "episode": {
+   "raw": 20979128,
+   "mlcodec.rules": 19714589,
+   "mlcodec.rules ranks only": 20122350,
+   "pcodec 8": 15598730,
+   "pcodec 12": 15397084,
+   "fpzip": 17526898,
+   "blosc2 shuffle+zstd9": 11874898,
+   "blosc2 bitshuffle+zstd9": 14120720,
+   "zstd 3": 13835728,
+   "zstd 19": 13052073,
+   "split+zstd 19": 11875206,
+   "delta+split+zstd 19": 11335488,
+   "parquet dict+zstd 19": 24546153,
+   "parquet split+zstd 19": 19618164
+  }
+ },
+ "payloads": {
+  "recording": 7,
+  "episode": 200
+ }
+}

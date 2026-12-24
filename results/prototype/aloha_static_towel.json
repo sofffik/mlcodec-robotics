@@ -1,0 +1,38 @@
+{
+ "name": "aloha_static_towel",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "original",
+ "repo": "lerobot/aloha_static_towel",
+ "revision": "13ad96f5ed0e219e48c72471626a2e3d0eb5aeff",
+ "channels": 28,
+ "rows": 25000,
+ "episodes": 50,
+ "raw": 2800000,
+ "prototype": {
+  "fast": {
+   "bytes": 152016,
+   "profile": "aloha",
+   "encode_s": 28.5,
+   "decode_MBps": 25.0
+  },
+  "compact": {
+   "bytes": 145835,
+   "profile": "aloha",
+   "encode_s": 24.4,
+   "decode_MBps": 3.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 305537,
+  "encode_MBps": 33.6,
+  "decode_MBps": 278.7
+ },
+ "ours": {
+  "bytes": 150934,
+  "model": 15435,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 42.8
+ }
+}

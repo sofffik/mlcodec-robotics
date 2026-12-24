@@ -1,0 +1,219 @@
+{
+ "set": "se3labs/real-robodojo-teleop-500",
+ "revision": "648c6ea4ef64a3434be402fd9b149199053c3270",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "cameras": {
+  "observation.images.wrist_left_depth": {
+   "shapes": [
+    [
+     40,
+     360,
+     640
+    ],
+    [
+     40,
+     360,
+     640
+    ]
+   ],
+   "raw": 36864000,
+   "shipped": 2090599,
+   "repeated_frames": 3,
+   "zeros": 0.0272,
+   "max": 1359,
+   "low_bits_unused": 0,
+   "lossless": {
+    "d16 clip": {
+     "bytes": 1357753,
+     "percent_of_raw": 3.68,
+     "encode_MBps": 16.1,
+     "decode_MBps": 15.0
+    },
+    "d16 warm": {
+     "bytes": 1410997,
+     "percent_of_raw": 3.83,
+     "encode_MBps": 15.5,
+     "decode_MBps": 14.6
+    },
+    "d16": {
+     "bytes": 1411739,
+     "percent_of_raw": 3.83,
+     "encode_MBps": 15.9,
+     "decode_MBps": 14.1
+    },
+    "jpeg xl effort 7": {
+     "bytes": 1510577,
+     "percent_of_raw": 4.1,
+     "encode_MBps": 3.8,
+     "decode_MBps": 17.5
+    },
+    "dcx integers": {
+     "bytes": 1957948,
+     "percent_of_raw": 5.31,
+     "encode_MBps": 60.7,
+     "decode_MBps": 73.3
+    },
+    "ffv1 gray16": {
+     "bytes": 2103767,
+     "percent_of_raw": 5.71,
+     "encode_MBps": 100.4,
+     "decode_MBps": 88.2
+    },
+    "dcx": {
+     "bytes": 2264662,
+     "percent_of_raw": 6.14,
+     "encode_MBps": 33.6,
+     "decode_MBps": 40.7
+    },
+    "split+zstd 19": {
+     "bytes": 2974872,
+     "percent_of_raw": 8.07,
+     "encode_MBps": 2.6,
+     "decode_MBps": 185.2
+    },
+    "jpeg xl effort 1": {
+     "bytes": 3063524,
+     "percent_of_raw": 8.31,
+     "encode_MBps": 386.3,
+     "decode_MBps": 108.6
+    },
+    "zstd 19": {
+     "bytes": 3192006,
+     "percent_of_raw": 8.66,
+     "encode_MBps": 1.4,
+     "decode_MBps": 431.1
+    },
+    "png16": {
+     "bytes": 3339688,
+     "percent_of_raw": 9.06,
+     "encode_MBps": 25.1,
+     "decode_MBps": 138.6
+    },
+    "rvl": {
+     "bytes": 9193708,
+     "percent_of_raw": 24.94,
+     "encode_MBps": 438.0,
+     "decode_MBps": 493.2
+    }
+   },
+   "LOSSY: 12 bits + x265": {
+    "bytes": 2345458,
+    "percent_of_raw": 6.36,
+    "encode_MBps": 3.5,
+    "error_mm": {
+     "mean": 0.201,
+     "p99": 1.0,
+     "max": 1
+    },
+    "changed_percent": 20.1,
+    "pixels_without_depth_that_became_10_mm": 500640
+   }
+  },
+  "observation.images.topdown_depth": {
+   "shapes": [
+    [
+     40,
+     360,
+     640
+    ],
+    [
+     40,
+     360,
+     640
+    ]
+   ],
+   "raw": 36864000,
+   "shipped": 6350980,
+   "repeated_frames": 8,
+   "zeros": 0.0561,
+   "max": 5001,
+   "low_bits_unused": 0,
+   "lossless": {
+    "d16 clip": {
+     "bytes": 5436445,
+     "percent_of_raw": 14.75,
+     "encode_MBps": 9.9,
+     "decode_MBps": 7.6
+    },
+    "jpeg xl effort 7": {
+     "bytes": 5856849,
+     "percent_of_raw": 15.89,
+     "encode_MBps": 1.9,
+     "decode_MBps": 13.6
+    },
+    "dcx integers": {
+     "bytes": 6009990,
+     "percent_of_raw": 16.3,
+     "encode_MBps": 29.6,
+     "decode_MBps": 32.1
+    },
+    "d16 warm": {
+     "bytes": 6043847,
+     "percent_of_raw": 16.39,
+     "encode_MBps": 8.9,
+     "decode_MBps": 8.0
+    },
+    "d16": {
+     "bytes": 6094872,
+     "percent_of_raw": 16.53,
+     "encode_MBps": 8.7,
+     "decode_MBps": 7.9
+    },
+    "ffv1 gray16": {
+     "bytes": 6689988,
+     "percent_of_raw": 18.15,
+     "encode_MBps": 48.0,
+     "decode_MBps": 38.6
+    },
+    "dcx": {
+     "bytes": 7482131,
+     "percent_of_raw": 20.3,
+     "encode_MBps": 14.0,
+     "decode_MBps": 17.1
+    },
+    "jpeg xl effort 1": {
+     "bytes": 8150933,
+     "percent_of_raw": 22.11,
+     "encode_MBps": 321.6,
+     "decode_MBps": 80.0
+    },
+    "png16": {
+     "bytes": 10683043,
+     "percent_of_raw": 28.98,
+     "encode_MBps": 15.1,
+     "decode_MBps": 84.0
+    },
+    "rvl": {
+     "bytes": 11481404,
+     "percent_of_raw": 31.15,
+     "encode_MBps": 235.2,
+     "decode_MBps": 314.4
+    },
+    "split+zstd 19": {
+     "bytes": 11823540,
+     "percent_of_raw": 32.07,
+     "encode_MBps": 2.1,
+     "decode_MBps": 157.2
+    },
+    "zstd 19": {
+     "bytes": 14753517,
+     "percent_of_raw": 40.02,
+     "encode_MBps": 2.1,
+     "decode_MBps": 276.9
+    }
+   },
+   "LOSSY: 12 bits + x265": {
+    "bytes": 6740469,
+    "percent_of_raw": 18.28,
+    "encode_MBps": 3.0,
+    "error_mm": {
+     "mean": 0.374,
+     "p99": 1.0,
+     "max": 1
+    },
+    "changed_percent": 37.4,
+    "pixels_without_depth_that_became_10_mm": 1034226
+   }
+  }
+ }
+}

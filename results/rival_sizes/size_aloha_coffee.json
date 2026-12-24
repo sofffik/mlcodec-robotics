@@ -1,0 +1,72 @@
+{
+ "info": {
+  "shipped_bytes": 1984999,
+  "shipped_how": [
+   "SNAPPY:PLAIN/RLE/RLE_DICTIONARY"
+  ],
+  "file_bytes": 3328560,
+  "name": "aloha_coffee",
+  "fields": [
+   "action",
+   "observation.state"
+  ],
+  "shapes": [
+   [
+    55000,
+    14
+   ],
+   [
+    55000,
+    14
+   ]
+  ],
+  "dtypes": [
+   "float32",
+   "float32"
+  ],
+  "raw_bytes": 6160000,
+  "rows": 55000,
+  "rows_in_files": 55000,
+  "episodes": 50,
+  "files": 1,
+  "sha256_of_file_digests": "9ab8381e68fc9ceafa91538498b8e9eed3de8e644734c60963012b1a0543189a"
+ },
+ "size": {
+  "recording": {
+   "raw": 6160000,
+   "mlcodec.rules": 314004,
+   "mlcodec.rules ranks only": 320295,
+   "pcodec 8": 520538,
+   "pcodec 12": 479682,
+   "fpzip": 1903026,
+   "blosc2 shuffle+zstd9": 1578460,
+   "blosc2 bitshuffle+zstd9": 2183207,
+   "zstd 3": 1092184,
+   "zstd 19": 761095,
+   "split+zstd 19": 1495863,
+   "delta+split+zstd 19": 1248247,
+   "parquet dict+zstd 19": 1115579,
+   "parquet split+zstd 19": 1809648
+  },
+  "episode": {
+   "raw": 6160000,
+   "mlcodec.rules": 814879,
+   "mlcodec.rules ranks only": 1529869,
+   "pcodec 8": 711592,
+   "pcodec 12": 699870,
+   "fpzip": 2068327,
+   "blosc2 shuffle+zstd9": 1866348,
+   "blosc2 bitshuffle+zstd9": 2198382,
+   "zstd 3": 1542407,
+   "zstd 19": 1205469,
+   "split+zstd 19": 1869632,
+   "delta+split+zstd 19": 1446246,
+   "parquet dict+zstd 19": 2451936,
+   "parquet split+zstd 19": 2360117
+  }
+ },
+ "payloads": {
+  "recording": 2,
+  "episode": 50
+ }
+}

@@ -1,0 +1,50 @@
+Damaged episodes with the sign `cut` (limit 5.0), 23 December 2026, 8-core EPYC 7B12, five repeats, two damaged episodes each.
+Three sets used while the sign was built:
+
+  signs of the untouched set: [(0, 'surprise', 'observation.state[2]'), (6, 'surprise', 'action[10]')]
+lerobot/aloha_static_pro_pencil 25 episodes, 28 channels; untouched: 2 named [0, 6] 12s
+  frozen   found   5 of 10, others named 0.0 of 23 | rules   1, isolation forest   1   72s
+  dropped  found   7 of 10, others named 0.0 of 23 | rules   2, isolation forest   6   128s
+  shifted  found  10 of 10, others named 0.0 of 23 | rules   0, isolation forest   3   180s
+  swapped  found   7 of 10, others named 0.2 of 23 | rules   1, isolation forest   6   238s
+  sticky   found   4 of 10, others named 0.0 of 23 | rules   2, isolation forest   2   289s
+  clipped  found   3 of 10, others named 0.0 of 23 | rules   2, isolation forest   3   334s
+  noisy    found   9 of 10, others named 0.0 of 23 | rules   1, isolation forest   1   379s
+
+  signs of the untouched set: [(1, 'frozen', 'observation.state[13]'), (4, 'cut', 'action[9]'), (16, 'frozen', 'observation.state[12]'), (19, 'frozen', 'observation.state[6]')]
+lerobot/aloha_mobile_chair 55 episodes, 28 channels; untouched: 4 named [1, 4, 16, 19] 31s
+  frozen   found   8 of 10, others named 0.0 of 53 | rules   2, isolation forest   0   176s
+  dropped  found   5 of 10, others named 0.0 of 53 | rules   0, isolation forest   4   318s
+  shifted  found  10 of 10, others named 0.0 of 53 | rules   0, isolation forest   0   451s
+  swapped  found   1 of 10, others named 0.2 of 53 | rules   2, isolation forest   0   599s
+  sticky   found   7 of 10, others named 0.0 of 53 | rules   1, isolation forest   1   708s
+  clipped  found   9 of 10, others named 0.0 of 53 | rules   0, isolation forest   0   804s
+  noisy    found  10 of 10, others named 0.0 of 53 | rules   1, isolation forest   0   903s
+
+  signs of the untouched set: [(4, 'cut', 'observation.state[6]'), (11, 'frozen', 'observation.state[14]'), (12, 'frozen', 'observation.state[14]'), (27, 'surprise', 'observation.state[2]'), (43, 'surprise', 'observation.state[3]'), (50, 'frozen', 'observation.state[14]'), (50, 'surprise', 'observation.state[11]'), (54, 'frozen', 'observation.state[8]'), (62, 'surprise', 'observation.state[11]')]
+lerobot/berkeley_mvp 80 episodes, 23 channels; untouched: 8 named [4, 11, 12, 27, 43, 50, 54, 62] 14s
+  frozen   found   2 of 10, others named 0.2 of 78 | rules   0, isolation forest   0   75s
+  dropped  found   5 of 10, others named 1.0 of 78 | rules   0, isolation forest   2   126s
+  shifted  found   6 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   176s
+  swapped  found   2 of 10, others named 0.4 of 78 | rules   1, isolation forest   0   240s
+  sticky   found   0 of 10, others named 0.2 of 78 | rules   1, isolation forest   0   293s
+  clipped  found   0 of 10, others named 0.2 of 78 | rules   0, isolation forest   0   346s
+  noisy    found   8 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   392s
+
+Three sets kept aside for the last run, only the damage `clipped`:
+
+  signs of the untouched set: []
+lerobot/aloha_mobile_shrimp 18 episodes, 28 channels; untouched: 0 named [] 30s
+  clipped  found   4 of 10, others named 0.0 of 16 | rules   0, isolation forest   4   157s
+
+  signs of the untouched set: [(28, 'surprise', 'observation.state[0]'), (33, 'surprise', 'action[2]'), (51, 'surprise', 'observation.state[3]')]
+lerobot/aloha_static_ziploc_slide 56 episodes, 28 channels; untouched: 3 named [28, 33, 51] 18s
+  clipped  found   5 of 10, others named 0.0 of 54 | rules   0, isolation forest   0   97s
+
+  signs of the untouched set: [(36, 'surprise', 'observation.state[3]'), (37, 'surprise', 'action[4]')]
+lerobot/svla_so100_stacking 55 episodes, 12 channels; untouched: 2 named [36, 37] 10s
+  clipped  found   7 of 10, others named 0.0 of 53 | rules   0, isolation forest   0   56s
+
+berkeley_mvp once more, same damaged episodes in each pair except that the choice leaves out episodes named before (episode 4 with `cut`):
+frozen  with cut 2 of 10, without 4 of 10
+sticky  with cut 2 of 10, without 1 of 10

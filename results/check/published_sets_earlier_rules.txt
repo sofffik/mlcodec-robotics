@@ -1,0 +1,151 @@
+SET filesmuggler/so101_vials_lang_big_v1_val a2fd6c8d 100 episodes so101_follower: 12 findings 
+    episode 60: frozen, action[1], row 784 (13 times the usual spread): stands still while its partner moves 
+    episode 60: limit, action[1] (13 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 20: frozen, action[1], row 789 (13 times the usual spread): stands still while its partner moves 
+    episode 20: limit, action[1] (13 times the usual spread): stays at its largest or smallest value while its partner moves
+SET lyl472324464/2026-12-08-real-robot-unscrew-reviewed-0953-ckpt15000-lerobot-without-rinse b3e9159c 16 episodes aloha: 0 findings
+SET pryorwk/so101_chestnut_jar_2cam fec7f4f9 65 episodes so101_follower: 8 findings 
+    episode 58: surprise, observation.state[5] (22 times the usual spread): unlike the same sensor in other episodes 
+    episode 62: jump, all sensors, row 111 (14 times the usual spread): many sensors leap at once, frames may be missing 
+    episode 52: limit, action[5] (12 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 62: spike, action[1], row 111 (11 times the usual spread): leaps
+SET AutoRLBench/armnet_d27_wm_val48 720019c6 48 episodes so-101: 4 findings 
+    episode 47: limit, action[0] (9 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 37: limit, action[0] (9 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 36: limit, action[0] (9 times the usual spread): stays at its largest or smallest value while its partner moves 
+    whole dataset: limit, many episodes (8 times the usual spread): 3 of 48 episodes show this, so it looks like a habit of the dataset
+SET 8Astral8/Skynet_Halogen_Sim_val c3b5cd5a 22 episodes so101_follower: 1 findings 
+    episode 9: spike, action[5], row 10 (8 times the usual spread): leaps
+SET ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_Dpos 365f51fc 110 episodes aloha: 3 findings 
+    episode 3: surprise, action[4] (8 times the usual spread): unlike the same sensor in other episodes 
+    episode 6: surprise, observation.state[1] (8 times the usual spread): unlike the same sensor in other episodes 
+    episode 9: surprise, observation.state[1] (8 times the usual spread): unlike the same sensor in other episodes
+SET QuadCore-ERH/recovery-so101-quadcore 6e77622b 36 episodes SO101_Follower: 1 findings 
+    episode 23: surprise, action[3] (8 times the usual spread): unlike the same sensor in other episodes
+SET Chengyao631/my-lerobot-v3-clean 3e8fe5e7 50 episodes so100: 0 findings
+SET ducido/aloha_left_open_top_drawer_place_blue_drops_20261221 9962cc78 10 episodes aloha_left: 0 findings
+SET utmRobotics/so101_color_sort_v3 87803613 200 episodes so101_follower: 19 findings 
+    episode 145: surprise, action[5] (13 times the usual spread): unlike the same sensor in other episodes 
+    episode 83: surprise, action[5] (12 times the usual spread): unlike the same sensor in other episodes 
+    episode 68: frozen, observation.state[5], row 272 (11 times the usual spread): stands still while its partner moves 
+    episode 82: frozen, observation.state[5], row 228 (11 times the usual spread): stands still while its partner moves
+SET Alfaxad/press-dataset fdbe2a79 20 episodes so101_follower: 3 findings 
+    episode 4: spike, observation.state[5], row 101 (41 times the usual spread): leaps 
+    whole dataset: spike, many episodes (33 times the usual spread): 6 of 20 episodes show this, so it looks like a habit of the dataset 
+    episode 18: surprise, action[5] (9 times the usual spread): unlike the same sensor in other episodes
+tried 407 294s
+EXIT 0
+SET RebelDot/so101-vcarb-car-synthetic-v1-lerobot-v3 2f8b3ccc 200 episodes so101_follower: 3 findings 
+    episode 117: spike, action[2], row 119 (12 times the usual spread): leaps 
+    episode 52: surprise, observation.state[5] (8 times the usual spread): unlike the same sensor in other episodes 
+    episode 142: surprise, observation.state[5] (8 times the usual spread): unlike the same sensor in other episodes
+SET eetudigi/so101_sim_lift_fbc_r2 3b222eb7 177 episodes so101: 30 findings 
+    episode 6: frozen, action[4], row 61 (14 times the usual spread): stands still while its partner moves 
+    episode 6: limit, action[4] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 35: frozen, action[4], row 97 (12 times the usual spread): stands still while its partner moves 
+    episode 25: frozen, action[4], row 87 (11 times the usual spread): stands still while its partner moves 
+    episode 25: limit, action[4] (11 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 24: frozen, action[4], row 109 (11 times the usual spread): stands still while its partner moves 
+    episode 42: frozen, action[4], row 67 (11 times the usual spread): stands still while its partner moves 
+    episode 42: limit, action[4] (11 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 3: frozen, action[4], row 62 (11 times the usual spread): stands still while its partner moves 
+    episode 3: limit, action[4] (11 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 40: frozen, action[0], row 110 (11 times the usual spread): stands still while its partner moves 
+    episode 22: frozen, action[0], row 113 (11 times the usual spread): stands still while its partner moves
+SET tt1225/aloha_demo_place_cube_into_bowl_20261217 7dc46cc5 10 episodes ALOHA: 1 findings 
+    whole dataset: spike, many episodes (11 times the usual spread): 4 of 10 episodes show this, so it looks like a habit of the dataset
+SET SimAIHub/PhysicalAI-Aloha-Cabinet-Datapipe-Converted 85a54187 85 episodes aloha_bimanual_mobile: 0 findings
+SET little-tiger/lerobot_fmbsim_part02_combi 18801197 149 episodes so101_follower: 10 findings 
+    episode 38: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 125: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 26: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 37: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 17: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 77: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 4: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 58: limit, action[1] (16 times the usual spread): stays at its largest or smallest value while its partner moves 
+    whole dataset: limit, many episodes (16 times the usual spread): 21 of 149 episodes show this, so it looks like a habit of the dataset 
+    episode 63: frozen, observation.state[4], row 128 (9 times the usual spread): stands still while its partner moves
+SET armnet/eval_busybox_push_green_button_diffusion_17h28m_15-dec-2026_de264b9c3dd04147 5d8964cd 20 episodes so-101: 0 findings
+SET gloriaHM/so101-pi05-datacentric-v3 c11b21ae 196 episodes so101_follower: 1 findings 
+    episode 134: limit, action[4] (8 times the usual spread): stays at its largest or smallest value while its partner moves
+SET LRA1/smolvla_cube_picknplace_20261213_155249 20234774 74 episodes so100: 20 findings 
+    episode 63: surprise, action[4] (40 times the usual spread): unlike the same sensor in other episodes 
+    episode 9: frozen, observation.state[4], row 345 (21 times the usual spread): stands still while its partner moves 
+    episode 9: limit, observation.state[4] (21 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 61: frozen, observation.state[4], row 0 (21 times the usual spread): stands still while its partner moves 
+    episode 61: limit, observation.state[4] (21 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 7: frozen, observation.state[4], row 195 (21 times the usual spread): stands still while its partner moves 
+    episode 63: frozen, observation.state[4], row 238 (21 times the usual spread): stands still while its partner moves 
+    whole dataset: frozen, many episodes (21 times the usual spread): 17 of 74 episodes show this, so it looks like a habit of the dataset 
+    episode 72: limit, observation.state[4] (21 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 18: limit, observation.state[4] (21 times the usual spread): stays at its largest or smallest value while its partner moves 
+    whole dataset: limit, many episodes (20 times the usual spread): 9 of 74 episodes show this, so it looks like a habit of the dataset 
+    episode 18: spike, action[4], row 259 (19 times the usual spread): leaps
+SET mindyli1104/clean_paper_balls_v1 503a1a75 25 episodes so101_follower: 0 findings
+SET idilow/brick-to-box-auto-wo_calib 0049027c 50 episodes so101_follower: 0 findings
+SET johyeongseob/so101-mujoco-scripted-pick-place 9d8616c3 100 episodes MuJoCo_SO101_Follower: 16 findings 
+    episode 50: spike, action[3], row 14 (24 times the usual spread): leaps 
+    episode 0: spike, action[3], row 19 (18 times the usual spread): leaps 
+    episode 50: jump, all sensors, row 14 (17 times the usual spread): many sensors leap at once, frames may be missing 
+    episode 0: jump, all sensors, row 19 (16 times the usual spread): many sensors leap at once, frames may be missing 
+    episode 93: limit, observation.state[4] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 86: limit, observation.state[4] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 47: surprise, action[4] (13 times the usual spread): unlike the same sensor in other episodes 
+    episode 49: limit, observation.state[4] (13 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 37: limit, observation.state[4] (13 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 81: limit, observation.state[4] (13 times the usual spread): stays at its largest or smallest value while its partner moves 
+    whole dataset: limit, many episodes (13 times the usual spread): 32 of 100 episodes show this, so it looks like a habit of the dataset 
+    episode 0: frozen, action[2], row 20 (12 times the usual spread): stands still while its partner moves
+SET Vidhu2406/so101_sim_cube_to_bin_50 b406709e 50 episodes so101: 0 findings
+SET yeonkk/so101_cube_to_box bd691e85 31 episodes so101_follower: 2 findings 
+    episode 2: frozen, action[4], row 0 (9 times the usual spread): stands still while its partner moves 
+    episode 29: limit, action[5] (8 times the usual spread): stays at its largest or smallest value while its partner moves
+SET BanUrsus/robotwin_place_cans_plasticbox_clean_agilex_55eps_abs_joint_pos b38f922a 55 episodes aloha_agilex: 2 findings 
+    episode 5: limit, action[4] (11 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 5: spike, action[0], row 306 (10 times the usual spread): leaps
+SET Appendix41/so101-wrist-teleop-full d4173919 51 episodes so101_follower: 0 findings
+SET hoangcung165/so101_pick_place 1b22294c 200 episodes so101_follower: 0 findings
+SET wuli2026/svla_so101_pickplace 9ea91eb5 50 episodes so100_follower: 3 findings 
+    episode 47: limit, action[5] (10 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 34: limit, action[5] (9 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 40: limit, action[5] (8 times the usual spread): stays at its largest or smallest value while its partner moves
+SET lemonmeat/yogurt-grasp-act 406fe694 152 episodes so101_follower: 6 findings 
+    episode 138: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 150: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 148: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 140: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 151: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 134: limit, action[5] (14 times the usual spread): stays at its largest or smallest value while its partner moves
+SET tc-huang-mahjong/pi05_mahjong_v1_stand_rack07_twos_ovphysx_detour_vary_off5_split_full_eval_step-030000 92b3313d 28 episodes so101_follower: 0 findings
+SET dima1992/so101_isaac_split50_place ec7d95cb 50 episodes SO101_Follower: 2 findings 
+    episode 13: limit, observation.state[2] (12 times the usual spread): stays at its largest or smallest value while its partner moves 
+    episode 45: limit, observation.state[2] (11 times the usual spread): stays at its largest or smallest value while its partner moves
+SET FiloSamo/inspect_red_yellow_merged a7a48e75 99 episodes SO101_Follower: 0 findings
+SET shreydan/so101_pick_place_2cam dc2bd3af 200 episodes so101: 1 findings 
+    episode 55: spike, observation.state[4], row 541 (9 times the usual spread): leaps
+SET muacha/robotum-sim-so101-stack-cubes e656b976 60 episodes bi_so101_sim: 4 findings 
+    episode 33: frozen, observation.state[11], row 288 (12 times the usual spread): stands still while its partner moves 
+    episode 16: frozen, observation.state[11], row 277 (10 times the usual spread): stands still while its partner moves 
+    episode 21: frozen, observation.state[11], row 278 (9 times the usual spread): stands still while its partner moves 
+    whole dataset: frozen, many episodes (9 times the usual spread): 6 of 60 episodes show this, so it looks like a habit of the dataset
+tried 2233 554s
+lerobot/aloha_static_tape 50 episodes, 28 channels; untouched but reported: 0 (idle 0/0, surprise 0/0, frozen 0/0, limit 0/0, spike 0/0, jump 0/0, delay 0/0) 29s
+  frozen   reported  80% | ranked first: package  80%, size alone  13%, rules   0%, isolation forest  20% | strength (median) {'idle': 1.0, 'surprise': 2.5, 'frozen': 9.5, 'limit': 1.9, 'spike': 16.0, 'jump': -0.0, 'delay': 0.0}
+  dropped  reported  80% | ranked first: package  80%, size alone  27%, rules   0%, isolation forest  67% | strength (median) {'idle': 1.0, 'surprise': 3.2, 'frozen': 1.7, 'limit': 1.8, 'spike': 11.8, 'jump': 12.7, 'delay': 1.0}
+  shifted  reported 100% | ranked first: package 100%, size alone   0%, rules   7%, isolation forest   0% | strength (median) {'idle': 1.0, 'surprise': 2.2, 'frozen': 3.4, 'limit': 3.2, 'spike': 2.8, 'jump': 0.4, 'delay': 8.0}
+  swapped  reported  87% | ranked first: package  87%, size alone  40%, rules   0%, isolation forest  60% | strength (median) {'idle': 1.0, 'surprise': 9.7, 'frozen': 12.5, 'limit': 4.9, 'spike': 2.2, 'jump': 0.1, 'delay': 0.0}
+  sticky   reported 100% | ranked first: package 100%, size alone  80%, rules   7%, isolation forest  13% | strength (median) {'idle': 1.0, 'surprise': 95.5, 'frozen': 3.2, 'limit': 1.9, 'spike': 2.8, 'jump': -0.3, 'delay': 0.0}
+  clipped  reported  40% | ranked first: package  47%, size alone  27%, rules   0%, isolation forest   7% | strength (median) {'idle': 1.0, 'surprise': 4.3, 'frozen': 4.5, 'limit': 3.3, 'spike': 2.0, 'jump': -0.2, 'delay': 0.0}
+  noisy    reported 100% | ranked first: package 100%, size alone 100%, rules   7%, isolation forest  20% | strength (median) {'idle': 1.0, 'surprise': 399.1, 'frozen': 1.9, 'limit': 1.9, 'spike': 2.0, 'jump': 0.1, 'delay': 0.0}
+  63s
+lerobot/aloha_static_vinh_cup 101 episodes, 28 channels; untouched but reported: 0 (idle 0/0, surprise 0/0, frozen 0/0, limit 0/0, spike 0/0, jump 0/0, delay 0/0) 55s
+  frozen   reported  60% | ranked first: package  60%, size alone   0%, rules   0%, isolation forest  13% | strength (median) {'idle': 1.0, 'surprise': 2.4, 'frozen': 6.2, 'limit': 2.4, 'spike': 10.0, 'jump': -0.1, 'delay': 0.0}
+  dropped  reported  53% | ranked first: package  53%, size alone  13%, rules   0%, isolation forest  33% | strength (median) {'idle': 1.0, 'surprise': 3.8, 'frozen': 2.4, 'limit': 2.2, 'spike': 8.1, 'jump': 3.9, 'delay': 1.0}
+  shifted  reported 100% | ranked first: package 100%, size alone   7%, rules   0%, isolation forest   0% | strength (median) {'idle': 1.0, 'surprise': 3.0, 'frozen': 4.8, 'limit': 8.4, 'spike': 3.4, 'jump': -0.2, 'delay': 8.0}
+  swapped  reported  93% | ranked first: package  93%, size alone  53%, rules  20%, isolation forest   7% | strength (median) {'idle': 1.0, 'surprise': 16.5, 'frozen': 9.1, 'limit': 5.2, 'spike': 3.3, 'jump': -0.1, 'delay': 0.0}
+  sticky   reported 100% | ranked first: package 100%, size alone  27%, rules   0%, isolation forest   0% | strength (median) {'idle': 1.1, 'surprise': 37.5, 'frozen': 3.0, 'limit': 2.0, 'spike': 2.3, 'jump': 0.3, 'delay': 0.0}
+  clipped  reported  53% | ranked first: package  53%, size alone  13%, rules   0%, isolation forest   0% | strength (median) {'idle': 1.0, 'surprise': 2.7, 'frozen': 4.3, 'limit': 3.7, 'spike': 2.4, 'jump': -0.2, 'delay': 0.0}
+  noisy    reported 100% | ranked first: package 100%, size alone 100%, rules   7%, isolation forest   0% | strength (median) {'idle': 1.0, 'surprise': 308.0, 'frozen': 1.8, 'limit': 2.3, 'spike': 2.3, 'jump': 0.2, 'delay': 0.0}
+  114s
+EXIT 0

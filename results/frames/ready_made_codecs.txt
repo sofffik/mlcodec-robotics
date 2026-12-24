@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+lerobot/pusht_image 1000 pictures (96, 96, 3)
+  PNG as shipped     1,188,374 bytes   +0.0 %   decode    3845/s   encode 322638769/s
+  WebP m4              473,456 bytes  -60.2 %   decode    3636/s   encode    255/s
+  WebP m6              471,902 bytes  -60.3 %   decode    3357/s   encode      7/s
+  QOI                1,117,176 bytes   -6.0 %   decode   20357/s   encode  24489/s
+  JPEG XL e1         1,062,532 bytes  -10.6 %   decode    1865/s   encode    738/s
+  JPEG XL e3           750,591 bytes  -36.8 %   decode     921/s   encode    278/s
+  JPEG XL e7           510,757 bytes  -57.0 %   decode     770/s   encode    143/s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+lerobot/aloha_sim_insertion_human_image 60 pictures (480, 640, 3)
+  PNG as shipped     1,525,431 bytes   +0.0 %   decode     163/s   encode 25165824/s
+  WebP m4              740,878 bytes  -51.4 %   decode     174/s   encode      7/s
+  WebP m6              705,290 bytes  -53.8 %   decode     191/s   encode      1/s
+  QOI                2,149,181 bytes  +40.9 %   decode     619/s   encode    674/s
+  JPEG XL e1         1,356,315 bytes  -11.1 %   decode     118/s   encode    251/s
+  JPEG XL e3         1,088,939 bytes  -28.6 %   decode      44/s   encode     10/s
+  JPEG XL e7           716,098 bytes  -53.1 %   decode      28/s   encode      5/s
+EXIT 0

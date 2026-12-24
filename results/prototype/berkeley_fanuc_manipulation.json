@@ -1,0 +1,38 @@
+{
+ "name": "berkeley_fanuc_manipulation",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/berkeley_fanuc_manipulation",
+ "revision": "51bdefb6c7f24659fb3cfef61ba70246062193c2",
+ "channels": 15,
+ "rows": 62613,
+ "episodes": 415,
+ "raw": 3756780,
+ "prototype": {
+  "fast": {
+   "bytes": 1112764,
+   "profile": "general",
+   "encode_s": 13.2,
+   "decode_MBps": 40.3
+  },
+  "compact": {
+   "bytes": 1112764,
+   "profile": "general",
+   "encode_s": 15.6,
+   "decode_MBps": 62.7
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 927513,
+  "encode_MBps": 11.3,
+  "decode_MBps": 231.6
+ },
+ "ours": {
+  "bytes": 848631,
+  "model": 6247,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 7.3
+ }
+}

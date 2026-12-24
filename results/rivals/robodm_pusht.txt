@@ -1,0 +1,25 @@
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+x265 [info]: Lookahead / bframes / badapt        : 20 / 4 / 2
+encoded 0 frames
+lerobot/pusht_image, 10 episodes, 1347 pictures (96, 96, 3); PNG 1,607,466 bytes; numbers raw 21,552 bytes
+  auto        38,011,974 bytes  pictures unchanged 1347 of 1347, largest error 0 of 255, numbers unchanged True  4s
+  libx264     38,011,974 bytes  pictures unchanged 1347 of 1347, largest error 0 of 255, numbers unchanged True  4s
+  ffv1        38,011,974 bytes  pictures unchanged 1347 of 1347, largest error 0 of 255, numbers unchanged True  6s
+  rawvideo    38,011,974 bytes  pictures unchanged 1347 of 1347, largest error 0 of 255, numbers unchanged True  3s

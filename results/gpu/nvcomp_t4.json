@@ -1,0 +1,1806 @@
+{
+ "card": "Tesla T4",
+ "nvcomp": "6.1.0",
+ "sets": {
+  "pusht": {
+   "recording": {
+    "raw": 410400,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 312372,
+     "decode_GBps": 0.573,
+     "one_payload_us": 469.5
+    },
+    "Bitcomp": {
+     "bytes": 207628,
+     "decode_GBps": 0.86,
+     "one_payload_us": 466.6
+    },
+    "ANS": {
+     "bytes": 289862,
+     "decode_GBps": 1.074,
+     "one_payload_us": 361.1
+    },
+    "Zstd": {
+     "bytes": 253354,
+     "decode_GBps": 0.035,
+     "one_payload_us": 6835.0
+    },
+    "GDeflate": {
+     "bytes": 278656,
+     "decode_GBps": 0.178,
+     "one_payload_us": 2336.5
+    },
+    "GDeflate 5": {
+     "bytes": 243900,
+     "decode_GBps": 0.175,
+     "one_payload_us": 2342.9
+    },
+    "LZ4": {
+     "bytes": 341519,
+     "decode_GBps": 0.129,
+     "one_payload_us": 534.6
+    },
+    "split+Cascaded": {
+     "bytes": 225036,
+     "decode_GBps": 0.621,
+     "one_payload_us": 530.0
+    },
+    "split+Bitcomp": {
+     "bytes": 207120,
+     "decode_GBps": 0.773,
+     "one_payload_us": 473.6
+    },
+    "split+ANS": {
+     "bytes": 252496,
+     "decode_GBps": 0.718,
+     "one_payload_us": 473.8
+    },
+    "split+Zstd": {
+     "bytes": 207002,
+     "decode_GBps": 0.055,
+     "one_payload_us": 7372.3
+    },
+    "split+GDeflate": {
+     "bytes": 220124,
+     "decode_GBps": 0.142,
+     "one_payload_us": 2539.8
+    },
+    "split+GDeflate 5": {
+     "bytes": 203912,
+     "decode_GBps": 0.154,
+     "one_payload_us": 2605.6
+    },
+    "split+LZ4": {
+     "bytes": 232983,
+     "decode_GBps": 0.135,
+     "one_payload_us": 1406.8
+    }
+   },
+   "episode": {
+    "raw": 410400,
+    "payloads": 206,
+    "Cascaded": {
+     "bytes": 335272,
+     "decode_GBps": 0.181,
+     "one_payload_us": 289.5
+    },
+    "Bitcomp": {
+     "bytes": 255968,
+     "decode_GBps": 0.177,
+     "one_payload_us": 267.2
+    },
+    "ANS": {
+     "bytes": 474172,
+     "decode_GBps": 0.181,
+     "one_payload_us": 265.8
+    },
+    "Zstd": {
+     "bytes": 309676,
+     "decode_GBps": 0.151,
+     "one_payload_us": 632.2
+    },
+    "GDeflate": {
+     "bytes": 353956,
+     "decode_GBps": 0.171,
+     "one_payload_us": 400.6
+    },
+    "GDeflate 5": {
+     "bytes": 337440,
+     "decode_GBps": 0.167,
+     "one_payload_us": 426.7
+    },
+    "LZ4": {
+     "bytes": 389695,
+     "decode_GBps": 0.173,
+     "one_payload_us": 347.9
+    },
+    "split+Cascaded": {
+     "bytes": 432752,
+     "decode_GBps": 0.045,
+     "one_payload_us": 417.1
+    },
+    "split+Bitcomp": {
+     "bytes": 247108,
+     "decode_GBps": 0.045,
+     "one_payload_us": 424.4
+    },
+    "split+ANS": {
+     "bytes": 473756,
+     "decode_GBps": 0.045,
+     "one_payload_us": 412.7
+    },
+    "split+Zstd": {
+     "bytes": 241010,
+     "decode_GBps": 0.045,
+     "one_payload_us": 526.5
+    },
+    "split+GDeflate": {
+     "bytes": 299224,
+     "decode_GBps": 0.047,
+     "one_payload_us": 479.0
+    },
+    "split+GDeflate 5": {
+     "bytes": 285880,
+     "decode_GBps": 0.046,
+     "one_payload_us": 511.1
+    },
+    "split+LZ4": {
+     "bytes": 259777,
+     "decode_GBps": 0.045,
+     "one_payload_us": 461.3
+    }
+   }
+  },
+  "so101": {
+   "recording": {
+    "raw": 573072,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 278384,
+     "decode_GBps": 1.156,
+     "one_payload_us": 432.3
+    },
+    "Bitcomp": {
+     "bytes": 336980,
+     "decode_GBps": 1.375,
+     "one_payload_us": 389.8
+    },
+    "ANS": {
+     "bytes": 500164,
+     "decode_GBps": 1.659,
+     "one_payload_us": 320.0
+    },
+    "Zstd": {
+     "bytes": 170903,
+     "decode_GBps": 0.16,
+     "one_payload_us": 3251.1
+    },
+    "GDeflate": {
+     "bytes": 264944,
+     "decode_GBps": 0.259,
+     "one_payload_us": 2036.3
+    },
+    "GDeflate 5": {
+     "bytes": 181252,
+     "decode_GBps": 0.234,
+     "one_payload_us": 2066.2
+    },
+    "LZ4": {
+     "bytes": 343064,
+     "decode_GBps": 0.186,
+     "one_payload_us": 2975.6
+    },
+    "split+Cascaded": {
+     "bytes": 348552,
+     "decode_GBps": 0.745,
+     "one_payload_us": 687.5
+    },
+    "split+Bitcomp": {
+     "bytes": 336080,
+     "decode_GBps": 1.026,
+     "one_payload_us": 521.9
+    },
+    "split+ANS": {
+     "bytes": 467244,
+     "decode_GBps": 1.101,
+     "one_payload_us": 421.1
+    },
+    "split+Zstd": {
+     "bytes": 227504,
+     "decode_GBps": 0.114,
+     "one_payload_us": 3535.0
+    },
+    "split+GDeflate": {
+     "bytes": 268684,
+     "decode_GBps": 0.218,
+     "one_payload_us": 2312.3
+    },
+    "split+GDeflate 5": {
+     "bytes": 222000,
+     "decode_GBps": 0.205,
+     "one_payload_us": 2179.3
+    },
+    "split+LZ4": {
+     "bytes": 291530,
+     "decode_GBps": 0.253,
+     "one_payload_us": 1913.7
+    }
+   },
+   "episode": {
+    "raw": 573072,
+    "payloads": 50,
+    "Cascaded": {
+     "bytes": 333264,
+     "decode_GBps": 0.687,
+     "one_payload_us": 290.4
+    },
+    "Bitcomp": {
+     "bytes": 365760,
+     "decode_GBps": 0.703,
+     "one_payload_us": 292.3
+    },
+    "ANS": {
+     "bytes": 594738,
+     "decode_GBps": 0.723,
+     "one_payload_us": 293.7
+    },
+    "Zstd": {
+     "bytes": 242045,
+     "decode_GBps": 0.335,
+     "one_payload_us": 942.6
+    },
+    "GDeflate": {
+     "bytes": 277320,
+     "decode_GBps": 0.48,
+     "one_payload_us": 601.8
+    },
+    "GDeflate 5": {
+     "bytes": 247380,
+     "decode_GBps": 0.47,
+     "one_payload_us": 637.7
+    },
+    "LZ4": {
+     "bytes": 318340,
+     "decode_GBps": 0.472,
+     "one_payload_us": 555.8
+    },
+    "split+Cascaded": {
+     "bytes": 380392,
+     "decode_GBps": 0.203,
+     "one_payload_us": 456.7
+    },
+    "split+Bitcomp": {
+     "bytes": 360100,
+     "decode_GBps": 0.217,
+     "one_payload_us": 413.2
+    },
+    "split+ANS": {
+     "bytes": 595306,
+     "decode_GBps": 0.215,
+     "one_payload_us": 477.6
+    },
+    "split+Zstd": {
+     "bytes": 244892,
+     "decode_GBps": 0.18,
+     "one_payload_us": 693.5
+    },
+    "split+GDeflate": {
+     "bytes": 300116,
+     "decode_GBps": 0.193,
+     "one_payload_us": 708.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 248800,
+     "decode_GBps": 0.193,
+     "one_payload_us": 725.2
+    },
+    "split+LZ4": {
+     "bytes": 319972,
+     "decode_GBps": 0.193,
+     "one_payload_us": 662.7
+    }
+   }
+  },
+  "aloha_coffee": {
+   "recording": {
+    "raw": 6160000,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 2766028,
+     "decode_GBps": 10.25,
+     "one_payload_us": 562.2
+    },
+    "Bitcomp": {
+     "bytes": 3015208,
+     "decode_GBps": 14.404,
+     "one_payload_us": 416.1
+    },
+    "ANS": {
+     "bytes": 5430470,
+     "decode_GBps": 14.586,
+     "one_payload_us": 337.9
+    },
+    "Zstd": {
+     "bytes": 1344030,
+     "decode_GBps": 1.527,
+     "one_payload_us": 3907.8
+    },
+    "GDeflate": {
+     "bytes": 2737856,
+     "decode_GBps": 2.905,
+     "one_payload_us": 2003.9
+    },
+    "GDeflate 5": {
+     "bytes": 1346464,
+     "decode_GBps": 2.739,
+     "one_payload_us": 2083.0
+    },
+    "LZ4": {
+     "bytes": 3819173,
+     "decode_GBps": 1.815,
+     "one_payload_us": 3246.0
+    },
+    "split+Cascaded": {
+     "bytes": 3518240,
+     "decode_GBps": 6.308,
+     "one_payload_us": 877.0
+    },
+    "split+Bitcomp": {
+     "bytes": 2986092,
+     "decode_GBps": 9.96,
+     "one_payload_us": 532.7
+    },
+    "split+ANS": {
+     "bytes": 4740934,
+     "decode_GBps": 10.408,
+     "one_payload_us": 484.4
+    },
+    "split+Zstd": {
+     "bytes": 1899595,
+     "decode_GBps": 1.195,
+     "one_payload_us": 4968.5
+    },
+    "split+GDeflate": {
+     "bytes": 2594868,
+     "decode_GBps": 2.048,
+     "one_payload_us": 2935.0
+    },
+    "split+GDeflate 5": {
+     "bytes": 1827140,
+     "decode_GBps": 2.003,
+     "one_payload_us": 3005.8
+    },
+    "split+LZ4": {
+     "bytes": 3042779,
+     "decode_GBps": 1.816,
+     "one_payload_us": 3365.2
+    }
+   },
+   "episode": {
+    "raw": 6160000,
+    "payloads": 50,
+    "Cascaded": {
+     "bytes": 2908880,
+     "decode_GBps": 6.129,
+     "one_payload_us": 473.2
+    },
+    "Bitcomp": {
+     "bytes": 3036696,
+     "decode_GBps": 6.785,
+     "one_payload_us": 351.6
+    },
+    "ANS": {
+     "bytes": 5685188,
+     "decode_GBps": 7.076,
+     "one_payload_us": 294.9
+    },
+    "Zstd": {
+     "bytes": 1598791,
+     "decode_GBps": 1.737,
+     "one_payload_us": 2783.5
+    },
+    "GDeflate": {
+     "bytes": 2794100,
+     "decode_GBps": 2.472,
+     "one_payload_us": 1829.3
+    },
+    "GDeflate 5": {
+     "bytes": 1633444,
+     "decode_GBps": 2.578,
+     "one_payload_us": 1749.9
+    },
+    "LZ4": {
+     "bytes": 3705639,
+     "decode_GBps": 1.667,
+     "one_payload_us": 2881.2
+    },
+    "split+Cascaded": {
+     "bytes": 3829640,
+     "decode_GBps": 1.978,
+     "one_payload_us": 662.5
+    },
+    "split+Bitcomp": {
+     "bytes": 2995916,
+     "decode_GBps": 2.209,
+     "one_payload_us": 507.0
+    },
+    "split+ANS": {
+     "bytes": 5382526,
+     "decode_GBps": 2.283,
+     "one_payload_us": 415.4
+    },
+    "split+Zstd": {
+     "bytes": 2114282,
+     "decode_GBps": 0.863,
+     "one_payload_us": 4513.1
+    },
+    "split+GDeflate": {
+     "bytes": 2863452,
+     "decode_GBps": 1.251,
+     "one_payload_us": 2641.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 2033448,
+     "decode_GBps": 1.227,
+     "one_payload_us": 2718.8
+    },
+    "split+LZ4": {
+     "bytes": 3371223,
+     "decode_GBps": 1.21,
+     "one_payload_us": 2739.5
+    }
+   }
+  },
+  "transfer_cube": {
+   "recording": {
+    "raw": 2240000,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 1514580,
+     "decode_GBps": 3.976,
+     "one_payload_us": 392.3
+    },
+    "Bitcomp": {
+     "bytes": 1349788,
+     "decode_GBps": 5.267,
+     "one_payload_us": 418.1
+    },
+    "ANS": {
+     "bytes": 2012046,
+     "decode_GBps": 6.91,
+     "one_payload_us": 296.5
+    },
+    "Zstd": {
+     "bytes": 1250402,
+     "decode_GBps": 0.306,
+     "one_payload_us": 7459.9
+    },
+    "GDeflate": {
+     "bytes": 1490244,
+     "decode_GBps": 0.93,
+     "one_payload_us": 2347.4
+    },
+    "GDeflate 5": {
+     "bytes": 1234096,
+     "decode_GBps": 0.723,
+     "one_payload_us": 3055.4
+    },
+    "LZ4": {
+     "bytes": 1780550,
+     "decode_GBps": 0.67,
+     "one_payload_us": 654.8
+    },
+    "split+Cascaded": {
+     "bytes": 1429104,
+     "decode_GBps": 2.766,
+     "one_payload_us": 722.8
+    },
+    "split+Bitcomp": {
+     "bytes": 1339128,
+     "decode_GBps": 3.728,
+     "one_payload_us": 487.9
+    },
+    "split+ANS": {
+     "bytes": 1842958,
+     "decode_GBps": 4.463,
+     "one_payload_us": 449.9
+    },
+    "split+Zstd": {
+     "bytes": 1093024,
+     "decode_GBps": 0.454,
+     "one_payload_us": 4346.2
+    },
+    "split+GDeflate": {
+     "bytes": 1254008,
+     "decode_GBps": 0.766,
+     "one_payload_us": 2602.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 1075344,
+     "decode_GBps": 0.709,
+     "one_payload_us": 2645.0
+    },
+    "split+LZ4": {
+     "bytes": 1349574,
+     "decode_GBps": 0.742,
+     "one_payload_us": 2517.9
+    }
+   },
+   "episode": {
+    "raw": 2240000,
+    "payloads": 50,
+    "Cascaded": {
+     "bytes": 1708720,
+     "decode_GBps": 1.96,
+     "one_payload_us": 355.6
+    },
+    "Bitcomp": {
+     "bytes": 1368828,
+     "decode_GBps": 2.321,
+     "one_payload_us": 350.5
+    },
+    "ANS": {
+     "bytes": 2129432,
+     "decode_GBps": 2.228,
+     "one_payload_us": 331.6
+    },
+    "Zstd": {
+     "bytes": 1374185,
+     "decode_GBps": 0.486,
+     "one_payload_us": 3538.8
+    },
+    "GDeflate": {
+     "bytes": 1553228,
+     "decode_GBps": 0.96,
+     "one_payload_us": 1596.3
+    },
+    "GDeflate 5": {
+     "bytes": 1374300,
+     "decode_GBps": 0.907,
+     "one_payload_us": 1633.9
+    },
+    "LZ4": {
+     "bytes": 1723874,
+     "decode_GBps": 1.172,
+     "one_payload_us": 1188.1
+    },
+    "split+Cascaded": {
+     "bytes": 1654732,
+     "decode_GBps": 0.633,
+     "one_payload_us": 511.7
+    },
+    "split+Bitcomp": {
+     "bytes": 1351164,
+     "decode_GBps": 0.667,
+     "one_payload_us": 449.7
+    },
+    "split+ANS": {
+     "bytes": 2129274,
+     "decode_GBps": 0.653,
+     "one_payload_us": 437.1
+    },
+    "split+Zstd": {
+     "bytes": 1168504,
+     "decode_GBps": 0.5,
+     "one_payload_us": 1332.8
+    },
+    "split+GDeflate": {
+     "bytes": 1369164,
+     "decode_GBps": 0.479,
+     "one_payload_us": 1637.8
+    },
+    "split+GDeflate 5": {
+     "bytes": 1160540,
+     "decode_GBps": 0.482,
+     "one_payload_us": 1613.9
+    },
+    "split+LZ4": {
+     "bytes": 1446377,
+     "decode_GBps": 0.517,
+     "one_payload_us": 1299.0
+    }
+   }
+  },
+  "so100": {
+   "recording": {
+    "raw": 942288,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 495180,
+     "decode_GBps": 1.893,
+     "one_payload_us": 477.2
+    },
+    "Bitcomp": {
+     "bytes": 369296,
+     "decode_GBps": 2.507,
+     "one_payload_us": 351.6
+    },
+    "ANS": {
+     "bytes": 668832,
+     "decode_GBps": 2.908,
+     "one_payload_us": 311.9
+    },
+    "Zstd": {
+     "bytes": 274194,
+     "decode_GBps": 0.293,
+     "one_payload_us": 2918.0
+    },
+    "GDeflate": {
+     "bytes": 416412,
+     "decode_GBps": 0.435,
+     "one_payload_us": 2096.5
+    },
+    "GDeflate 5": {
+     "bytes": 261808,
+     "decode_GBps": 0.472,
+     "one_payload_us": 1877.5
+    },
+    "LZ4": {
+     "bytes": 556700,
+     "decode_GBps": 0.287,
+     "one_payload_us": 3189.7
+    },
+    "split+Cascaded": {
+     "bytes": 437748,
+     "decode_GBps": 1.004,
+     "one_payload_us": 839.1
+    },
+    "split+Bitcomp": {
+     "bytes": 354800,
+     "decode_GBps": 1.65,
+     "one_payload_us": 481.6
+    },
+    "split+ANS": {
+     "bytes": 549432,
+     "decode_GBps": 1.766,
+     "one_payload_us": 455.0
+    },
+    "split+Zstd": {
+     "bytes": 271165,
+     "decode_GBps": 0.186,
+     "one_payload_us": 4434.3
+    },
+    "split+GDeflate": {
+     "bytes": 333500,
+     "decode_GBps": 0.357,
+     "one_payload_us": 2494.0
+    },
+    "split+GDeflate 5": {
+     "bytes": 267228,
+     "decode_GBps": 0.353,
+     "one_payload_us": 2463.7
+    },
+    "split+LZ4": {
+     "bytes": 368559,
+     "decode_GBps": 0.374,
+     "one_payload_us": 2438.6
+    }
+   },
+   "episode": {
+    "raw": 942288,
+    "payloads": 50,
+    "Cascaded": {
+     "bytes": 552148,
+     "decode_GBps": 0.886,
+     "one_payload_us": 365.6
+    },
+    "Bitcomp": {
+     "bytes": 395884,
+     "decode_GBps": 1.117,
+     "one_payload_us": 312.9
+    },
+    "ANS": {
+     "bytes": 777942,
+     "decode_GBps": 1.198,
+     "one_payload_us": 300.9
+    },
+    "Zstd": {
+     "bytes": 342777,
+     "decode_GBps": 0.432,
+     "one_payload_us": 1367.6
+    },
+    "GDeflate": {
+     "bytes": 430188,
+     "decode_GBps": 0.597,
+     "one_payload_us": 841.8
+    },
+    "GDeflate 5": {
+     "bytes": 339772,
+     "decode_GBps": 0.582,
+     "one_payload_us": 887.1
+    },
+    "LZ4": {
+     "bytes": 543544,
+     "decode_GBps": 0.553,
+     "one_payload_us": 854.8
+    },
+    "split+Cascaded": {
+     "bytes": 497924,
+     "decode_GBps": 0.352,
+     "one_payload_us": 525.9
+    },
+    "split+Bitcomp": {
+     "bytes": 375304,
+     "decode_GBps": 0.377,
+     "one_payload_us": 441.3
+    },
+    "split+ANS": {
+     "bytes": 778026,
+     "decode_GBps": 0.359,
+     "one_payload_us": 414.7
+    },
+    "split+Zstd": {
+     "bytes": 305452,
+     "decode_GBps": 0.232,
+     "one_payload_us": 1255.4
+    },
+    "split+GDeflate": {
+     "bytes": 385684,
+     "decode_GBps": 0.293,
+     "one_payload_us": 828.7
+    },
+    "split+GDeflate 5": {
+     "bytes": 308276,
+     "decode_GBps": 0.295,
+     "one_payload_us": 827.9
+    },
+    "split+LZ4": {
+     "bytes": 408536,
+     "decode_GBps": 0.299,
+     "one_payload_us": 786.5
+    }
+   }
+  },
+  "droid": {
+   "recording": {
+    "raw": 20566016,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 17109708,
+     "decode_GBps": 35.115,
+     "one_payload_us": 462.9
+    },
+    "Bitcomp": {
+     "bytes": 14462320,
+     "decode_GBps": 29.081,
+     "one_payload_us": 528.6
+    },
+    "ANS": {
+     "bytes": 18347226,
+     "decode_GBps": 39.618,
+     "one_payload_us": 441.4
+    },
+    "Zstd": {
+     "bytes": 16493379,
+     "decode_GBps": 2.314,
+     "one_payload_us": 8408.7
+    },
+    "GDeflate": {
+     "bytes": 16893992,
+     "decode_GBps": 7.2,
+     "one_payload_us": 2575.3
+    },
+    "GDeflate 5": {
+     "bytes": 16127376,
+     "decode_GBps": 5.595,
+     "one_payload_us": 3470.9
+    },
+    "LZ4": {
+     "bytes": 18700266,
+     "decode_GBps": 8.656,
+     "one_payload_us": 2295.3
+    },
+    "split+Cascaded": {
+     "bytes": 14315428,
+     "decode_GBps": 11.774,
+     "one_payload_us": 1211.7
+    },
+    "split+Bitcomp": {
+     "bytes": 14103176,
+     "decode_GBps": 21.049,
+     "one_payload_us": 695.1
+    },
+    "split+ANS": {
+     "bytes": 16539826,
+     "decode_GBps": 18.263,
+     "one_payload_us": 870.3
+    },
+    "split+Zstd": {
+     "bytes": 12571750,
+     "decode_GBps": 4.205,
+     "one_payload_us": 4225.2
+    },
+    "split+GDeflate": {
+     "bytes": 13527272,
+     "decode_GBps": 5.381,
+     "one_payload_us": 3338.2
+    },
+    "split+GDeflate 5": {
+     "bytes": 12464664,
+     "decode_GBps": 5.361,
+     "one_payload_us": 3165.4
+    },
+    "split+LZ4": {
+     "bytes": 14058575,
+     "decode_GBps": 5.641,
+     "one_payload_us": 2990.5
+    }
+   },
+   "episode": {
+    "raw": 20566016,
+    "payloads": 1074,
+    "Cascaded": {
+     "bytes": 19607240,
+     "decode_GBps": 1.891,
+     "one_payload_us": 345.5
+    },
+    "Bitcomp": {
+     "bytes": 14742924,
+     "decode_GBps": 1.893,
+     "one_payload_us": 320.9
+    },
+    "ANS": {
+     "bytes": 19832920,
+     "decode_GBps": 1.941,
+     "one_payload_us": 320.0
+    },
+    "Zstd": {
+     "bytes": 17083291,
+     "decode_GBps": 1.121,
+     "one_payload_us": 2270.1
+    },
+    "GDeflate": {
+     "bytes": 17411172,
+     "decode_GBps": 1.602,
+     "one_payload_us": 926.5
+    },
+    "GDeflate 5": {
+     "bytes": 16835936,
+     "decode_GBps": 1.525,
+     "one_payload_us": 1032.3
+    },
+    "LZ4": {
+     "bytes": 18527636,
+     "decode_GBps": 1.791,
+     "one_payload_us": 417.7
+    },
+    "split+Cascaded": {
+     "bytes": 16058344,
+     "decode_GBps": 0.43,
+     "one_payload_us": 482.3
+    },
+    "split+Bitcomp": {
+     "bytes": 14431356,
+     "decode_GBps": 0.461,
+     "one_payload_us": 447.3
+    },
+    "split+ANS": {
+     "bytes": 19779202,
+     "decode_GBps": 0.448,
+     "one_payload_us": 453.6
+    },
+    "split+Zstd": {
+     "bytes": 13105134,
+     "decode_GBps": 0.438,
+     "one_payload_us": 976.6
+    },
+    "split+GDeflate": {
+     "bytes": 14463240,
+     "decode_GBps": 0.403,
+     "one_payload_us": 1316.8
+    },
+    "split+GDeflate 5": {
+     "bytes": 13233760,
+     "decode_GBps": 0.418,
+     "one_payload_us": 996.6
+    },
+    "split+LZ4": {
+     "bytes": 14635531,
+     "decode_GBps": 0.429,
+     "one_payload_us": 662.3
+    }
+   }
+  },
+  "bridge": {
+   "recording": {
+    "raw": 2161620,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 1761556,
+     "decode_GBps": 5.14,
+     "one_payload_us": 385.8
+    },
+    "Bitcomp": {
+     "bytes": 1768276,
+     "decode_GBps": 5.002,
+     "one_payload_us": 399.4
+    },
+    "ANS": {
+     "bytes": 1778228,
+     "decode_GBps": 6.529,
+     "one_payload_us": 293.7
+    },
+    "Zstd": {
+     "bytes": 1604364,
+     "decode_GBps": 0.29,
+     "one_payload_us": 7272.7
+    },
+    "GDeflate": {
+     "bytes": 1655840,
+     "decode_GBps": 0.893,
+     "one_payload_us": 2311.5
+    },
+    "GDeflate 5": {
+     "bytes": 1609704,
+     "decode_GBps": 0.845,
+     "one_payload_us": 2343.3
+    },
+    "LZ4": {
+     "bytes": 1868419,
+     "decode_GBps": 0.722,
+     "one_payload_us": 3052.9
+    },
+    "split+Cascaded": {
+     "bytes": 1673220,
+     "decode_GBps": 2.365,
+     "one_payload_us": 647.3
+    },
+    "split+Bitcomp": {
+     "bytes": 1576324,
+     "decode_GBps": 3.295,
+     "one_payload_us": 628.3
+    },
+    "split+ANS": {
+     "bytes": 1627392,
+     "decode_GBps": 3.685,
+     "one_payload_us": 446.4
+    },
+    "split+Zstd": {
+     "bytes": 1425548,
+     "decode_GBps": 0.283,
+     "one_payload_us": 7094.6
+    },
+    "split+GDeflate": {
+     "bytes": 1501872,
+     "decode_GBps": 0.705,
+     "one_payload_us": 2603.7
+    },
+    "split+GDeflate 5": {
+     "bytes": 1414784,
+     "decode_GBps": 0.709,
+     "one_payload_us": 2692.4
+    },
+    "split+LZ4": {
+     "bytes": 1673732,
+     "decode_GBps": 0.669,
+     "one_payload_us": 3142.2
+    }
+   },
+   "episode": {
+    "raw": 2161620,
+    "payloads": 1000,
+    "Cascaded": {
+     "bytes": 2254656,
+     "decode_GBps": 0.176,
+     "one_payload_us": 285.0
+    },
+    "Bitcomp": {
+     "bytes": 2165316,
+     "decode_GBps": 0.165,
+     "one_payload_us": 299.4
+    },
+    "ANS": {
+     "bytes": 2787710,
+     "decode_GBps": 0.176,
+     "one_payload_us": 297.8
+    },
+    "Zstd": {
+     "bytes": 1841735,
+     "decode_GBps": 0.163,
+     "one_payload_us": 635.4
+    },
+    "GDeflate": {
+     "bytes": 2043656,
+     "decode_GBps": 0.166,
+     "one_payload_us": 408.2
+    },
+    "GDeflate 5": {
+     "bytes": 2022068,
+     "decode_GBps": 0.17,
+     "one_payload_us": 452.5
+    },
+    "LZ4": {
+     "bytes": 1929510,
+     "decode_GBps": 0.168,
+     "one_payload_us": 304.3
+    },
+    "split+Cascaded": {
+     "bytes": 2272192,
+     "decode_GBps": 0.049,
+     "one_payload_us": 458.8
+    },
+    "split+Bitcomp": {
+     "bytes": 1893312,
+     "decode_GBps": 0.048,
+     "one_payload_us": 471.3
+    },
+    "split+ANS": {
+     "bytes": 2787886,
+     "decode_GBps": 0.049,
+     "one_payload_us": 456.7
+    },
+    "split+Zstd": {
+     "bytes": 1734506,
+     "decode_GBps": 0.048,
+     "one_payload_us": 734.4
+    },
+    "split+GDeflate": {
+     "bytes": 2008364,
+     "decode_GBps": 0.049,
+     "one_payload_us": 730.5
+    },
+    "split+GDeflate 5": {
+     "bytes": 1907024,
+     "decode_GBps": 0.05,
+     "one_payload_us": 660.8
+    },
+    "split+LZ4": {
+     "bytes": 1868927,
+     "decode_GBps": 0.049,
+     "one_payload_us": 535.6
+    }
+   }
+  },
+  "berkeley_ur5": {
+   "recording": {
+    "raw": 5876340,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 3976740,
+     "decode_GBps": 8.761,
+     "one_payload_us": 548.8
+    },
+    "Bitcomp": {
+     "bytes": 4391264,
+     "decode_GBps": 9.087,
+     "one_payload_us": 575.8
+    },
+    "ANS": {
+     "bytes": 4125912,
+     "decode_GBps": 13.305,
+     "one_payload_us": 379.8
+    },
+    "Zstd": {
+     "bytes": 3112370,
+     "decode_GBps": 0.367,
+     "one_payload_us": 7491.7
+    },
+    "GDeflate": {
+     "bytes": 3389028,
+     "decode_GBps": 2.2,
+     "one_payload_us": 2693.2
+    },
+    "GDeflate 5": {
+     "bytes": 3096320,
+     "decode_GBps": 1.69,
+     "one_payload_us": 3521.4
+    },
+    "LZ4": {
+     "bytes": 3937670,
+     "decode_GBps": 1.734,
+     "one_payload_us": 1587.8
+    },
+    "split+Cascaded": {
+     "bytes": 3916676,
+     "decode_GBps": 4.976,
+     "one_payload_us": 1022.3
+    },
+    "split+Bitcomp": {
+     "bytes": 4270724,
+     "decode_GBps": 9.03,
+     "one_payload_us": 553.9
+    },
+    "split+ANS": {
+     "bytes": 3633528,
+     "decode_GBps": 10.558,
+     "one_payload_us": 473.6
+    },
+    "split+Zstd": {
+     "bytes": 2938331,
+     "decode_GBps": 0.857,
+     "one_payload_us": 6748.0
+    },
+    "split+GDeflate": {
+     "bytes": 3276928,
+     "decode_GBps": 1.893,
+     "one_payload_us": 3008.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 2863628,
+     "decode_GBps": 1.478,
+     "one_payload_us": 3174.4
+    },
+    "split+LZ4": {
+     "bytes": 3637012,
+     "decode_GBps": 1.795,
+     "one_payload_us": 2875.4
+    }
+   },
+   "episode": {
+    "raw": 5876340,
+    "payloads": 1000,
+    "Cascaded": {
+     "bytes": 5010108,
+     "decode_GBps": 0.615,
+     "one_payload_us": 311.9
+    },
+    "Bitcomp": {
+     "bytes": 4700500,
+     "decode_GBps": 0.583,
+     "one_payload_us": 300.2
+    },
+    "ANS": {
+     "bytes": 5744898,
+     "decode_GBps": 0.584,
+     "one_payload_us": 366.9
+    },
+    "Zstd": {
+     "bytes": 3775524,
+     "decode_GBps": 0.531,
+     "one_payload_us": 859.4
+    },
+    "GDeflate": {
+     "bytes": 4082596,
+     "decode_GBps": 0.571,
+     "one_payload_us": 514.1
+    },
+    "GDeflate 5": {
+     "bytes": 3832348,
+     "decode_GBps": 0.556,
+     "one_payload_us": 514.3
+    },
+    "LZ4": {
+     "bytes": 4235911,
+     "decode_GBps": 0.571,
+     "one_payload_us": 412.1
+    },
+    "split+Cascaded": {
+     "bytes": 5000824,
+     "decode_GBps": 0.132,
+     "one_payload_us": 466.2
+    },
+    "split+Bitcomp": {
+     "bytes": 4560848,
+     "decode_GBps": 0.135,
+     "one_payload_us": 440.9
+    },
+    "split+ANS": {
+     "bytes": 5745324,
+     "decode_GBps": 0.13,
+     "one_payload_us": 409.3
+    },
+    "split+Zstd": {
+     "bytes": 3419962,
+     "decode_GBps": 0.127,
+     "one_payload_us": 926.8
+    },
+    "split+GDeflate": {
+     "bytes": 3968148,
+     "decode_GBps": 0.126,
+     "one_payload_us": 910.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 3538776,
+     "decode_GBps": 0.127,
+     "one_payload_us": 681.7
+    },
+    "split+LZ4": {
+     "bytes": 4032967,
+     "decode_GBps": 0.091,
+     "one_payload_us": 611.1
+    }
+   }
+  },
+  "g1_humanoid": {
+   "recording": {
+    "raw": 39973696,
+    "payloads": 2,
+    "Cascaded": {
+     "bytes": 32200628,
+     "decode_GBps": 28.632,
+     "one_payload_us": 874.1
+    },
+    "Bitcomp": {
+     "bytes": 23339452,
+     "decode_GBps": 30.951,
+     "one_payload_us": 788.6
+    },
+    "ANS": {
+     "bytes": 35513288,
+     "decode_GBps": 45.4,
+     "one_payload_us": 524.8
+    },
+    "Zstd": {
+     "bytes": 28479884,
+     "decode_GBps": 3.679,
+     "one_payload_us": 8195.4
+    },
+    "GDeflate": {
+     "bytes": 29779296,
+     "decode_GBps": 10.046,
+     "one_payload_us": 3409.9
+    },
+    "GDeflate 5": {
+     "bytes": 27991428,
+     "decode_GBps": 8.529,
+     "one_payload_us": 4044.8
+    },
+    "LZ4": {
+     "bytes": 35224836,
+     "decode_GBps": 8.879,
+     "one_payload_us": 4176.5
+    },
+    "split+Cascaded": {
+     "bytes": 26567908,
+     "decode_GBps": 14.219,
+     "one_payload_us": 1531.0
+    },
+    "split+Bitcomp": {
+     "bytes": 23098636,
+     "decode_GBps": 21.331,
+     "one_payload_us": 974.5
+    },
+    "split+ANS": {
+     "bytes": 31354964,
+     "decode_GBps": 18.699,
+     "one_payload_us": 856.8
+    },
+    "split+Zstd": {
+     "bytes": 22491166,
+     "decode_GBps": 4.285,
+     "one_payload_us": 8259.0
+    },
+    "split+GDeflate": {
+     "bytes": 24734780,
+     "decode_GBps": 8.467,
+     "one_payload_us": 3740.9
+    },
+    "split+GDeflate 5": {
+     "bytes": 22244764,
+     "decode_GBps": 7.818,
+     "one_payload_us": 4204.6
+    },
+    "split+LZ4": {
+     "bytes": 26309297,
+     "decode_GBps": 6.417,
+     "one_payload_us": 4403.6
+    }
+   },
+   "episode": {
+    "raw": 39973696,
+    "payloads": 214,
+    "Cascaded": {
+     "bytes": 34362124,
+     "decode_GBps": 12.089,
+     "one_payload_us": 429.6
+    },
+    "Bitcomp": {
+     "bytes": 23454552,
+     "decode_GBps": 12.445,
+     "one_payload_us": 435.4
+    },
+    "ANS": {
+     "bytes": 37405940,
+     "decode_GBps": 13.036,
+     "one_payload_us": 317.3
+    },
+    "Zstd": {
+     "bytes": 29688474,
+     "decode_GBps": 3.219,
+     "one_payload_us": 7057.5
+    },
+    "GDeflate": {
+     "bytes": 30955128,
+     "decode_GBps": 6.462,
+     "one_payload_us": 2580.8
+    },
+    "GDeflate 5": {
+     "bytes": 29119080,
+     "decode_GBps": 6.108,
+     "one_payload_us": 2752.3
+    },
+    "LZ4": {
+     "bytes": 35389649,
+     "decode_GBps": 6.602,
+     "one_payload_us": 2310.5
+    },
+    "split+Cascaded": {
+     "bytes": 27861684,
+     "decode_GBps": 3.321,
+     "one_payload_us": 615.7
+    },
+    "split+Bitcomp": {
+     "bytes": 23167588,
+     "decode_GBps": 3.619,
+     "one_payload_us": 538.5
+    },
+    "split+ANS": {
+     "bytes": 35180894,
+     "decode_GBps": 3.77,
+     "one_payload_us": 449.0
+    },
+    "split+Zstd": {
+     "bytes": 23249529,
+     "decode_GBps": 2.08,
+     "one_payload_us": 6914.3
+    },
+    "split+GDeflate": {
+     "bytes": 26106632,
+     "decode_GBps": 2.907,
+     "one_payload_us": 2619.2
+    },
+    "split+GDeflate 5": {
+     "bytes": 23050784,
+     "decode_GBps": 2.883,
+     "one_payload_us": 2753.1
+    },
+    "split+LZ4": {
+     "bytes": 27555144,
+     "decode_GBps": 2.986,
+     "one_payload_us": 2019.4
+    }
+   }
+  },
+  "reassemble": {
+   "recording": {
+    "raw": 33845232,
+    "payloads": 6,
+    "Cascaded": {
+     "bytes": 27864736,
+     "decode_GBps": 35.369,
+     "one_payload_us": 409.3
+    },
+    "Bitcomp": {
+     "bytes": 24685604,
+     "decode_GBps": 31.605,
+     "one_payload_us": 435.8
+    },
+    "ANS": {
+     "bytes": 30895852,
+     "decode_GBps": 39.725,
+     "one_payload_us": 350.4
+    },
+    "Zstd": {
+     "bytes": 26712636,
+     "decode_GBps": 3.215,
+     "one_payload_us": 8043.0
+    },
+    "GDeflate": {
+     "bytes": 27387288,
+     "decode_GBps": 9.933,
+     "one_payload_us": 2413.8
+    },
+    "GDeflate 5": {
+     "bytes": 26140216,
+     "decode_GBps": 6.708,
+     "one_payload_us": 2458.1
+    },
+    "LZ4": {
+     "bytes": 30703477,
+     "decode_GBps": 8.262,
+     "one_payload_us": 714.7
+    },
+    "split+Cascaded": {
+     "bytes": 24808064,
+     "decode_GBps": 12.309,
+     "one_payload_us": 634.9
+    },
+    "split+Bitcomp": {
+     "bytes": 23563656,
+     "decode_GBps": 20.736,
+     "one_payload_us": 558.0
+    },
+    "split+ANS": {
+     "bytes": 27540820,
+     "decode_GBps": 21.511,
+     "one_payload_us": 483.2
+    },
+    "split+Zstd": {
+     "bytes": 21844813,
+     "decode_GBps": 3.429,
+     "one_payload_us": 7768.3
+    },
+    "split+GDeflate": {
+     "bytes": 23413704,
+     "decode_GBps": 7.612,
+     "one_payload_us": 2708.7
+    },
+    "split+GDeflate 5": {
+     "bytes": 21721604,
+     "decode_GBps": 7.378,
+     "one_payload_us": 2699.9
+    },
+    "split+LZ4": {
+     "bytes": 25165780,
+     "decode_GBps": 7.295,
+     "one_payload_us": 3402.4
+    }
+   },
+   "episode": {
+    "raw": 33845232,
+    "payloads": 15,
+    "Cascaded": {
+     "bytes": 28080352,
+     "decode_GBps": 29.793,
+     "one_payload_us": 474.0
+    },
+    "Bitcomp": {
+     "bytes": 24692732,
+     "decode_GBps": 25.055,
+     "one_payload_us": 424.4
+    },
+    "ANS": {
+     "bytes": 31439534,
+     "decode_GBps": 32.474,
+     "one_payload_us": 325.6
+    },
+    "Zstd": {
+     "bytes": 27016107,
+     "decode_GBps": 3.266,
+     "one_payload_us": 8179.7
+    },
+    "GDeflate": {
+     "bytes": 27700824,
+     "decode_GBps": 9.572,
+     "one_payload_us": 2554.2
+    },
+    "GDeflate 5": {
+     "bytes": 26479712,
+     "decode_GBps": 7.06,
+     "one_payload_us": 3358.5
+    },
+    "LZ4": {
+     "bytes": 30673399,
+     "decode_GBps": 8.05,
+     "one_payload_us": 3378.6
+    },
+    "split+Cascaded": {
+     "bytes": 25075344,
+     "decode_GBps": 11.234,
+     "one_payload_us": 703.7
+    },
+    "split+Bitcomp": {
+     "bytes": 23571348,
+     "decode_GBps": 16.906,
+     "one_payload_us": 560.1
+    },
+    "split+ANS": {
+     "bytes": 29171694,
+     "decode_GBps": 17.256,
+     "one_payload_us": 473.4
+    },
+    "split+Zstd": {
+     "bytes": 22094801,
+     "decode_GBps": 3.337,
+     "one_payload_us": 7141.5
+    },
+    "split+GDeflate": {
+     "bytes": 23669980,
+     "decode_GBps": 7.226,
+     "one_payload_us": 2999.4
+    },
+    "split+GDeflate 5": {
+     "bytes": 22013148,
+     "decode_GBps": 7.243,
+     "one_payload_us": 2893.5
+    },
+    "split+LZ4": {
+     "bytes": 25030129,
+     "decode_GBps": 7.536,
+     "one_payload_us": 3068.5
+    }
+   }
+  },
+  "grandtour": {
+   "recording": {
+    "raw": 39996672,
+    "payloads": 262,
+    "Cascaded": {
+     "bytes": 13509952,
+     "decode_GBps": 10.708,
+     "one_payload_us": 332.0
+    },
+    "Bitcomp": {
+     "bytes": 11520216,
+     "decode_GBps": 10.761,
+     "one_payload_us": 364.0
+    },
+    "ANS": {
+     "bytes": 15804870,
+     "decode_GBps": 11.31,
+     "one_payload_us": 304.2
+    },
+    "Zstd": {
+     "bytes": 10316774,
+     "decode_GBps": 3.353,
+     "one_payload_us": 395.1
+    },
+    "GDeflate": {
+     "bytes": 11917184,
+     "decode_GBps": 5.481,
+     "one_payload_us": 592.9
+    },
+    "GDeflate 5": {
+     "bytes": 10833112,
+     "decode_GBps": 5.219,
+     "one_payload_us": 650.0
+    },
+    "LZ4": {
+     "bytes": 12808249,
+     "decode_GBps": 5.667,
+     "one_payload_us": 327.3
+    },
+    "split+Cascaded": {
+     "bytes": 10611768,
+     "decode_GBps": 3.055,
+     "one_payload_us": 500.3
+    },
+    "split+Bitcomp": {
+     "bytes": 10459704,
+     "decode_GBps": 3.275,
+     "one_payload_us": 541.3
+    },
+    "split+ANS": {
+     "bytes": 13842152,
+     "decode_GBps": 3.247,
+     "one_payload_us": 438.1
+    },
+    "split+Zstd": {
+     "bytes": 9094276,
+     "decode_GBps": 1.942,
+     "one_payload_us": 516.4
+    },
+    "split+GDeflate": {
+     "bytes": 10385408,
+     "decode_GBps": 2.543,
+     "one_payload_us": 761.8
+    },
+    "split+GDeflate 5": {
+     "bytes": 9533004,
+     "decode_GBps": 2.492,
+     "one_payload_us": 777.5
+    },
+    "split+LZ4": {
+     "bytes": 10614845,
+     "decode_GBps": 2.611,
+     "one_payload_us": 502.5
+    }
+   },
+   "episode": {
+    "raw": 39996672,
+    "payloads": 1175,
+    "Cascaded": {
+     "bytes": 13602424,
+     "decode_GBps": 3.339,
+     "one_payload_us": 306.9
+    },
+    "Bitcomp": {
+     "bytes": 11617732,
+     "decode_GBps": 3.205,
+     "one_payload_us": 334.5
+    },
+    "ANS": {
+     "bytes": 16417502,
+     "decode_GBps": 3.312,
+     "one_payload_us": 318.3
+    },
+    "Zstd": {
+     "bytes": 10368021,
+     "decode_GBps": 2.003,
+     "one_payload_us": 4005.7
+    },
+    "GDeflate": {
+     "bytes": 12112780,
+     "decode_GBps": 2.648,
+     "one_payload_us": 1380.2
+    },
+    "GDeflate 5": {
+     "bytes": 11027468,
+     "decode_GBps": 2.702,
+     "one_payload_us": 1365.8
+    },
+    "LZ4": {
+     "bytes": 12949343,
+     "decode_GBps": 2.932,
+     "one_payload_us": 459.9
+    },
+    "split+Cascaded": {
+     "bytes": 10664416,
+     "decode_GBps": 0.775,
+     "one_payload_us": 457.1
+    },
+    "split+Bitcomp": {
+     "bytes": 10575748,
+     "decode_GBps": 0.801,
+     "one_payload_us": 476.6
+    },
+    "split+ANS": {
+     "bytes": 16375270,
+     "decode_GBps": 0.56,
+     "one_payload_us": 501.4
+    },
+    "split+Zstd": {
+     "bytes": 9347610,
+     "decode_GBps": 0.471,
+     "one_payload_us": 2404.9
+    },
+    "split+GDeflate": {
+     "bytes": 10894344,
+     "decode_GBps": 0.627,
+     "one_payload_us": 2813.7
+    },
+    "split+GDeflate 5": {
+     "bytes": 9898312,
+     "decode_GBps": 0.779,
+     "one_payload_us": 1503.3
+    },
+    "split+LZ4": {
+     "bytes": 10921276,
+     "decode_GBps": 0.777,
+     "one_payload_us": 615.9
+    }
+   }
+  },
+  "robomimic_can": {
+   "recording": {
+    "raw": 20979128,
+    "payloads": 7,
+    "Cascaded": {
+     "bytes": 19561264,
+     "decode_GBps": 33.72,
+     "one_payload_us": 284.6
+    },
+    "Bitcomp": {
+     "bytes": 17902696,
+     "decode_GBps": 24.506,
+     "one_payload_us": 453.9
+    },
+    "ANS": {
+     "bytes": 19126778,
+     "decode_GBps": 31.108,
+     "one_payload_us": 298.3
+    },
+    "Zstd": {
+     "bytes": 13376603,
+     "decode_GBps": 2.349,
+     "one_payload_us": 7377.9
+    },
+    "GDeflate": {
+     "bytes": 14602748,
+     "decode_GBps": 6.743,
+     "one_payload_us": 2363.5
+    },
+    "GDeflate 5": {
+     "bytes": 13955808,
+     "decode_GBps": 5.47,
+     "one_payload_us": 2425.5
+    },
+    "LZ4": {
+     "bytes": 15566899,
+     "decode_GBps": 6.85,
+     "one_payload_us": 540.8
+    },
+    "split+Cascaded": {
+     "bytes": 17084796,
+     "decode_GBps": 11.359,
+     "one_payload_us": 574.1
+    },
+    "split+Bitcomp": {
+     "bytes": 16736272,
+     "decode_GBps": 19.297,
+     "one_payload_us": 531.3
+    },
+    "split+ANS": {
+     "bytes": 17106146,
+     "decode_GBps": 16.966,
+     "one_payload_us": 459.4
+    },
+    "split+Zstd": {
+     "bytes": 11774552,
+     "decode_GBps": 2.271,
+     "one_payload_us": 8258.5
+    },
+    "split+GDeflate": {
+     "bytes": 12318116,
+     "decode_GBps": 5.608,
+     "one_payload_us": 3088.9
+    },
+    "split+GDeflate 5": {
+     "bytes": 11698332,
+     "decode_GBps": 5.4,
+     "one_payload_us": 2960.4
+    },
+    "split+LZ4": {
+     "bytes": 12874778,
+     "decode_GBps": 4.447,
+     "one_payload_us": 2430.4
+    }
+   },
+   "episode": {
+    "raw": 20979128,
+    "payloads": 200,
+    "Cascaded": {
+     "bytes": 20777048,
+     "decode_GBps": 7.898,
+     "one_payload_us": 378.4
+    },
+    "Bitcomp": {
+     "bytes": 18070208,
+     "decode_GBps": 7.728,
+     "one_payload_us": 389.3
+    },
+    "ANS": {
+     "bytes": 20580862,
+     "decode_GBps": 8.265,
+     "one_payload_us": 388.3
+    },
+    "Zstd": {
+     "bytes": 16924576,
+     "decode_GBps": 2.061,
+     "one_payload_us": 6374.5
+    },
+    "GDeflate": {
+     "bytes": 18027756,
+     "decode_GBps": 4.322,
+     "one_payload_us": 2351.4
+    },
+    "GDeflate 5": {
+     "bytes": 17437112,
+     "decode_GBps": 4.041,
+     "one_payload_us": 2760.0
+    },
+    "LZ4": {
+     "bytes": 18900603,
+     "decode_GBps": 6.013,
+     "one_payload_us": 1270.6
+    },
+    "split+Cascaded": {
+     "bytes": 18786936,
+     "decode_GBps": 2.219,
+     "one_payload_us": 531.6
+    },
+    "split+Bitcomp": {
+     "bytes": 16915852,
+     "decode_GBps": 2.337,
+     "one_payload_us": 460.5
+    },
+    "split+ANS": {
+     "bytes": 20069612,
+     "decode_GBps": 2.291,
+     "one_payload_us": 450.8
+    },
+    "split+Zstd": {
+     "bytes": 12322352,
+     "decode_GBps": 1.413,
+     "one_payload_us": 5476.9
+    },
+    "split+GDeflate": {
+     "bytes": 13036920,
+     "decode_GBps": 1.918,
+     "one_payload_us": 2104.2
+    },
+    "split+GDeflate 5": {
+     "bytes": 12370348,
+     "decode_GBps": 1.891,
+     "one_payload_us": 2091.7
+    },
+    "split+LZ4": {
+     "bytes": 13231248,
+     "decode_GBps": 2.119,
+     "one_payload_us": 1114.9
+    }
+   }
+  }
+ }
+}

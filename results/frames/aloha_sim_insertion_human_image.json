@@ -1,0 +1,66 @@
+[
+ {
+  "set": "lerobot/aloha_sim_insertion_human_image",
+  "origin": "simulator",
+  "revision": "d93d36acb3494629fcf890e7a359512446d0a7c1",
+  "column": "observation.images.top",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   480,
+   640,
+   3
+  ],
+  "frames": [
+   97,
+   97
+  ],
+  "raw": 178790400,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 5049302,
+    "decode_s": 1.1
+   },
+   "webp": {
+    "bytes": 2437160,
+    "encode_s": 30.48
+   },
+   "ffv1": {
+    "bytes": 3528309,
+    "encode_s": 4.0,
+    "decode_s": 5.02
+   },
+   "x264": {
+    "bytes": 4007632,
+    "encode_s": 9.4,
+    "decode_s": 1.5
+   },
+   "x265": {
+    "bytes": 4769988,
+    "encode_s": 14.28,
+    "decode_s": 1.59
+   },
+   "dcxv2 ep": {
+    "bytes": 2355506,
+    "encode_s": 9.73,
+    "decode_s": 6.61
+   },
+   "dcxv3 ep": {
+    "bytes": 1639237,
+    "encode_s": 9.79,
+    "decode_s": 3.33
+   },
+   "dcxv3 10": {
+    "bytes": 1882010,
+    "encode_s": 9.9,
+    "decode_s": 3.22
+   },
+   "dcxv3 1": {
+    "bytes": 2729584,
+    "encode_s": 11.88,
+    "decode_s": 3.43
+   }
+  }
+ }
+]

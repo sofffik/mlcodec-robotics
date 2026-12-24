@@ -1,0 +1,191 @@
+[
+ {
+  "set": "lerobot/aloha_mobile_shrimp_image",
+  "origin": "real robot",
+  "revision": "8dd48051dc89093e4f6bfee1c748224d42171027",
+  "column": "observation.images.cam_high",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   480,
+   640,
+   3
+  ],
+  "frames": [
+   97
+  ],
+  "raw": 89395200,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 17196077,
+    "decode_s": 3.13
+   },
+   "webp": {
+    "bytes": 10834934,
+    "encode_s": 46.12
+   },
+   "ffv1": {
+    "bytes": 9281368,
+    "encode_s": 5.4,
+    "decode_s": 4.02
+   },
+   "x264": {
+    "bytes": 8387550,
+    "encode_s": 26.81,
+    "decode_s": 3.43
+   },
+   "x265": {
+    "bytes": 11173035,
+    "encode_s": 43.24,
+    "decode_s": 2.74
+   },
+   "dcxv2 ep": {
+    "bytes": 4622426,
+    "encode_s": 14.45,
+    "decode_s": 10.71
+   },
+   "dcxv3 ep": {
+    "bytes": 4367833,
+    "encode_s": 12.05,
+    "decode_s": 2.91
+   },
+   "dcxv3 10": {
+    "bytes": 5277334,
+    "encode_s": 14.44,
+    "decode_s": 2.67
+   },
+   "dcxv3 1": {
+    "bytes": 9597361,
+    "encode_s": 25.31,
+    "decode_s": 2.22
+   }
+  }
+ },
+ {
+  "set": "lerobot/aloha_mobile_shrimp_image",
+  "origin": "real robot",
+  "revision": "8dd48051dc89093e4f6bfee1c748224d42171027",
+  "column": "observation.images.cam_left_wrist",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   480,
+   640,
+   3
+  ],
+  "frames": [
+   97
+  ],
+  "raw": 89395200,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 8050345,
+    "decode_s": 1.26
+   },
+   "webp": {
+    "bytes": 4661932,
+    "encode_s": 35.46
+   },
+   "ffv1": {
+    "bytes": 4358366,
+    "encode_s": 7.16,
+    "decode_s": 5.13
+   },
+   "x264": {
+    "bytes": 4610188,
+    "encode_s": 20.09,
+    "decode_s": 2.38
+   },
+   "x265": {
+    "bytes": 6965566,
+    "encode_s": 49.53,
+    "decode_s": 2.11
+   },
+   "dcxv2 ep": {
+    "bytes": 2799869,
+    "encode_s": 12.41,
+    "decode_s": 5.98
+   },
+   "dcxv3 ep": {
+    "bytes": 2298702,
+    "encode_s": 11.92,
+    "decode_s": 2.59
+   },
+   "dcxv3 10": {
+    "bytes": 2682618,
+    "encode_s": 12.44,
+    "decode_s": 2.54
+   },
+   "dcxv3 1": {
+    "bytes": 4339253,
+    "encode_s": 18.99,
+    "decode_s": 7.88
+   }
+  }
+ },
+ {
+  "set": "lerobot/aloha_mobile_shrimp_image",
+  "origin": "real robot",
+  "revision": "8dd48051dc89093e4f6bfee1c748224d42171027",
+  "column": "observation.images.cam_right_wrist",
+  "stored": "PNG",
+  "mode": "RGB",
+  "size": [
+   480,
+   640,
+   3
+  ],
+  "frames": [
+   97
+  ],
+  "raw": 89395200,
+  "max": 255,
+  "codecs": {
+   "shipped": {
+    "bytes": 12130276,
+    "decode_s": 3.16
+   },
+   "webp": {
+    "bytes": 7804802,
+    "encode_s": 46.93
+   },
+   "ffv1": {
+    "bytes": 7199742,
+    "encode_s": 3.73,
+    "decode_s": 6.06
+   },
+   "x264": {
+    "bytes": 8227774,
+    "encode_s": 34.37,
+    "decode_s": 2.07
+   },
+   "x265": {
+    "bytes": 12061509,
+    "encode_s": 59.0,
+    "decode_s": 2.92
+   },
+   "dcxv2 ep": {
+    "bytes": 4627357,
+    "encode_s": 14.28,
+    "decode_s": 8.9
+   },
+   "dcxv3 ep": {
+    "bytes": 4485803,
+    "encode_s": 16.07,
+    "decode_s": 5.56
+   },
+   "dcxv3 10": {
+    "bytes": 4989535,
+    "encode_s": 27.12,
+    "decode_s": 2.62
+   },
+   "dcxv3 1": {
+    "bytes": 7520143,
+    "encode_s": 17.31,
+    "decode_s": 2.99
+   }
+  }
+ }
+]

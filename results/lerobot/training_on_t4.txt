@@ -1,0 +1,65 @@
+started
+2.14.1+cu130 True Tesla T4
+2
+install 42 s
+in all 86,126,357 -> 85,807,154 bytes; everything was read back and compared
+in all 31,621,889 -> 12,698,737 bytes; everything was read back and compared
+data 117 s
+== act /content/w/svla_so101_pickplace
+step:20 loss:24.175 data_s:0.534 updt_s:0.821 mem_gb:3.84 loss:0.851 loss:2.332 
+step:40 loss:6.779 data_s:0.002 updt_s:0.482 mem_gb:3.73 loss:0.814 loss:0.597 
+step:60 loss:5.409 data_s:0.002 updt_s:0.486 mem_gb:3.73 loss:0.795 loss:0.461 
+step:80 loss:4.766 data_s:0.002 updt_s:0.493 mem_gb:3.73 loss:0.788 loss:0.398 
+step:100 loss:4.393 data_s:0.003 updt_s:0.495 mem_gb:3.73 loss:0.721 loss:0.367 
+step:120 loss:4.064 data_s:0.002 updt_s:0.497 mem_gb:3.73 loss:0.680 loss:0.338
+== act /content/w/svla_so101_pickplace_packed
+step:20 loss:24.175 data_s:0.675 updt_s:0.756 mem_gb:3.84 loss:0.851 loss:2.332 
+step:40 loss:6.779 data_s:0.002 updt_s:0.506 mem_gb:3.73 loss:0.814 loss:0.597 
+step:60 loss:5.409 data_s:0.002 updt_s:0.511 mem_gb:3.73 loss:0.795 loss:0.461 
+step:80 loss:4.766 data_s:0.002 updt_s:0.513 mem_gb:3.73 loss:0.789 loss:0.398 
+step:100 loss:4.393 data_s:0.002 updt_s:0.511 mem_gb:3.73 loss:0.721 loss:0.367 
+step:120 loss:4.064 data_s:0.002 updt_s:0.512 mem_gb:3.73 loss:0.680 loss:0.338
+== diffusion /content/w/pusht_image
+step:20 loss:1.037 data_s:0.551 updt_s:1.564 mem_gb:5.30 
+step:40 loss:0.792 data_s:0.003 updt_s:0.669 mem_gb:4.97 
+step:60 loss:0.361 data_s:0.003 updt_s:0.674 mem_gb:4.97 
+step:80 loss:0.178 data_s:0.003 updt_s:0.682 mem_gb:4.97 
+step:100 loss:0.136 data_s:0.003 updt_s:0.674 mem_gb:4.97 
+step:120 loss:0.114 data_s:0.003 updt_s:0.669 mem_gb:4.97
+== diffusion /content/w/pusht_image_packed
+step:20 loss:1.037 data_s:0.656 updt_s:1.582 mem_gb:5.30 
+step:40 loss:0.792 data_s:0.003 updt_s:0.674 mem_gb:4.97 
+step:60 loss:0.361 data_s:0.003 updt_s:0.682 mem_gb:4.97 
+step:80 loss:0.178 data_s:0.003 updt_s:0.677 mem_gb:4.97 
+step:100 loss:0.136 data_s:0.003 updt_s:0.672 mem_gb:4.97 
+step:120 loss:0.114 data_s:0.003 updt_s:0.669 mem_gb:4.97
+== act /content/w/svla_so101_pickplace
+step:20 loss:24.175 data_s:0.589 updt_s:0.772 mem_gb:3.84 loss:0.851 loss:2.332 
+step:40 loss:6.779 data_s:0.002 updt_s:0.517 mem_gb:3.73 loss:0.814 loss:0.597 
+step:60 loss:5.409 data_s:0.003 updt_s:0.525 mem_gb:3.73 loss:0.795 loss:0.461 
+step:80 loss:4.766 data_s:0.002 updt_s:0.530 mem_gb:3.73 loss:0.789 loss:0.398 
+step:100 loss:4.393 data_s:0.002 updt_s:0.527 mem_gb:3.73 loss:0.721 loss:0.367 
+step:120 loss:4.064 data_s:0.003 updt_s:0.523 mem_gb:3.73 loss:0.680 loss:0.338
+== act /content/w/svla_so101_pickplace_packed
+step:20 loss:24.175 data_s:0.664 updt_s:0.770 mem_gb:3.84 loss:0.851 loss:2.332 
+step:40 loss:6.779 data_s:0.002 updt_s:0.515 mem_gb:3.73 loss:0.814 loss:0.597 
+step:60 loss:5.409 data_s:0.002 updt_s:0.520 mem_gb:3.73 loss:0.795 loss:0.461 
+step:80 loss:4.766 data_s:0.002 updt_s:0.525 mem_gb:3.73 loss:0.789 loss:0.398 
+step:100 loss:4.393 data_s:0.002 updt_s:0.531 mem_gb:3.73 loss:0.721 loss:0.367 
+step:120 loss:4.064 data_s:0.002 updt_s:0.528 mem_gb:3.73 loss:0.680 loss:0.338
+== diffusion /content/w/pusht_image
+step:20 loss:1.037 data_s:0.526 updt_s:1.613 mem_gb:5.30 
+step:40 loss:0.792 data_s:0.003 updt_s:0.682 mem_gb:4.97 
+step:60 loss:0.361 data_s:0.003 updt_s:0.680 mem_gb:4.97 
+step:80 loss:0.178 data_s:0.003 updt_s:0.671 mem_gb:4.97 
+step:100 loss:0.136 data_s:0.003 updt_s:0.666 mem_gb:4.97 
+step:120 loss:0.114 data_s:0.003 updt_s:0.665 mem_gb:4.97
+== diffusion /content/w/pusht_image_packed
+step:20 loss:1.037 data_s:0.657 updt_s:1.582 mem_gb:5.30 
+step:40 loss:0.792 data_s:0.003 updt_s:0.680 mem_gb:4.97 
+step:60 loss:0.361 data_s:0.003 updt_s:0.682 mem_gb:4.97 
+step:80 loss:0.178 data_s:0.003 updt_s:0.676 mem_gb:4.97 
+step:100 loss:0.136 data_s:0.003 updt_s:0.672 mem_gb:4.97 
+step:120 loss:0.114 data_s:0.003 updt_s:0.670 mem_gb:4.97
+all 1062 s
+EXIT

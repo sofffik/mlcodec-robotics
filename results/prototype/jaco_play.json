@@ -1,0 +1,38 @@
+{
+ "name": "jaco_play",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "holdout",
+ "repo": "lerobot/jaco_play",
+ "revision": "265773f4d24610e89040a9e11e1e39cbf4c8a5db",
+ "channels": 15,
+ "rows": 77965,
+ "episodes": 1085,
+ "raw": 4677900,
+ "prototype": {
+  "fast": {
+   "bytes": 1855715,
+   "profile": "general",
+   "encode_s": 25.6,
+   "decode_MBps": 52.1
+  },
+  "compact": {
+   "bytes": 1855715,
+   "profile": "general",
+   "encode_s": 28.2,
+   "decode_MBps": 58.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 1456809,
+  "encode_MBps": 3.5,
+  "decode_MBps": 90.5
+ },
+ "ours": {
+  "bytes": 1229113,
+  "model": 7169,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 18.4
+ }
+}

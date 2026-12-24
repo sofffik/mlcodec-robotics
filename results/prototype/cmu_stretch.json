@@ -1,0 +1,38 @@
+{
+ "name": "cmu_stretch",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/cmu_stretch",
+ "revision": "d84574233973ea9a292babd008256d2290a3f96e",
+ "channels": 12,
+ "rows": 25016,
+ "episodes": 135,
+ "raw": 1200768,
+ "prototype": {
+  "fast": {
+   "bytes": 286920,
+   "profile": "zstd",
+   "encode_s": 7.3,
+   "decode_MBps": 173.3
+  },
+  "compact": {
+   "bytes": 272645,
+   "profile": "zstd",
+   "encode_s": 6.3,
+   "decode_MBps": 51.4
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 193863,
+  "encode_MBps": 10.8,
+  "decode_MBps": 88.3
+ },
+ "ours": {
+  "bytes": 141502,
+  "model": 2237,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 5.3
+ }
+}

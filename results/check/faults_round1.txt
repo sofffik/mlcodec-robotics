@@ -1,0 +1,26 @@
+lerobot/aloha_static_screw_driver 50 episodes, 28 channels; untouched: 3 named [0, 47, 49] 21s
+tried 2201 100s
+  frozen   found   7 of 10, others named 0.0 of 48 | rules   0, isolation forest   2   125s
+  dropped  found   6 of 10, others named 0.2 of 48 | rules   1, isolation forest   4   228s
+  shifted  found  10 of 10, others named 0.6 of 48 | rules   0, isolation forest   0   333s
+  swapped  found   5 of 10, others named 0.4 of 48 | rules   3, isolation forest   4   432s
+  sticky   found   4 of 10, others named 0.0 of 48 | rules   1, isolation forest   1   533s
+  clipped  found   0 of 10, others named 0.2 of 48 | rules   0, isolation forest   0   635s
+  noisy    found  10 of 10, others named 0.0 of 48 | rules   2, isolation forest   2   739s
+lerobot/aloha_sim_insertion_human 50 episodes, 28 channels; untouched: 3 named [3, 42, 48] 24s
+  frozen   found   5 of 10, others named 0.0 of 48 | rules   6, isolation forest   1   129s
+  dropped  found   6 of 10, others named 0.0 of 48 | rules   0, isolation forest   3   239s
+  shifted  found  10 of 10, others named 0.0 of 48 | rules   1, isolation forest   2   372s
+  swapped  found   0 of 10, others named 0.0 of 48 | rules   0, isolation forest   3   489s
+  sticky   found   4 of 10, others named 0.0 of 48 | rules   5, isolation forest   1   601s
+  clipped  found   0 of 10, others named 0.0 of 48 | rules   4, isolation forest   1   706s
+  noisy    found   4 of 10, others named 0.0 of 48 | rules   1, isolation forest   0   809s
+lerobot/nyu_franka_play_dataset 80 episodes, 28 channels; untouched: 5 named [5, 18, 20, 21, 44] 12s
+  frozen   found   1 of 10, others named 0.0 of 78 | rules   9, isolation forest   0   62s
+  dropped  found   5 of 10, others named 0.0 of 78 | rules   1, isolation forest   1   114s
+  shifted  found   1 of 10, others named 0.0 of 78 | rules  10, isolation forest  10   167s
+  swapped  found   0 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   220s
+  sticky   found   2 of 10, others named 0.0 of 78 | rules   8, isolation forest   0   270s
+  clipped  found   0 of 10, others named 0.0 of 78 | rules  10, isolation forest   1   345s
+  noisy    found   1 of 10, others named 0.0 of 78 | rules   0, isolation forest   0   474s
+EXIT 0

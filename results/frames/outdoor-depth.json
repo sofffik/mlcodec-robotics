@@ -1,0 +1,35 @@
+[
+ {
+  "set": "lerobot/outdoor-depth",
+  "origin": "real camera with depth",
+  "revision": "7c63dc16226035cdd79fffc95404e82723bda5ad",
+  "column": "observation.images.depth",
+  "stored": "TIFF",
+  "mode": "I;16",
+  "size": [
+   720,
+   1280
+  ],
+  "frames": [
+   32
+  ],
+  "raw": 58982400,
+  "max": 23195,
+  "codecs": {
+   "shipped": {
+    "bytes": 58986304,
+    "decode_s": 0.15
+   },
+   "ffv1": {
+    "bytes": 7263492,
+    "encode_s": 1.21,
+    "decode_s": 1.95
+   },
+   "dcx": {
+    "bytes": 8103434,
+    "encode_s": 3.15,
+    "decode_s": 2.54
+   }
+  }
+ }
+]

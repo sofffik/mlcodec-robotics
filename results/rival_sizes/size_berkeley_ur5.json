@@ -1,0 +1,72 @@
+{
+ "info": {
+  "shipped_bytes": 4223027,
+  "shipped_how": [
+   "SNAPPY:PLAIN/RLE/RLE_DICTIONARY"
+  ],
+  "file_bytes": 4863218,
+  "name": "berkeley_ur5",
+  "fields": [
+   "action",
+   "observation.state"
+  ],
+  "shapes": [
+   [
+    97939,
+    7
+   ],
+   [
+    97939,
+    8
+   ]
+  ],
+  "dtypes": [
+   "float32",
+   "float32"
+  ],
+  "raw_bytes": 5876340,
+  "rows": 97939,
+  "rows_in_files": 97939,
+  "episodes": 1000,
+  "files": 1,
+  "sha256_of_file_digests": "c159f3bcc7d530d94f45c9657e599ddb9f3c955560915ce09c26a9cfa38ed388"
+ },
+ "size": {
+  "recording": {
+   "raw": 5876340,
+   "mlcodec.rules": 1956740,
+   "mlcodec.rules ranks only": 1957781,
+   "pcodec 8": 2033484,
+   "pcodec 12": 2025871,
+   "fpzip": 2863579,
+   "blosc2 shuffle+zstd9": 2778685,
+   "blosc2 bitshuffle+zstd9": 3376871,
+   "zstd 3": 3090314,
+   "zstd 19": 2838305,
+   "split+zstd 19": 2767478,
+   "delta+split+zstd 19": 2883955,
+   "parquet dict+zstd 19": 4127550,
+   "parquet split+zstd 19": 2887196
+  },
+  "episode": {
+   "raw": 5876340,
+   "mlcodec.rules": 4251830,
+   "mlcodec.rules ranks only": 5300561,
+   "pcodec 8": 3324689,
+   "pcodec 12": 3304061,
+   "fpzip": 3487076,
+   "blosc2 shuffle+zstd9": 3285073,
+   "blosc2 bitshuffle+zstd9": 3751481,
+   "zstd 3": 3700951,
+   "zstd 19": 3496767,
+   "split+zstd 19": 3245095,
+   "delta+split+zstd 19": 3280286,
+   "parquet dict+zstd 19": 7458642,
+   "parquet split+zstd 19": 5631703
+  }
+ },
+ "payloads": {
+  "recording": 2,
+  "episode": 1000
+ }
+}

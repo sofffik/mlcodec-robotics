@@ -1,0 +1,38 @@
+{
+ "name": "berkeley_autolab_ur5",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/berkeley_autolab_ur5",
+ "revision": "c4e26a697fc4c04776b0558f83e563d14be0109f",
+ "channels": 15,
+ "rows": 97939,
+ "episodes": 1000,
+ "raw": 5876340,
+ "prototype": {
+  "fast": {
+   "bytes": 3211825,
+   "profile": "general",
+   "encode_s": 56.5,
+   "decode_MBps": 44.7
+  },
+  "compact": {
+   "bytes": 3211825,
+   "profile": "general",
+   "encode_s": 83.1,
+   "decode_MBps": 28.5
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 2171899,
+  "encode_MBps": 1.5,
+  "decode_MBps": 62.6
+ },
+ "ours": {
+  "bytes": 1767538,
+  "model": 7502,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 27.0
+ }
+}

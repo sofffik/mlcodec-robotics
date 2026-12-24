@@ -1,0 +1,37 @@
+First run: keys and values of svla_so101 frames computed in float32 on a CPU; exact sizes after rounding to bfloat16. One batch of 8, means from 24 other frames.
+layers 16 k (8, 138, 5, 64) {'torch.float32'} MB a frame 2.826 step s 4.3
+LeRobot's own pass (rounding): loss +0.000 %  gradient off by 0.00 %
+calibrated 78 s
+bf16 (rounded here): False  zstd 12.54 bits, split bytes 11.23 bits of 16
+exact, best table for each channel (estimate): 9.96 bits
+step 0.1 sd, entropy, minus mean of channel            5.35 bits  0.945 MB a frame  loss  +0.138 %  gradient norm  +0.227 %  off by   1.66 %
+step 0.5 sd, entropy, minus mean of channel            3.04 bits  0.537 MB a frame  loss  -1.802 %  gradient norm  -6.335 %  off by  13.50 %
+step 1.0 sd, entropy, minus mean of channel            2.09 bits  0.368 MB a frame  loss  +9.655 %  gradient norm +10.420 %  off by  49.29 %
+step 0.1 sd, entropy, minus mean of channel and place   5.29 bits  0.935 MB a frame  loss  -0.093 %  gradient norm  -0.026 %  off by   0.87 %
+step 0.5 sd, entropy, minus mean of channel and place   3.00 bits  0.529 MB a frame  loss  +0.113 %  gradient norm  -0.430 %  off by   3.34 %
+step 1.0 sd, entropy, minus mean of channel and place   2.05 bits  0.362 MB a frame  loss  -0.390 %  gradient norm  -1.808 %  off by  11.08 %
+8-bit words, step 0.06 sd, minus mean of place         8.00 bits  1.413 MB a frame  loss  -0.052 %  gradient norm  -0.049 %  off by   0.40 %
+4-bit words, step 0.4 sd, minus mean of place          4.00 bits  0.707 MB a frame  loss  -0.358 %  gradient norm  -0.196 %  off by   7.74 %
+2-bit words, step 1.2 sd, minus mean of place          2.00 bits  0.353 MB a frame  loss  -1.274 %  gradient norm  -2.013 %  off by  15.07 %
+DONE 100 s
+
+Second run: two batches of 8, words of fixed size
+layers 16 k (8, 138, 5, 64) {'torch.float32'} MB a frame 2.826 step s 5.3
+LeRobot's own pass (rounding): loss +0.000 %  gradient off by 0.00 %
+calibrated 77 s
+tokens 138 of text 10
+bfloat16, as LeRobot computes them                       16.00 bits  2.826 MB a frame  loss +0.004 -0.037 %  gradient off by  0.16  0.30 %  its norm  -0.01  -0.08 %
+8-bit words, step 0.06 sd                                 8.00 bits  1.413 MB a frame  loss -0.052 -0.039 %  gradient off by  0.40  0.71 %  its norm  -0.05  +0.11 %
+6-bit words, step 0.12 sd                                 6.00 bits  1.060 MB a frame  loss +0.068 -0.040 %  gradient off by  4.53  2.18 %  its norm  +0.28  -0.12 %
+5-bit words, step 0.25 sd                                 5.00 bits  0.883 MB a frame  loss +0.557 -0.356 %  gradient off by  4.97  3.43 %  its norm  +1.09  -0.17 %
+4-bit words, step 0.5 sd                                  4.00 bits  0.707 MB a frame  loss +0.010 -1.791 %  gradient off by  5.52  6.88 %  its norm  -0.55  -2.05 %
+4-bit words, step 0.6 sd                                  4.00 bits  0.707 MB a frame  loss -0.417 -1.042 %  gradient off by  4.35  5.27 %  its norm  +0.04  -0.18 %
+4-bit words, step 0.75 sd                                 4.00 bits  0.707 MB a frame  loss +0.649 +0.142 %  gradient off by  4.62  7.67 %  its norm  +1.37  +0.14 %
+3-bit words, step 0.8 sd                                  3.00 bits  0.530 MB a frame  loss +0.043 +1.266 %  gradient off by 10.44  8.71 %  its norm  +2.02  +1.92 %
+4-bit words, step 0.6 sd, text in 8 bits                  4.29 bits  0.758 MB a frame  loss -0.558 -0.262 %  gradient off by  3.74  3.07 %  its norm  -0.38  +0.29 %
+3-bit words, step 0.9 sd, text in 8 bits                  3.36 bits  0.594 MB a frame  loss -0.214 +0.109 %  gradient off by  7.65  9.18 %  its norm  +0.55  -0.17 %
+entropy coded (estimate), step 0.5 sd                     2.97 bits  0.524 MB a frame  loss +0.113 -1.767 %  gradient off by  3.34  6.21 %  its norm  -0.43  -1.95 %
+entropy coded (estimate), step 0.75 sd                    2.41 bits  0.425 MB a frame  loss +0.544 +0.113 %  gradient off by  4.59  7.72 %  its norm  +1.29  +0.07 %
+rotated by principal axes, entropy (estimate), step 0.5   2.37 bits  0.418 MB a frame  loss -0.480 -0.160 %  gradient off by  3.47  4.30 %  its norm  -1.39  -0.25 %
+rotated by principal axes, entropy (estimate), step 0.75  1.84 bits  0.325 MB a frame  loss +0.407 -0.241 %  gradient off by  5.25  5.94 %  its norm  +0.16  +1.02 %
+DONE 165 s

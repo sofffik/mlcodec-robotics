@@ -1,0 +1,72 @@
+{
+ "info": {
+  "shipped_bytes": 382347,
+  "shipped_how": [
+   "SNAPPY:PLAIN/RLE/RLE_DICTIONARY"
+  ],
+  "file_bytes": 674393,
+  "name": "pusht",
+  "fields": [
+   "action",
+   "observation.state"
+  ],
+  "shapes": [
+   [
+    25650,
+    2
+   ],
+   [
+    25650,
+    2
+   ]
+  ],
+  "dtypes": [
+   "float32",
+   "float32"
+  ],
+  "raw_bytes": 410400,
+  "rows": 25650,
+  "rows_in_files": 25650,
+  "episodes": 206,
+  "files": 1,
+  "sha256_of_file_digests": "35502dfe9b69bd2136d7a1e501971200888f79d6dc8a8cde83a1a07e0a3a5a06"
+ },
+ "size": {
+  "recording": {
+   "raw": 410400,
+   "mlcodec.rules": 151230,
+   "mlcodec.rules ranks only": 151585,
+   "pcodec 8": 154069,
+   "pcodec 12": 153826,
+   "fpzip": 258947,
+   "blosc2 shuffle+zstd9": 190092,
+   "blosc2 bitshuffle+zstd9": 191257,
+   "zstd 3": 246088,
+   "zstd 19": 233788,
+   "split+zstd 19": 190111,
+   "delta+split+zstd 19": 168553,
+   "parquet dict+zstd 19": 331327,
+   "parquet split+zstd 19": 199140
+  },
+  "episode": {
+   "raw": 410400,
+   "mlcodec.rules": 292033,
+   "mlcodec.rules ranks only": 352974,
+   "pcodec 8": 193822,
+   "pcodec 12": 193760,
+   "fpzip": 279570,
+   "blosc2 shuffle+zstd9": 225954,
+   "blosc2 bitshuffle+zstd9": 225295,
+   "zstd 3": 292732,
+   "zstd 19": 258705,
+   "split+zstd 19": 217696,
+   "delta+split+zstd 19": 207767,
+   "parquet dict+zstd 19": 511249,
+   "parquet split+zstd 19": 350754
+  }
+ },
+ "payloads": {
+  "recording": 2,
+  "episode": 206
+ }
+}

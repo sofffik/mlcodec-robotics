@@ -1,0 +1,38 @@
+{
+ "name": "dlr_sara_pour",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/dlr_sara_pour",
+ "revision": "4246fa6111ab2682b1c39f44b045faec9ad41de7",
+ "channels": 13,
+ "rows": 12971,
+ "episodes": 100,
+ "raw": 674492,
+ "prototype": {
+  "fast": {
+   "bytes": 489331,
+   "profile": "general",
+   "encode_s": 3.9,
+   "decode_MBps": 13.6
+  },
+  "compact": {
+   "bytes": 489331,
+   "profile": "general",
+   "encode_s": 3.1,
+   "decode_MBps": 20.5
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 457377,
+  "encode_MBps": 1.9,
+  "decode_MBps": 49.5
+ },
+ "ours": {
+  "bytes": 424954,
+  "model": 4405,
+  "repeats": 0,
+  "order": "action, state",
+  "given": "state, action",
+  "all_s": 10.6
+ }
+}

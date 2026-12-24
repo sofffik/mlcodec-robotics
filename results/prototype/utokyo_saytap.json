@@ -1,0 +1,38 @@
+{
+ "name": "utokyo_saytap",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/utokyo_saytap",
+ "revision": "2792c13d3f049e8642d03f7597001a44ac392107",
+ "channels": 42,
+ "rows": 22937,
+ "episodes": 20,
+ "raw": 3853416,
+ "prototype": {
+  "fast": {
+   "bytes": 2421771,
+   "profile": "general",
+   "encode_s": 9.5,
+   "decode_MBps": 31.9
+  },
+  "compact": {
+   "bytes": 2421771,
+   "profile": "general",
+   "encode_s": 11.8,
+   "decode_MBps": 32.5
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 2339984,
+  "encode_MBps": 5.9,
+  "decode_MBps": 541.0
+ },
+ "ours": {
+  "bytes": 2245814,
+  "model": 61875,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 22.2
+ }
+}

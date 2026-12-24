@@ -1,0 +1,17 @@
+NVIDIA L4, Xeon 2.2 GHz with 12 logical CPUs, 23 Dec 2026, LeRobot 0.7.1, benchmarks/train_smolvla.sh, batch 64, 2 cameras, lerobot/svla_so101_pickplace
+11939 ['observation.images.up', 'observation.images.side']
+11939 rows x 2 cameras x 64 tokens x 960: 2.93 GB
+features took 232 s
+2799	/content/p/mrob/features
+== plain, 250 s with start
+step:20 loss:0.501 data_s:5.100 updt_s:2.056 mem_gb:14.38 
+step:40 loss:0.326 data_s:0.011 updt_s:1.935 mem_gb:14.40 
+step:60 loss:0.290 data_s:0.011 updt_s:1.965 mem_gb:14.40
+== pass, 225 s with start
+step:20 loss:0.501 data_s:5.102 updt_s:1.718 mem_gb:6.88 
+step:40 loss:0.326 data_s:0.011 updt_s:1.508 mem_gb:6.90 
+step:60 loss:0.290 data_s:0.011 updt_s:1.520 mem_gb:6.90
+== features, 160 s with start
+step:20 loss:0.501 data_s:4.934 updt_s:0.638 mem_gb:6.09 
+step:40 loss:0.326 data_s:0.003 updt_s:0.516 mem_gb:6.11 
+step:60 loss:0.290 data_s:0.003 updt_s:0.517 mem_gb:6.11

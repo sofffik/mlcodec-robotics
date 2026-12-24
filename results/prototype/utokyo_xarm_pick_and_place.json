@@ -1,0 +1,38 @@
+{
+ "name": "utokyo_xarm_pick_and_place",
+ "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+ "group": "development",
+ "repo": "lerobot/utokyo_xarm_pick_and_place",
+ "revision": "da56c23e1b6d32c101c300b85dc54288b53ea63c",
+ "channels": 15,
+ "rows": 7490,
+ "episodes": 102,
+ "raw": 449400,
+ "prototype": {
+  "fast": {
+   "bytes": 230032,
+   "profile": "general",
+   "encode_s": 5.3,
+   "decode_MBps": 22.1
+  },
+  "compact": {
+   "bytes": 230032,
+   "profile": "general",
+   "encode_s": 4.4,
+   "decode_MBps": 16.9
+  }
+ },
+ "pcodec_shared": {
+  "bytes": 200200,
+  "encode_MBps": 3.1,
+  "decode_MBps": 62.8
+ },
+ "ours": {
+  "bytes": 181762,
+  "model": 3325,
+  "repeats": 0,
+  "order": "state, action",
+  "given": "state, action",
+  "all_s": 5.6
+ }
+}

@@ -1,0 +1,2 @@
+include LICENSE.md COMMERCIAL.md README.md CHANGELOG.md CITATION.cff
+recursive-include csrc *.c *.h
