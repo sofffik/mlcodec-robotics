@@ -1,0 +1,19 @@
+float32 readings in a changed unit that version 0.1.0 missed, 28 December 2026. File sizes in bytes; every file was read back and compared bit for bit.
+"before": 0.1.0 (84fc6ca); "after": the search passes over missing values, picks the power of two that fits the smallest reading, and sets a few readings of another origin aside.
+
+GrandTour, the streams of results/shared/grandtour.json in which one reading in a thousand hid the constant (its smallest values lie at the end of the range of float32), each written on its own, Colab, 2 CPUs:
+f40   before 128166  after 58556
+f60   before 123067  after 53754
+f220  before 127822  after 58136
+f260  before 125388  after 55950
+all channels of float64: 585 hold float32 numbers as they are, 42 in a changed unit (38 before), 1 looks like it but is not worth it, 63 neither
+0.1.0 reads f40 as written after.
+
+LeRobot sets with float64 columns, up to three files and 200,000 rows of each, float64 columns except the time:
+mncai/G1_Dex3_Trash_LocoManipulation                  before 1099936  after 1067465  (2 of 180 channels: 89 and 26 of 4683 readings differ from float32 numbers in the last places)
+zhiyundeng/AirLock-WACV2026                           before 1403979  after 1403979
+ember-lab-berkeley/robocasa365-target-composite-seen  before 8910844  after 8910844
+Of 303 channels in 10 such sets (3 more could not be read), 4 have a few readings that hide the rule, all in these three sets.
+robomimic_can: 9489853 before and after.
+
+The sizes of the LeRobot sets and of robomimic_can were taken before the power of two was added to the search.

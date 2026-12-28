@@ -27,7 +27,7 @@ import zlib
 
 import numpy as np
 
-from . import codec, orders, repeats
+from . import codec, orders, repeats, units
 
 MAGIC = b"MROBOT03"
 MAGIC_NEW = b"MROBOT04"
@@ -64,6 +64,31 @@ def _as_coded(a):
     return a.astype(_CODED[a.dtype.name], copy=False)
 
 
+def _set_aside(channels, edges, wide):
+    """readings that keep a channel from being coded as float32 times a unit. ({channel: (their values, their pieces in every block)}, the channels without them)"""
+    where, clean = {}, list(channels)
+    for c, x in enumerate(channels):
+        bad = units.exceptions(x) if x.dtype == np.float64 and not wide[c] else None
+        if bad is None:
+            continue
+        block = np.searchsorted(edges, bad, side="right") - 1
+        first = np.flatnonzero(np.r_[True, (np.diff(bad) > 1) | (np.diff(block) > 0)])  # neighbours are one piece
+        pieces: list[list[tuple[int, int, int]]] = [[] for _ in edges[:-1]]
+        for p, n in zip(first.tolist(), np.diff(np.r_[first, len(bad)]).tolist()):
+            pieces[block[p]].append((int(bad[p] - edges[block[p]]), n, p))
+        # a reading of the same block takes the place, the one before if there is one: it costs almost nothing and fits the unit
+        row = np.arange(len(x))
+        good = np.ones(len(x), bool)
+        good[bad] = False
+        before = np.maximum.accumulate(np.where(good, row, -1))[bad]
+        after = np.minimum.accumulate(np.where(good, row, len(x))[::-1])[::-1][bad]
+        y = x.copy()
+        y[bad] = x[np.where((before >= edges[block]) | (after == len(x)), before, after)]
+        if units.find(y) is not None:
+            where[c], clean[c] = (x[bad], pieces), y
+    return where, clean
+
+
 def _code(columns, edges):
     """`columns`: list of lists of channels. (order of the columns in the file, model, repeats, blocks, CRC of each block, needs the new magic)"""
 
@@ -74,7 +99,7 @@ def _code(columns, edges):
             model = codec.train(xs, edges, cross=False)
         cut = [[c[lo:hi] for c in xs] for lo, hi in zip(edges[:-1], edges[1:])]
         head, blocks = model.tobytes(), [model.encode(b) for b in cut]
-        return len(head) + sum(map(len, blocks)), head, blocks, cut, any(c.wide not in (0, 1) for c in model.ch)
+        return len(head) + sum(map(len, blocks)), head, blocks, cut, [c.wide for c in model.ch]
 
     edges = np.asarray(edges, np.int64)
     order = list(range(len(columns)))
@@ -85,14 +110,28 @@ def _code(columns, edges):
         r = one(flat(other))
         if r[0] < best[0]:
             best, order = r, other
-    extra = b""
-    found = repeats.find(flat(order), edges)
-    if found:  # only where they save 1 % or more
-        more = found.tobytes()
-        r = one(found.fill(flat(order), edges))
+    extra, channels = b"", flat(order)
+    aside, clean = _set_aside(channels, edges, best[4])
+    found = repeats.find(channels, edges)
+    # both go into the same table of the file, and each only where it saves 1 % or more
+    if 4 * sum(len(np.unique(clean[c])) for c in aside) < 0.01 * best[0]:
+        aside = {}  # float32 instead of float64 saves four bytes for each different value at most, so do not even try
+    if aside:
+        more = repeats.Repeats(aside).tobytes()
+        r = one(clean)
         if r[0] + len(more) < 0.99 * best[0]:
+            best, extra, channels = r, more, clean
+        else:
+            aside = {}
+    if found:
+        found.where = {c: q for c, q in found.where.items() if c not in aside}
+    if found and found.where:
+        more = repeats.Repeats(aside | found.where).tobytes()
+        r = one(found.fill(channels, edges))
+        if r[0] + len(more) < 0.99 * (best[0] + len(extra)):
             best, extra = r, more
-    _, head, blocks, cut, unit = best
+    _, head, blocks, cut, wide = best
+    unit = any(w not in (0, 1) for w in wide)
     return order, head, extra, blocks, [_crc(b) for b in cut], unit or bool(extra) or order != sorted(order)
 
 

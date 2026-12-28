@@ -65,7 +65,9 @@ the step is found from the data; or the bits of the float as an ordered integer.
 
 **Changed units.** A reading that was a float32 number and was then multiplied by a constant in double precision fills all 64 bits, and half of them look like noise. The drives of the ANYmal robot
 in GrandTour report revolutions a minute; the recording holds radians a second, exactly float32(x) · 2π/60. The constant is not looked up: a float32 number is an integer below 2^24 times a power of two, so the
-ratio of two readings is a ratio of two such integers, and a continued fraction finds them from the double. All other readings then narrow the constant down to one double, and every value is checked bit for bit.
+ratio of two readings is a ratio of two such integers, and a continued fraction finds them from the double. All other readings then narrow the constant down to one double, up to its sign and a power of two, which the float32 number takes over; every value is checked bit for bit. The power is chosen so that the smallest reading stays inside the range of float32.
+Missing values (NaN) and infinities fit every constant and are passed over in the search. A few readings of another origin, up to one in ten, such as a gap filled with a number or values rounded in another way, would hide the constant: they are kept as they are in the table of the
+repeated paths (next paragraph), and a neighbour takes their place in the coded channel. To find the constant then, small samples of the channel are tried until one holds no such reading. Used only where the file shrinks by 1 % or more.
 
 **Repeated paths.** A simulator that starts from the same state computes the same numbers. Stretches of six rows or more that come back bit for bit in a later episode are kept once in the shared part, and an episode
 names the pieces it takes from there. Used only where the file shrinks by 1 % or more.

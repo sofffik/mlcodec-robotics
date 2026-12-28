@@ -33,17 +33,76 @@ def _integer(a, b):
 
 
 def _mantissa(x):
-    return np.frexp(x)[0] * 2
+    with np.errstate(invalid="ignore"):  # a signalling missing value
+        return np.frexp(x)[0] * 2
+
+
+def _values(x):
+    """what tells something about the constant. Powers of two change nothing: 1 <= y < 2. A missing value fits every constant."""
+    return np.unique(_mantissa(np.abs(x[np.isfinite(x) & (x != 0)])))
 
 
 def find(x):
     """c such that every value of the float64 array x is a float32 number times c, or None"""
-    if not np.isfinite(x).all():
-        return None
-    y = np.unique(_mantissa(np.abs(x[x != 0])))  # powers of two change nothing: 1 <= y < 2
+    y = _values(x)
     if len(y) < 64:
         return None
     s = y[np.linspace(0, len(y) - 1, PARTNERS).astype(int)].tolist()
+    c = _factor(s, y)
+    if c is not None:
+        for d in (c, _lifted(x, c)):
+            if _matches(x, d).all():
+                return d
+    return None
+
+
+def _lifted(x, c):
+    """c times the power of two with which the smallest reading is not too small for a float32 number of full precision
+
+    c is known up to a power of two. Where 32-bit numbers ran down to the end of their range, as a filter does that comes to rest, the
+    wrong power pushes them out of it.
+    """
+    low = np.min(np.abs(x[np.isfinite(x) & (x != 0)]))
+    return math.ldexp(c, min(0, math.frexp(low / c)[1] - 1 + 126))
+
+
+def _matches(x, c):
+    """which values of x come back bit for bit from a float32 number times c"""
+    with np.errstate(all="ignore"):
+        return ((x / c).astype(np.float32).astype(np.float64) * c).view(np.uint64) == x.view(np.uint64)
+
+
+def exceptions(x):
+    """rows of the few readings that keep `find` from a constant which all the others share, or None
+
+    Gaps filled with a number, one value changed by hand, a missing value with a mark of its own. Small samples are tried until one holds
+    no exception; a constant that is overlooked costs size, never a value, because the caller keeps these rows as they are.
+    """
+    if len(x) < 256:
+        return None
+    rng = np.random.default_rng(0)
+    some = x if len(x) <= 4096 else x[rng.choice(len(x), 4096, replace=False)]
+    y = _values(some)
+    if len(y) < 64:
+        return None
+    for _ in range(48):  # with one exception in ten, one sample in twelve has none
+        s = np.sort(rng.choice(y, PARTNERS, replace=False))
+        c = _factor(s.tolist(), s)
+        if c is None:
+            continue
+        near = c + np.arange(-4, 5) * np.spacing(c)  # so few values leave the last bits of c open
+        c = float(near[np.argmax([np.count_nonzero(_matches(some, d)) for d in near])])
+        fit = x[_matches(_mantissa(x), c)]
+        if 2 * len(fit) < len(x):
+            continue
+        bad = min((np.flatnonzero(~_matches(x, d)) for d in (c, _lifted(fit, c))), key=len)
+        if 0 < len(bad) <= len(x) // 10:
+            return bad
+    return None
+
+
+def _factor(s, y):
+    """c such that all of y are float32 numbers times c, found from the ratios of a few of them, s; or None"""
     n = 1
     for b in s[1:]:
         k = _integer(s[0], b)
