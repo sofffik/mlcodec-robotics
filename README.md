@@ -36,7 +36,7 @@ Raw output, commands, hardware and the rivals' settings: [benchmarks/README.md](
 
 Python 3.12 or later. One command installs everything, including LeRobot and PyTorch (about 6 GB in an empty environment on Linux). No compiler is needed:
 
-    pip install git+https://github.com/sofffik/mlcodec-robotics
+    pip install mlcodec-robotics
 
 Get a public dataset (86 MB), compress it, and train ACT on the result, here for 100 steps:
 

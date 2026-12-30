@@ -1,6 +1,7 @@
 """Builds the C libraries of the package; everything else is in pyproject.toml. They are loaded through ctypes, not imported."""
 
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -27,6 +28,22 @@ FLAGS = {
     "mlcodec_robotics._mlcodec._lib.fdli": ["-O3", HIDDEN, *THREADS],
     "mlcodec_robotics._mlcodec._lib.fdlr": ["-O2", EXACT, "-fno-fast-math", HIDDEN, *THREADS],
 }
+
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def pypi_readme():
+    """README.md for the PyPI page. PyPI does not resolve relative links, so point them at the files of this version."""
+    with open(os.path.join(HERE, 'mlcodec_robotics', '__init__.py'), encoding='utf-8') as f:
+        version = re.search(r'^__version__ = [\'"]([^\'"]+)', f.read(), re.M).group(1)
+    with open(os.path.join(HERE, 'README.md'), encoding='utf-8') as f:
+        text = f.read()
+    page = 'https://github.com/sofffik/mlcodec-robotics/blob/v%s/' % version
+    raw = 'https://raw.githubusercontent.com/sofffik/mlcodec-robotics/v%s/' % version
+    text = re.sub(r'(src=|srcset=)"(?!https?:)', lambda m: m.group(1) + '"' + raw, text)
+    text = re.sub(r'(!\[[^\]]*\]\()(?!https?:|#)', lambda m: m.group(1) + raw, text)
+    return re.sub(r'(\]\(|href=")(?!https?:|mailto:|#)', lambda m: m.group(1) + page, text)
 
 
 class BuildExt(build_ext):
@@ -57,6 +74,7 @@ class BuildExt(build_ext):
                     "-m",
                     "ziglang",
                     "cc",
+                    "-mcpu=baseline",  # not the processor of the building machine
                     *flags,
                     *shared,
                     "-o",
@@ -70,6 +88,8 @@ class BuildExt(build_ext):
 
 
 setup(
+    long_description=pypi_readme(),
+    long_description_content_type="text/markdown",
     ext_modules=[
         Extension(
             "mlcodec_robotics._rbt", ["csrc/rbt.c"], depends=["csrc/rbt_many.h"], define_macros=[("RBT_PYMODULE", "1")]

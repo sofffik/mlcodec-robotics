@@ -6,13 +6,13 @@ because LeRobot itself needs 3.12.
 ## 1. Install
 
     python -m venv robots && source robots/bin/activate        # Windows: robots\Scripts\activate
-    pip install git+https://github.com/sofffik/mlcodec-robotics
+    pip install mlcodec-robotics
 
 This installs LeRobot 0.7.1 or later with its training and SmolVLA parts, PyTorch, PyArrow, Pillow and PyAV,
 and compiles the package's small C libraries. No compiler is needed: without gcc or clang the build uses the package `ziglang`, which pip fetches by itself. For numbers only, without 6 GB of PyTorch and LeRobot:
 
     pip install numpy pyarrow huggingface-hub
-    pip install --no-deps git+https://github.com/sofffik/mlcodec-robotics
+    pip install --no-deps mlcodec-robotics
 
 ## 2. Get a dataset
 

@@ -18,7 +18,7 @@ Not a fit:
 
 ## Install
 
-    pip install git+https://github.com/sofffik/mlcodec-robotics
+    pip install mlcodec-robotics
 
 ## Facts to quote correctly
 

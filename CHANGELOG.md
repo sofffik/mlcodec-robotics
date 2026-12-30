@@ -2,7 +2,17 @@
 
 The versions follow [semantic versioning](https://semver.org). File formats are not frozen before 1.0.
 
-## Unreleased
+## 0.1.1 - 2026-12-30
+
+### Fixed
+
+- A library built with Zig, as always on Windows, used every instruction of the processor that built it and could stop with an illegal instruction on
+  another computer.
+- The video decoder did not load when built with GCC 10 or older.
+
+### Added
+
+- Published on PyPI: `pip install mlcodec-robotics`.
 
 ### Changed
 - float32 readings in a changed unit are recognised in float64 columns that also hold missing values, very small readings or a few of another origin; before, one such reading was enough to miss them. Four streams of GrandTour take less than half the space (`results/units_hidden.txt`), most datasets do not change. The file format is the same: version 0.1.0 reads the new files.

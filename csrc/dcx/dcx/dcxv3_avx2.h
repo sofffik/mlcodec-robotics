@@ -127,7 +127,7 @@ DCX_INLINE void N(dcxv3x_step)(const int EDGE, const int PERM, Dcxv3St *s, int t
         else { nb = _mm256_i32gather_epi32((const int *)dcxv3_snb, sy, 4); bs = _mm256_i32gather_epi32((const int *)dcxv3_sbase, sy, 4); }
         if (EDGE) { rn = _mm256_and_si256(rn, on); nb = _mm256_and_si256(nb, on); }
         rm = _mm256_movemask_ps(_mm256_castsi256_ps(rn));
-        wv = _mm256_permutevar8x32_epi32(_mm256_cvtepu16_epi32(_mm_loadu_si128((const __m128i *)(const void *)(w3 + 2 * (size_t)(uint32_t)_mm256_cvtsi256_si32(s->OFF)))),
+        wv = _mm256_permutevar8x32_epi32(_mm256_cvtepu16_epi32(_mm_loadu_si128((const __m128i *)(const void *)(w3 + 2 * (size_t)(uint32_t)_mm_cvtsi128_si32(_mm256_castsi256_si128(s->OFF))))),
                                          _mm256_loadu_si256((const __m256i *)(const void *)pfx[rm]));
         rp = s->P;
         word = _mm256_i32gather_epi32((const int *)(const void *)r3, _mm256_srli_epi32(rp, 3), 1);
@@ -183,7 +183,7 @@ static inline void N(dcxv3x_init)(N(Dcxv3Job) *J)
 static inline int N(dcxv3x_check)(const N(Dcxv3Job) *J)
 {
     uint32_t p[DCXV3_KL]; int k;
-    if ((uint32_t)_mm256_cvtsi256_si32(J->s.OFF) > J->sp->nwords) return -1;
+    if ((uint32_t)_mm_cvtsi128_si32(_mm256_castsi256_si128(J->s.OFF)) > J->sp->nwords) return -1;
     _mm256_storeu_si256((__m256i *)(void *)p, J->s.P);
     for (k = 0; k < DCXV3_KL; k++) if (p[k] > J->sp->rend[k]) return -1;
     return 0;
