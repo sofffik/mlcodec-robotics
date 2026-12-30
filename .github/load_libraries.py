@@ -1,5 +1,6 @@
 """Load every native library of an installed package without importing the package (its dependencies are not installed).
 Usage, from outside the checkout: python load_libraries.py MODULE"""
+
 import ctypes
 import importlib.util
 import pathlib
