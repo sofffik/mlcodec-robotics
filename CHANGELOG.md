@@ -12,7 +12,7 @@ The versions follow [semantic versioning](https://semver.org). File formats are 
 
 ### Added
 
-- Published on PyPI: `pip install mlcodec-robotics`.
+- Prepared for PyPI.
 
 ### Changed
 - float32 readings in a changed unit are recognised in float64 columns that also hold missing values, very small readings or a few of another origin; before, one such reading was enough to miss them. Four streams of GrandTour take less than half the space (`results/units_hidden.txt`), most datasets do not change. The file format is the same: version 0.1.0 reads the new files.

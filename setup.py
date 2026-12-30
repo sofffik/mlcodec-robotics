@@ -39,6 +39,8 @@ def pypi_readme():
         version = re.search(r'^__version__ = [\'"]([^\'"]+)', f.read(), re.M).group(1)
     with open(os.path.join(HERE, 'README.md'), encoding='utf-8') as f:
         text = f.read()
+    text = re.sub(r' @ git\+https://github\.com/sofffik/mlcodec-robotics', '', text)     # on PyPI the package is installed by name
+    text = re.sub(r'"?git\+https://github\.com/sofffik/mlcodec-robotics"?', 'mlcodec-robotics', text)
     page = 'https://github.com/sofffik/mlcodec-robotics/blob/v%s/' % version
     raw = 'https://raw.githubusercontent.com/sofffik/mlcodec-robotics/v%s/' % version
     text = re.sub(r'(src=|srcset=)"(?!https?:)', lambda m: m.group(1) + '"' + raw, text)
