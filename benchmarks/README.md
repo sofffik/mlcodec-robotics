@@ -11,6 +11,7 @@ What was measured, on what, and how to repeat it. Every table comes from a file 
 | Table | Script | Raw results |
 |---|---|---|
 | [SmolVLA training](#smolvla-training) | `train_smolvla.sh`, `step_smolvla/variants.py` | `results/smolvla` |
+| [Success in the simulator](#success-in-the-simulator) | `libero` | `results/libero` |
 | [Size of the numbers](#size-of-the-numbers) | `bench_shared.py`, `tables.py` | `results/shared`, `results/rival_sizes` |
 | [Against GPU codecs](#against-gpu-codecs) | `bench_gpu.py` (mlcodec) | `results/gpu` |
 | [Speed of reading](#speed-of-reading) | `bench_load.py`, `bench_lerobot.py`, `train_twice.sh` | `results/speed_load.txt`, `results/lerobot` |
@@ -30,7 +31,7 @@ same seed; NVIDIA L4, Xeon 2.2 GHz with 12 logical CPUs, 23 December 2026 (`resu
 | LeRobot (`train --plain`) | 1.91 | 1.0x | 14.4 GB | 0.410 / 0.257 / 0.217 / 0.209 |
 | frozen part without gradients (`train`) | 1.32 | 1.4x | 6.2 GB | 0.410 / 0.257 / 0.217 / 0.209 |
 | stored features (`features`, then `train`) | 0.35 | 5.5x | 5.4 GB | 0.410 / 0.257 / 0.217 / 0.209 |
-| stored keys (`keys`, then `train`), second run; policy quality not tested | 0.23 | 8.3x | 5.9 GB | 0.410 / 0.257 / 0.217 / 0.209 |
+| stored keys (`keys`, then `train`), second run | 0.23 | 8.3x | 5.9 GB | 0.410 / 0.257 / 0.217 / 0.209 |
 
 The time that training waited for data was 0.05 s a step or less in all of them, not counting the start of the program. The keys were measured a day later on the same kind of machine (`results/smolvla/keys_l4.txt`), without LeRobot's own way but with features, which took 0.34 s there. Preparation, once: 220 s and 2.93 GB of disk for the features, 109 s more and 4.4 GB for the keys; the dataset has 86 MB. The
 features paid off after about 141 steps, the keys against the features only after about 965. With 1 bit instead of 2 the step took 0.23 s as well. The first version of `keys`, with 8 and 4 bits and no rotation, took 0.25 and 0.23 s and 16.9 and 9.0 GB (`training_l4.txt`). An earlier version took 0.52 s with features, in a run of 60 steps (`training_l4_first.txt`).
@@ -46,9 +47,26 @@ keys and values of that batch kept in the memory of the card, a bound for what s
 
 With three cameras and batch 32 only an earlier prototype was timed: 5.3 times faster with features on an L4 (`step_and_training_l4.txt`).
 
-The T4 has no bfloat16 of its own, so its large gain says more about the T4 than about this package. Not measured: other datasets, the success of the trained policy, long runs. The keys are rounded, so for them this matters most: the policy is trained on rounded keys but later runs on its own exact ones, and equal losses over 200 steps do not test that.
+The T4 has no bfloat16 of its own, so its large gain says more about the T4 than about this package. The keys are rounded: the policy is trained on rounded keys but later runs on its own exact ones, and equal losses do not test that. The next section does.
 
 To repeat: `bash benchmarks/train_smolvla.sh PACKED STEPS BATCH WORKERS [CAMERA1 CAMERA2]` after `pack`, `features` and `keys`; the error of the gradient: `python benchmarks/step_smolvla/keys_error.py PACKED KEYS_FOLDER...`.
+
+## Success in the simulator
+
+SmolVLA from `lerobot/smolvla_base`, trained for 10,000 steps at batch 32 on the ten LIBERO-Object tasks (454 episodes, 66,984 frames, 2 cameras), then LeRobot's own evaluation: 50 episodes of each task, the same 500 starting scenes for every policy. NVIDIA L4, 30 December 2026 to
+1 January 2027 (`results/libero`). Rule and forecast were written before the first run ([PREDICTIONS](../docs/PREDICTIONS.md)); commands: [libero](libero).
+
+| Training | Success, seed 7 / 8 | Mean | Difference, 95 % interval | Verdict | Seconds a step | GPU memory | Training with start |
+|---|---:|---:|---:|---|---:|---:|---:|
+| LeRobot (`train --plain`) | 92.2 / 88.8 % | 90.5 % | | | 0.92 / 0.97 | 7.7 GB | 157 / 165 min |
+| stored features | 92.4 / 91.0 % | 91.7 % | +1.2 (-6.6 to +9.0) | not worse by more than 10 points | 0.20 / 0.21 | 3.3 GB | 48 / 50 min, on a shared card |
+| stored keys, 2 bits | 94.0 / 90.0 % | 92.0 % | +1.5 (-6.3 to +9.3) | not worse by more than 10 points | 0.20 / 0.19 | 3.7 GB | 36 / 36 min |
+
+**What it does not show.** That a faster way is better: both differences are within chance. Or that it is not worse by more than 5 points: for that two trainings of each way are too few, since two trainings of the same way already differ by 1.4 to 4.0 points. One simulator, one
+set of tasks, no real robot. On the hardest task (number 3) LeRobot's policies succeeded in 46 of 100 episodes, those with features in 56, with keys in 67; on tasks 2 and 5 those with keys were lower, 91 against 97 and 80 against 82.
+
+The printed losses of the three ways differ by 0.001 at most in all 20 reports of each seed. During most of the training with features the card also ran an evaluation, so its time is too long; its seconds a step are from the last 1,500 steps, when the card was free. Preparation, once: 1,127 and 1,178 s and
+16.5 GB of disk for the features, 462 and 468 s more and 23.8 GB for the keys; the dataset has 0.59 GB (the log counts disk space in units of 2^20 bytes). With it, a first training with keys took about 63 minutes instead of 161, 2.5 times faster, and every further one on the same data 4.4 times.
 
 ## Size of the numbers
 

@@ -5,7 +5,7 @@
 
 | Domain | Who needs it | Problem | How to use this | Status | Evidence |
 |---|---|---|---|---|---|
-| Fine-tuning SmolVLA on demonstrations | Labs and makers with SO-100/101 arms and one GPU | A step repeats a frozen vision model in every epoch | `pack`, `features`, `train` | Verified for speed, memory and loss on one dataset; not on a robot | [SmolVLA training](../benchmarks/README.md#smolvla-training) |
+| Fine-tuning SmolVLA on demonstrations | Labs and makers with SO-100/101 arms and one GPU | A step repeats a frozen vision model in every epoch | `pack`, `features`, `train` | Verified for speed and memory on two datasets, and for success in one simulator (not worse by more than 10 points); not on a real robot | [SmolVLA training](../benchmarks/README.md#smolvla-training), [simulator](../benchmarks/README.md#success-in-the-simulator) |
 | Joint, command and force recordings of arms | Teams that keep thousands of episodes | Parquet is large; general compressors miss the links between channels | `pack`, or `write` and `Reader` for your own arrays | Verified on 34 sets | [Size](../benchmarks/README.md#size-of-the-numbers) |
 | Recordings of legged and mobile robots (IMU, odometry) | Field robotics | Long recordings, read in parts | the same | Verified on one set (GrandTour): 36 % smaller than pcodec | [Size](../benchmarks/README.md#size-of-the-numbers) |
 | Datasets with PNG pictures | Simulation and lossless camera data | PNG is large and slow to read | `pack` | Verified on 20 cameras | [Pictures](../benchmarks/README.md#pictures) |

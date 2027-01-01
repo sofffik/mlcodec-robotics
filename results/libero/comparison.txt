@@ -1,0 +1,7 @@
+spread between seeds of the same way: 2.2 points (standard deviation, all ways together)
+
+| Training | Success with each seed, % | Difference | 95 % interval | Verdict |
+|---|---:|---:|---:|---|
+| plain | 92.2 / 88.8 | | | |
+| features | 92.4 / 91.0 | +1.2 | -6.6 to +9.0 | not worse by more than 10 points |
+| keys | 94.0 / 90.0 | +1.5 | -6.3 to +9.3 | not worse by more than 10 points |

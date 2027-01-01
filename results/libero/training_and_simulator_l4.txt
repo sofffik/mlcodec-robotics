@@ -1,0 +1,312 @@
+#### features and keys, seed 7
+NVIDIA L4, 23034 MiB
+12
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+Mem:              52           1          48           0           3          51
+overlay         236G   89M  236G   1% /
+install 77 s
+hf-libero 0.1.6
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+mujoco 3.3.7
+torch 2.15.0
+transformers 5.22.2
+cuda True
+object 454 episodes 66984 frames {'count': {20: 45, 21: 45, 22: 45, 23: 46, 24: 44, 25: 45, 26: 47, 27: 45, 28: 42, 29: 50}, 'mean': {20: 140.0, 21: 154.0, 22: 142.0, 23: 146.0, 24: 156.0, 25: 143.0, 26: 132.0, 27: 158.0, 28: 145.0, 29: 159.0}, 'max': {20: 254, 21: 219, 22: 187, 23: 221, 24: 195, 25: 196, 26: 216, 27: 207, 28: 1
+six frames compared with the source: equal
+in all 590,267,164 -> 587,545,422 bytes; everything was read back and compared
+EGL vendor file written
+0
+10 environments, ms a simulated step of all 84.57403182983398
+Reducing the number of VLM layers to 16 ...
+66984 rows x 2 cameras x 64 tokens x 960: 16.46 GB
+features 1127 s, 15700 MB
+Reducing the number of VLM layers to 16 ...
+66984 rows x 141 places x 10240 numbers in 2 bits on average: 23.68 GB
+rounded: off by 2.7 % of what changes from frame to frame
+keys 462 s, 22714 MB
+== keys seed 7: exit 0, 2183 s with start
+step:500 loss:0.724 data_s:0.158 updt_s:0.278 mem_gb:3.72
+step:1K loss:0.410 data_s:0.002 updt_s:0.238 mem_gb:3.72
+step:2K loss:0.378 data_s:0.002 updt_s:0.232 mem_gb:3.72
+step:2K loss:0.361 data_s:0.002 updt_s:0.195 mem_gb:3.72
+step:2K loss:0.347 data_s:0.003 updt_s:0.193 mem_gb:3.72
+step:3K loss:0.335 data_s:0.002 updt_s:0.195 mem_gb:3.72
+step:4K loss:0.322 data_s:0.002 updt_s:0.201 mem_gb:3.72
+step:4K loss:0.311 data_s:0.002 updt_s:0.195 mem_gb:3.72
+step:4K loss:0.298 data_s:0.003 updt_s:0.187 mem_gb:3.72
+step:5K loss:0.287 data_s:0.002 updt_s:0.193 mem_gb:3.72
+step:6K loss:0.280 data_s:0.002 updt_s:0.192 mem_gb:3.72
+step:6K loss:0.272 data_s:0.002 updt_s:0.193 mem_gb:3.72
+step:6K loss:0.265 data_s:0.003 updt_s:0.192 mem_gb:3.72
+step:7K loss:0.257 data_s:0.002 updt_s:0.186 mem_gb:3.72
+step:8K loss:0.255 data_s:0.002 updt_s:0.188 mem_gb:3.72
+step:8K loss:0.250 data_s:0.002 updt_s:0.188 mem_gb:3.72
+step:8K loss:0.251 data_s:0.003 updt_s:0.187 mem_gb:3.72
+step:9K loss:0.249 data_s:0.002 updt_s:0.181 mem_gb:3.72
+step:10K loss:0.246 data_s:0.002 updt_s:0.183 mem_gb:3.72
+step:10K loss:0.248 data_s:0.002 updt_s:0.183 mem_gb:3.72
+010000
+last
+== features seed 7: exit 0, 2909 s with start
+step:500 loss:0.724 data_s:0.206 updt_s:0.309 mem_gb:3.33
+step:1K loss:0.410 data_s:0.006 updt_s:0.306 mem_gb:3.34
+step:2K loss:0.378 data_s:0.006 updt_s:0.292 mem_gb:3.34
+step:2K loss:0.362 data_s:0.006 updt_s:0.297 mem_gb:3.34
+step:2K loss:0.347 data_s:0.007 updt_s:0.297 mem_gb:3.33
+step:3K loss:0.335 data_s:0.006 updt_s:0.300 mem_gb:3.34
+step:4K loss:0.322 data_s:0.005 updt_s:0.300 mem_gb:3.34
+step:4K loss:0.311 data_s:0.005 updt_s:0.294 mem_gb:3.34
+step:4K loss:0.298 data_s:0.008 updt_s:0.300 mem_gb:3.33
+step:5K loss:0.287 data_s:0.006 updt_s:0.306 mem_gb:3.34
+step:6K loss:0.280 data_s:0.005 updt_s:0.300 mem_gb:3.34
+step:6K loss:0.272 data_s:0.006 updt_s:0.306 mem_gb:3.34
+step:6K loss:0.265 data_s:0.006 updt_s:0.250 mem_gb:3.33
+step:7K loss:0.257 data_s:0.002 updt_s:0.206 mem_gb:3.34
+step:8K loss:0.255 data_s:0.002 updt_s:0.205 mem_gb:3.34
+step:8K loss:0.250 data_s:0.002 updt_s:0.207 mem_gb:3.34
+step:8K loss:0.251 data_s:0.002 updt_s:0.204 mem_gb:3.33
+step:9K loss:0.249 data_s:0.002 updt_s:0.204 mem_gb:3.34
+step:10K loss:0.246 data_s:0.002 updt_s:0.204 mem_gb:3.34
+step:10K loss:0.248 data_s:0.002 updt_s:0.205 mem_gb:3.34
+010000
+last
+== sim keys seed 7: exit 0, 2105 s
+INFO 2026-12-30 23:31:35 bot_eval.py:910 Success rate 94.0% (470/500 episodes, 95% Wilson interval 91.6% to 95.8%)
+keys-7 success 94.0 [91.56389368747801, 95.76516435190538] episodes 500
+   0 11111111111111111111111101111111111111111111101111
+   1 11111111111111111111111111111111111111111111111111
+   2 01111111111101111111111111111110111111111110111111
+   3 11111111111011101111110101110011110111001110110000
+   4 11111111111011111111111101111111111111111111111111
+   5 10111111111111111111111111101111111011011100110111
+   6 11111111111111111111111111111111111111111111111111
+   7 11111111111111111111111111111111111111111111011111
+   8 11111111111111111111111111111111111111111111111111
+   9 11111111111111111111111111111111111111111111111111
+== sim features seed 7: exit 0, 1767 s
+INFO 2026-12-31 00:14:30 bot_eval.py:910 Success rate 92.4% (462/500 episodes, 95% Wilson interval 89.7% to 94.4%)
+features-7 success 92.4 [89.74035863260316, 94.41309729625723] episodes 500
+   0 11111111111111111111111111111111111111111111111111
+   1 11111111111111111111111111111111111111111111111111
+   2 01111111111111111111111111111111111110111111111111
+   3 10100011101001101010010001001101101111110011111001
+   4 11111111111111111111111111111111011111111111111111
+   5 11111111101111111111111111110110010111011111111111
+   6 11111111111111111111111111111111111101111111111111
+   7 11111111111111111111111101111111111111111101111111
+   8 11111111111011111111111111111111111111110111111101
+   9 01111111111111111111111111111111111111111111111111
+#### LeRobot unchanged, seed 7
+NVIDIA L4, 23034 MiB
+12
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+Mem:              52           1          48           0           3          51
+overlay         236G   89M  236G   1% /
+install 71 s
+hf-libero 0.1.6
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+mujoco 3.3.7
+torch 2.15.0
+transformers 5.22.2
+cuda True
+object 454 episodes 66984 frames {'count': {20: 45, 21: 45, 22: 45, 23: 46, 24: 44, 25: 45, 26: 47, 27: 45, 28: 42, 29: 50}, 'mean': {20: 140.0, 21: 154.0, 22: 142.0, 23: 146.0, 24: 156.0, 25: 143.0, 26: 132.0, 27: 158.0, 28: 145.0, 29: 159.0}, 'max': {20: 254, 21: 219, 22: 187, 23: 221, 24: 195, 25: 196, 26: 216, 27: 207, 28: 1
+six frames compared with the source: equal
+in all 590,267,164 -> 587,545,422 bytes; everything was read back and compared
+EGL vendor file written
+0
+EGL does not work, osmesa instead
+10 environments, ms a simulated step of all 471.0758626461029
+== plain seed 7: exit 0, 9399 s with start
+step:500 loss:0.724 data_s:0.157 updt_s:0.919 mem_gb:7.67
+step:1K loss:0.410 data_s:0.002 updt_s:0.919 mem_gb:7.67
+step:2K loss:0.378 data_s:0.002 updt_s:0.919 mem_gb:7.67
+step:2K loss:0.361 data_s:0.002 updt_s:0.919 mem_gb:7.67
+step:2K loss:0.347 data_s:0.003 updt_s:0.919 mem_gb:7.66
+step:3K loss:0.335 data_s:0.002 updt_s:0.920 mem_gb:7.67
+step:4K loss:0.322 data_s:0.002 updt_s:0.920 mem_gb:7.67
+step:4K loss:0.311 data_s:0.002 updt_s:0.920 mem_gb:7.67
+step:4K loss:0.298 data_s:0.003 updt_s:0.919 mem_gb:7.66
+step:5K loss:0.287 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:6K loss:0.280 data_s:0.002 updt_s:0.920 mem_gb:7.67
+step:6K loss:0.272 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:6K loss:0.265 data_s:0.003 updt_s:0.920 mem_gb:7.66
+step:7K loss:0.257 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:8K loss:0.255 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:8K loss:0.250 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:8K loss:0.251 data_s:0.003 updt_s:0.920 mem_gb:7.66
+step:9K loss:0.249 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:10K loss:0.246 data_s:0.002 updt_s:0.921 mem_gb:7.67
+step:10K loss:0.248 data_s:0.002 updt_s:0.920 mem_gb:7.67
+010000
+last
+== sim plain seed 7: exit 0, 1702 s
+INFO 2026-12-31 22:40:44 bot_eval.py:910 Success rate 92.2% (461/500 episodes, 95% Wilson interval 89.5% to 94.2%)
+plain-7 success 92.2 [89.51464501266115, 94.24186065238385] episodes 500
+   0 11111111111111111111111111111111111111111111111111
+   1 11111111111111111111111111111111111111111111111111
+   2 11111111111111111111111111111111111111111111111111
+   3 01110110111011101001111110110001000100111000110000
+   4 11111111111111111111101111111111111111111111101111
+   5 11111111101111111101100111110111111110110111111011
+   6 11101111111111111111111111111111111111111111111111
+   7 11111111111111111111111111111111111101111111111111
+   8 11111111111011010111111111111111111111111111111111
+   9 11111111111111111111111111111111111111111101111111
+#### features and keys, seed 8
+NVIDIA L4, 23034 MiB
+12
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+Mem:              52           1          48           0           3          51
+overlay         236G   89M  236G   1% /
+install 73 s
+hf-libero 0.1.6
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+mujoco 3.3.7
+torch 2.15.0
+transformers 5.22.2
+cuda True
+object 454 episodes 66984 frames {'count': {20: 45, 21: 45, 22: 45, 23: 46, 24: 44, 25: 45, 26: 47, 27: 45, 28: 42, 29: 50}, 'mean': {20: 140.0, 21: 154.0, 22: 142.0, 23: 146.0, 24: 156.0, 25: 143.0, 26: 132.0, 27: 158.0, 28: 145.0, 29: 159.0}, 'max': {20: 254, 21: 219, 22: 187, 23: 221, 24: 195, 25: 196, 26: 216, 27: 207, 28: 1
+six frames compared with the source: equal
+in all 590,267,164 -> 587,545,422 bytes; everything was read back and compared
+EGL vendor file written
+0
+10 environments, ms a simulated step of all 84.6772849559784
+Reducing the number of VLM layers to 16 ...
+66984 rows x 2 cameras x 64 tokens x 960: 16.46 GB
+features 1178 s, 15700 MB
+Reducing the number of VLM layers to 16 ...
+66984 rows x 141 places x 10240 numbers in 2 bits on average: 23.68 GB
+rounded: off by 2.7 % of what changes from frame to frame
+keys 468 s, 22714 MB
+== keys seed 8: exit 0, 2160 s with start
+step:500 loss:0.714 data_s:0.159 updt_s:0.277 mem_gb:3.72
+step:1K loss:0.411 data_s:0.002 updt_s:0.236 mem_gb:3.72
+step:2K loss:0.377 data_s:0.002 updt_s:0.236 mem_gb:3.72
+step:2K loss:0.362 data_s:0.002 updt_s:0.192 mem_gb:3.72
+step:2K loss:0.348 data_s:0.003 updt_s:0.204 mem_gb:3.72
+step:3K loss:0.335 data_s:0.002 updt_s:0.194 mem_gb:3.72
+step:4K loss:0.322 data_s:0.002 updt_s:0.190 mem_gb:3.72
+step:4K loss:0.311 data_s:0.002 updt_s:0.194 mem_gb:3.72
+step:4K loss:0.298 data_s:0.002 updt_s:0.185 mem_gb:3.72
+step:5K loss:0.288 data_s:0.002 updt_s:0.184 mem_gb:3.72
+step:6K loss:0.279 data_s:0.002 updt_s:0.191 mem_gb:3.72
+step:6K loss:0.271 data_s:0.002 updt_s:0.194 mem_gb:3.72
+step:6K loss:0.262 data_s:0.003 updt_s:0.192 mem_gb:3.72
+step:7K loss:0.256 data_s:0.002 updt_s:0.184 mem_gb:3.72
+step:8K loss:0.253 data_s:0.002 updt_s:0.185 mem_gb:3.72
+step:8K loss:0.253 data_s:0.002 updt_s:0.184 mem_gb:3.72
+step:8K loss:0.249 data_s:0.002 updt_s:0.182 mem_gb:3.72
+step:9K loss:0.248 data_s:0.002 updt_s:0.180 mem_gb:3.72
+step:10K loss:0.247 data_s:0.002 updt_s:0.181 mem_gb:3.72
+step:10K loss:0.247 data_s:0.002 updt_s:0.181 mem_gb:3.72
+010000
+last
+== features seed 8: exit 0, 2978 s with start
+step:500 loss:0.714 data_s:0.211 updt_s:0.319 mem_gb:3.33
+step:1K loss:0.411 data_s:0.006 updt_s:0.297 mem_gb:3.34
+step:2K loss:0.377 data_s:0.006 updt_s:0.296 mem_gb:3.34
+step:2K loss:0.362 data_s:0.005 updt_s:0.301 mem_gb:3.34
+step:2K loss:0.348 data_s:0.008 updt_s:0.302 mem_gb:3.33
+step:3K loss:0.335 data_s:0.006 updt_s:0.310 mem_gb:3.34
+step:4K loss:0.322 data_s:0.005 updt_s:0.306 mem_gb:3.34
+step:4K loss:0.311 data_s:0.005 updt_s:0.294 mem_gb:3.34
+step:4K loss:0.297 data_s:0.009 updt_s:0.302 mem_gb:3.33
+step:5K loss:0.288 data_s:0.005 updt_s:0.305 mem_gb:3.34
+step:6K loss:0.278 data_s:0.005 updt_s:0.306 mem_gb:3.34
+step:6K loss:0.270 data_s:0.006 updt_s:0.311 mem_gb:3.34
+step:6K loss:0.262 data_s:0.008 updt_s:0.301 mem_gb:3.33
+step:7K loss:0.256 data_s:0.002 updt_s:0.214 mem_gb:3.34
+step:8K loss:0.253 data_s:0.002 updt_s:0.210 mem_gb:3.34
+step:8K loss:0.252 data_s:0.002 updt_s:0.209 mem_gb:3.34
+step:8K loss:0.249 data_s:0.002 updt_s:0.208 mem_gb:3.33
+step:9K loss:0.248 data_s:0.002 updt_s:0.208 mem_gb:3.34
+step:10K loss:0.247 data_s:0.002 updt_s:0.211 mem_gb:3.34
+step:10K loss:0.247 data_s:0.002 updt_s:0.210 mem_gb:3.34
+010000
+last
+== sim keys seed 8: exit 0, 2222 s
+INFO 2027-01-01 02:18:46 bot_eval.py:910 Success rate 90.0% (450/500 episodes, 95% Wilson interval 87.1% to 92.3%)
+keys-8 success 90.0 [87.05780903680599, 92.33224372626984] episodes 500
+   0 11111111111111111111111111111111111111111101111111
+   1 11111111111111111101111001111111111111111111111111
+   2 11111111010111111101011111111101111111111111111111
+   3 11111110111010001011110000101001110111011001111100
+   4 11111111111011111111111111111111111111111111111111
+   5 10101111111110111110101001111011101111011011011011
+   6 11111111111111111111111111111111111111111111111111
+   7 11111111111110111111011111111111111111111111111101
+   8 11111111111111111111111111111111111111111011111111
+   9 11111111111111111111111111111111011111111101110011
+== sim features seed 8: exit 0, 1846 s
+INFO 2027-01-01 03:02:14 bot_eval.py:910 Success rate 91.0% (455/500 episodes, 95% Wilson interval 88.2% to 93.2%)
+features-8 success 91.0 [88.16905887106667, 93.20574521108605] episodes 500
+   0 11111111111111111111111111111111111111111111111110
+   1 11111111111111111111111111111111111111111110110111
+   2 11111111111111111111110111111111011111101101111111
+   3 11110100101011001011110100110000110110011000110111
+   4 11111111110111111111111111111111111111111110111111
+   5 11111111110111111111111110101111100111111000110101
+   6 11111111111111111111111111111111111111111111111111
+   7 11111111111111011111111111011111111111011111111111
+   8 11111111111111111111111111111111111111111111111111
+   9 11111111111111111111111111111111111111111111101111
+#### LeRobot unchanged, seed 8
+NVIDIA L4, 23034 MiB
+12
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+Mem:              52           1          48           0           3          51
+overlay         236G   89M  236G   1% /
+install 75 s
+hf-libero 0.1.6
+lerobot 0.7.1
+mlcodec-robotics 0.1.0.dev0
+mujoco 3.3.7
+torch 2.15.0
+transformers 5.22.2
+cuda True
+object 454 episodes 66984 frames {'count': {20: 45, 21: 45, 22: 45, 23: 46, 24: 44, 25: 45, 26: 47, 27: 45, 28: 42, 29: 50}, 'mean': {20: 140.0, 21: 154.0, 22: 142.0, 23: 146.0, 24: 156.0, 25: 143.0, 26: 132.0, 27: 158.0, 28: 145.0, 29: 159.0}, 'max': {20: 254, 21: 219, 22: 187, 23: 221, 24: 195, 25: 196, 26: 216, 27: 207, 28: 1
+six frames compared with the source: equal
+in all 590,267,164 -> 587,545,422 bytes; everything was read back and compared
+EGL vendor file written
+0
+EGL does not work, osmesa instead
+10 environments, ms a simulated step of all 478.4609317779541
+== plain seed 8: exit 0, 9872 s with start
+step:500 loss:0.714 data_s:0.164 updt_s:0.951 mem_gb:7.67
+step:1K loss:0.411 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:2K loss:0.377 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:2K loss:0.362 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:2K loss:0.348 data_s:0.003 updt_s:0.966 mem_gb:7.66
+step:3K loss:0.335 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:4K loss:0.322 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:4K loss:0.311 data_s:0.002 updt_s:0.968 mem_gb:7.67
+step:4K loss:0.297 data_s:0.003 updt_s:0.967 mem_gb:7.66
+step:5K loss:0.288 data_s:0.002 updt_s:0.968 mem_gb:7.67
+step:6K loss:0.278 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:6K loss:0.270 data_s:0.002 updt_s:0.968 mem_gb:7.67
+step:6K loss:0.262 data_s:0.003 updt_s:0.966 mem_gb:7.66
+step:7K loss:0.256 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:8K loss:0.253 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:8K loss:0.252 data_s:0.002 updt_s:0.968 mem_gb:7.67
+step:8K loss:0.249 data_s:0.003 updt_s:0.966 mem_gb:7.66
+step:9K loss:0.247 data_s:0.002 updt_s:0.967 mem_gb:7.67
+step:10K loss:0.247 data_s:0.002 updt_s:0.968 mem_gb:7.67
+step:10K loss:0.247 data_s:0.002 updt_s:0.967 mem_gb:7.67
+010000
+last
+== sim plain seed 8: exit 0, 1778 s
+INFO 2027-01-01 06:42:27 bot_eval.py:910 Success rate 88.8% (444/500 episodes, 95% Wilson interval 85.7% to 91.3%)
+plain-8 success 88.8 [85.73463119959378, 91.27371998058979] episodes 500
+   0 11111011111111111111111111111111111111111111111111
+   1 11111110111111111111111111111101111111111111101111
+   2 11111110111110111111111111011111111111111111111111
+   3 00000111101001010001010001100001000100001001110101
+   4 11111111111011011111111111111111111111111111111111
+   5 10101111111110110111111111110101101111010111011111
+   6 11011111111111111111111111111111111111111111111111
+   7 11011111111101111111111111111110111110111111111111
+   8 11111111111111111111111111111111111111111111111111
+   9 11011111111111111111111111111111111111111111111111

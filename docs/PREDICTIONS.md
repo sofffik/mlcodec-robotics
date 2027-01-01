@@ -223,6 +223,10 @@ Normal luck of a training is the spread between the two seeds of one way, pooled
 
 The ways are LeRobot unchanged, stored features, and stored keys in the form that the package recommends by then. Forms of the keys that are dropped before the run are listed as not run, not as failed.
 
+Outcome, 1 January 2027 (`results/libero`): LeRobot unchanged 92.2 and 88.8 %, features 92.4 and 91.0 %, keys in 2 bits 94.0 and 90.0 %. Against LeRobot features +1.2 points (-6.6 to +9.0), keys +1.5 (-6.3 to +9.3): both "not worse by more than 10 points". A margin of 5 points is not shown for either.
+The spread between seeds of one way is 2.2 points, the two runs of LeRobot differ by 3.4. The forecast held: features within 5 points, seeds apart by up to 6 (1.4 to 4.0). LeRobot itself came out at 90.5 %, just above the expected 50 to 90 %, but below the 97 % where the test would say little. No form of 2 bits had a forecast of its own.
+Two earlier slots were lost when the laptop slept and one when the cloud machine was taken away; none of them had a finished evaluation. In one of them a policy trained with keys had solved 30 of 30 episodes of one task when the machine was lost; all its trainings were repeated.
+
 ## Sensors that were cut off, 23 December 2026, written before the held-out sets were run
 
 `check` found 0, 1 and 0 of 10 episodes with a cut-off sensor. A new sign, `cut`, was chosen on so101 and so100 only, from ten candidates, with 300 cut episodes each: 59 and 71 % found at a strength of 5, with 0 and 1 of 49 untouched episodes above it; the limit was set to 5.5.

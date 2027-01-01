@@ -15,6 +15,6 @@ Kept because each of these looks like a good idea.
 | Code the columns in the order of the dataset | The state came before the action, and the whole PushT file took 180,007 bytes instead of 66,681; the published sizes had been measured the other way round | Solved: the order is chosen from the data |
 | Find cut-off sensors by one measure alone, or tuned on two sets | On other sets up to 5 more untouched episodes named, 0 to 3 of 10 found | Two of three measures have to agree, after the lag between joint and command is taken out: 4 to 7 of 10 on three sets kept aside, still 0 of 10 on berkeley_mvp |
 | Store the outputs of GR00T N1.7's frozen backbone | Not built. LeRobot crops its pictures at random in training, so one stored output per frame does not fit | Only SmolVLA is supported |
-| The same for pi0 and pi0.5 | Not built. By default nothing in them is frozen | It could fit their mode that trains only the action expert |
+| The same for pi0 and pi0.5 | Not built. By default nothing in them is frozen | It could fit their mode that trains only the action expert, but [a study on LIBERO](https://arxiv.org/abs/2611.09964) found that this mode costs them 23 to 56 points of success, so it is not planned |
 
 The forecasts made before the runs, with those that were wrong: [PREDICTIONS.md](PREDICTIONS.md).

@@ -2,13 +2,13 @@
 
 ### How can I make SmolVLA training in LeRobot faster?
 Compute the output of its frozen vision model once and train on that: `python -m mlcodec_robotics features packed --policy lerobot/smolvla_base`, then `python -m mlcodec_robotics train ...`. On an NVIDIA L4
-with batch 64 a step fell from 1.91 to 0.35 s, and to 0.23 s with the command `keys`, which also stores the frozen language model, rounded to 2 bits a number (the quality of a policy trained that way is not tested yet). It works with LeRobot's default recipe and without random image augmentation.
+with batch 64 a step fell from 1.91 to 0.35 s, and to 0.23 s with the command `keys`, which also stores the frozen language model, rounded to 2 bits a number. It works with LeRobot's default recipe and without random image augmentation.
 
 ### How much GPU memory does SmolVLA fine-tuning need?
 With LeRobot 0.7.1, batch 64 and two cameras we measured 14.4 GB; with this package 6.2 GB, 5.4 GB with stored features and 5.9 GB with stored keys. A step at batch 8 took 2.9 GB without the package.
 
 ### Does the faster training give the same policy?
-The mathematics is the same, the rounding is not. The printed losses of 60 steps were equal. A trained policy was not compared on a robot or in a simulator.
+The mathematics is the same, the rounding is not. Over 10,000 steps the printed losses differed by 0.001 at most. In the LIBERO-Object simulator the policies succeeded in 90.5 % (LeRobot), 91.7 % (features) and 92.0 % (keys) of 1,000 episodes each, from two trainings a way: not worse by more than 10 points; whether a loss of up to 5 points hides in the noise, two trainings cannot tell. Not tested on a real robot. [Details](../benchmarks/README.md#success-in-the-simulator)
 
 ### Can I use it with image augmentation?
 The dataset yes, the stored features no: they hold the result for the unchanged picture. Training warns and goes on without them.

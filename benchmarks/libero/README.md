@@ -8,7 +8,7 @@ Fine-tuning SmolVLA on the ten LIBERO-Object tasks in the ways the package offer
     python benchmarks/libero/base.py                                               # smolvla_base with the shapes of LIBERO, weights untouched
     python -m mlcodec_robotics pack object p
     python -m mlcodec_robotics features p --policy base --batch-size 64 --workers 8
-    python -m mlcodec_robotics keys p --policy base --bits 8 --rename_map '{"observation.images.image": "observation.images.camera1", "observation.images.image2": "observation.images.camera2"}'
+    python -m mlcodec_robotics keys p --policy base --bits 2 --rename_map '{"observation.images.image": "observation.images.camera1", "observation.images.image2": "observation.images.camera2"}'
     MUJOCO_GL=egl bash -c 'for seed in 7 8; do for way in plain features keys; do bash benchmarks/libero/train.sh $way $seed 10000 32 p; bash benchmarks/libero/simulate.sh $way $seed 50 25; done; done'
     python benchmarks/libero/compare.py evals/plain-7,evals/plain-8 evals/features-7,evals/features-8 evals/keys-7,evals/keys-8
 

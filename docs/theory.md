@@ -91,6 +91,7 @@ missing rows and shifts in time. The idea that odd records compress badly is old
 ## References
 
 - SmolVLA: [arXiv 2506.01844](https://arxiv.org/abs/2506.01844). Storing the output of a frozen encoder is a standard technique, also for robot training; what this package adds is a checked integration into LeRobot. [arXiv 2611.40047](https://arxiv.org/abs/2611.40047) stores
-  ResNet-18 features for ACT (1.32 to 1.45 times faster), [arXiv 2610.21389](https://arxiv.org/abs/2610.21389) stores key and value caches of a frozen vision-language model.
+  ResNet-18 features for ACT (1.32 to 1.45 times faster), [VLA-ZO](https://arxiv.org/abs/2610.06271) keeps the keys and values of pi0.5's frozen model on disk while it adapts the model without gradients,
+  [arXiv 2610.21389](https://arxiv.org/abs/2610.21389) keeps those of a frozen vision-language model for faster inference.
 - Steps of quantised floats: [pcodec](https://github.com/pcodec/pcodec), [ALP](https://github.com/cwida/ALP), `mlcodec.rules`. Sensor series: Sprintz, Chiasson (2020).
 - Robot data: VIREL (arXiv 2607.22433), Robo-DM (arXiv 2505.15558).

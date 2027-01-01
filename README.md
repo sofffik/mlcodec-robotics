@@ -10,7 +10,8 @@
 [Guide](docs/guide.md) · [Examples](examples/README.md) · [Use cases](docs/use-cases.md) · [Questions](docs/faq.md) · [Theory](docs/theory.md) · [Reference](docs/reference.md) · [Benchmarks](benchmarks/README.md) · [Changelog](CHANGELOG.md)
 
 mlcodec-robotics is a Python package for people who train robot policies with [LeRobot](https://github.com/huggingface/lerobot). It makes
-SmolVLA fine-tuning about 5.5 times faster by computing the frozen vision model once, or 8.3 times with the frozen language model stored as well (rounded; the quality of the trained policy is not tested yet). It also compresses LeRobot datasets without
+SmolVLA fine-tuning about 5.5 times faster by computing the frozen vision model once, or 8.3 times with the frozen language model stored as well (rounded). In a [simulator test](benchmarks/README.md#success-in-the-simulator) the policies
+trained in both ways succeeded about as often as LeRobot's own, not worse by more than 10 points. It also compresses LeRobot datasets without
 loss: every number and every pixel comes back bit for bit, and training reads the compressed folder directly.
 
 <picture>
@@ -25,7 +26,8 @@ loss: every number and every pixel comes back bit for bit, and training reads th
 | | Before | With this package | Conditions |
 |---|---:|---:|---|
 | SmolVLA training step, stored features | 1.91 s | **0.35 s** | NVIDIA L4, batch 64, 2 cameras, LeRobot's own script, one run of 200 steps |
-| the same, stored keys | 1.91 s | **0.23 s** | a second run on the same kind of machine, where features took 0.34 s again; 5.9 GB on the card, 4.4 GB of disk for a dataset of 86 MB; the keys are rounded to 2 bits, the quality of the trained policy is not tested yet |
+| the same, stored keys | 1.91 s | **0.23 s** | a second run on the same kind of machine, where features took 0.34 s again; 5.9 GB on the card, 4.4 GB of disk for a dataset of 86 MB; the keys are rounded to 2 bits |
+| Success of the trained policy, LIBERO-Object simulator | 90.5 % | **91.7 %** features, **92.0 %** keys | mean of two trainings each, 500 episodes a training; the differences are within chance: not worse by more than 10 points, a margin of 5 is not shown |
 | GPU memory of that training | 14.4 GB | **5.4 GB** | the same runs; the printed losses are equal |
 | Numbers of a dataset (joint angles, commands, forces) | best rival | **0.6 to 80 % smaller on 12 of 12 public sets**, 5 % or less on two | every episode readable alone |
 | Camera pictures kept as PNG | PNG | **27 to 59 % smaller** on 20 cameras | at most 100 frames of two episodes each; lossless WebP, which is not ours |
@@ -102,7 +104,7 @@ and empty places after the text are left out. Storing the output of a frozen mod
 from other channels, such as a joint from its command. The model is stored once, and every episode is coded on its own against it. Therefore short
 episodes compress as well as one long recording, and any window can be read without the rest.
 
-More: [architecture](docs/architecture.md), [theory](docs/theory.md), [what did not work](docs/what-did-not-work.md).
+More: [what we found, and how](docs/findings.md), [architecture](docs/architecture.md), [theory](docs/theory.md), [what did not work](docs/what-did-not-work.md).
 
 ## Use cases
 
@@ -118,8 +120,8 @@ The full table with evidence: [docs/use-cases.md](docs/use-cases.md).
 
 ## Limitations
 
-- The SmolVLA figures come from one machine and one dataset. At batch 8 the step is only 1.5 times faster. Whether the trained policy
-  works equally well was judged by the loss alone, not on a robot or in a simulator.
+- The SmolVLA step times above come from one dataset and single runs. At batch 8 the step is only 1.5 times faster, at batch 32 about 4.5 (features) and 5 times (keys). How well the trained policy works was tested
+  in one simulator only, on ten tasks and with two trainings each, which cannot rule out a loss of a few points; not on a real robot.
 - Features take much more disk than the video they come from: 2.9 GB for a dataset of 86 MB. They fit one vision model and one picture size. Keys take 4.4 GB, are rounded, and fit one policy, one text for each task and one order of the cameras.
 - Reading all numbers is 1.1 to 2.7 times slower than reading Parquet, from files that are 2.7 to 10 times smaller.
 - Reading some columns without the last stored one skips the checksum; call `Reader.verify()` first when that matters.

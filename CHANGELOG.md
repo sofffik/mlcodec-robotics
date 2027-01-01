@@ -17,6 +17,9 @@ The versions follow [semantic versioning](https://semver.org). File formats are 
 ### Changed
 - float32 readings in a changed unit are recognised in float64 columns that also hold missing values, very small readings or a few of another origin; before, one such reading was enough to miss them. Four streams of GrandTour take less than half the space (`results/units_hidden.txt`), most datasets do not change. The file format is the same: version 0.1.0 reads the new files.
 
+### Documentation
+- SmolVLA policies trained with stored features and stored keys were tested in the LIBERO-Object simulator: not worse than LeRobot's own by more than 10 points ([benchmarks](benchmarks/README.md#success-in-the-simulator)).
+
 ## 0.1.0 - 2026-12-24
 
 First public version.
